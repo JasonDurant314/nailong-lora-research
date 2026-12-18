@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "training_seed": 988,
+  "training_steps_per_new_group": 1200,
+  "schedule": [
+    {
+      "first_step": 1,
+      "last_step": 300,
+      "detailed": 0.5,
+      "short": 0.2,
+      "name_only": 0.3
+    },
+    {
+      "first_step": 301,
+      "last_step": 600,
+      "detailed": 0.3,
+      "short": 0.3,
+      "name_only": 0.4
+    },
+    {
+      "first_step": 601,
+      "last_step": 1200,
+      "detailed": 0.1,
+      "short": 0.3,
+      "name_only": 0.6
+    }
+  ],
+  "comparison_endpoint": "Final adapters only, after all 1200 optimizer updates; all images fully sampled with DDIM 30 steps, CFG 7.5.",
+  "images": 120,
+  "groups": [
+    "baseline25",
+    "old-staged",
+    "old-shuffled",
+    "progressive",
+    "shuffled"
+  ],
+  "per_group": {
+    "name_only_images": 16,
+    "novel_context_images": 8
+  },
+  "caption_exposures_per_image_in_each_new_group": {
+    "detailed": 10,
+    "short": 11,
+    "name_only": 19
+  },
+  "verified": {
+    "all_images": true,
+    "both_new_final_adapters_and_six_checkpoints": true,
+    "equal_actual_caption_totals": true
+  },
+  "archive_sha256": "e5233f4b0830a290189391b280dfc7e3a5eebbd5e686b91c9521e3c8231b8b24",
+  "visual_pre_review": {
+    "reviewer": "AI inspection of all 120 fully sampled final images. Blinded human ratings pending.",
+    "observations": [
+      "Progressive final generations generally retain a recognizable yellow Nailong-like character.",
+      "No consistent overall visual advantage over historical baseline25 or the matched shuffled control is evident in these paired examples.",
+      "BALL seed 1798935131 from progressive shows a spotted snack-like object instead of a red ball.",
+      "Progressive ID seed 106335033 includes more than one character; shuffled ID seed 2696480855 also includes multiple characters.",
+      "Reading prompts can still produce additional characters or incorrect book interaction. Body proportions and framing vary across seeds."
+    ]
+  },
+  "limitations": [
+    "One training seed per new group.",
+    "Two generation seeds per novel prompt.",
+    "Historical references have different training environments.",
+    "No human scores collected."
+  ],
+  "server": {
+    "host": "connect.nmb1.seetacloud.com",
+    "port": 37826,
+    "shutdown_command_exit": 0,
+    "post_shutdown_ssh_exit": 255,
+    "post_shutdown_response": "Connection refused"
+  }
+}

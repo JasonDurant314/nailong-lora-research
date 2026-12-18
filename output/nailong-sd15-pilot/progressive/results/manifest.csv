@@ -1,0 +1,121 @@
+group,prompt_id,text,seed,file
+baseline25,ID,奶龙,1798935131,baseline25_ID_1798935131.png
+baseline25,ID,奶龙,1584924570,baseline25_ID_1584924570.png
+baseline25,ID,奶龙,474898962,baseline25_ID_474898962.png
+baseline25,ID,奶龙,2983795210,baseline25_ID_2983795210.png
+baseline25,ID,奶龙,106335033,baseline25_ID_106335033.png
+baseline25,ID,奶龙,2737697033,baseline25_ID_2737697033.png
+baseline25,ID,奶龙,1479539742,baseline25_ID_1479539742.png
+baseline25,ID,奶龙,1024011071,baseline25_ID_1024011071.png
+baseline25,ID,奶龙,2696480855,baseline25_ID_2696480855.png
+baseline25,ID,奶龙,1849346692,baseline25_ID_1849346692.png
+baseline25,ID,奶龙,2220330229,baseline25_ID_2220330229.png
+baseline25,ID,奶龙,3158350748,baseline25_ID_3158350748.png
+baseline25,ID,奶龙,2575299619,baseline25_ID_2575299619.png
+baseline25,ID,奶龙,1503651278,baseline25_ID_1503651278.png
+baseline25,ID,奶龙,2951286509,baseline25_ID_2951286509.png
+baseline25,ID,奶龙,3239006422,baseline25_ID_3239006422.png
+baseline25,BALL,"奶龙, holding a red ball, full body",1798935131,baseline25_BALL_1798935131.png
+baseline25,BALL,"奶龙, holding a red ball, full body",1584924570,baseline25_BALL_1584924570.png
+baseline25,HAT,"奶龙, wearing a blue hat, full body",1798935131,baseline25_HAT_1798935131.png
+baseline25,HAT,"奶龙, wearing a blue hat, full body",1584924570,baseline25_HAT_1584924570.png
+baseline25,BOOK,"奶龙, sitting and reading an open book",1798935131,baseline25_BOOK_1798935131.png
+baseline25,BOOK,"奶龙, sitting and reading an open book",1584924570,baseline25_BOOK_1584924570.png
+baseline25,SNOW,"奶龙, standing in a snowy field, full body",1798935131,baseline25_SNOW_1798935131.png
+baseline25,SNOW,"奶龙, standing in a snowy field, full body",1584924570,baseline25_SNOW_1584924570.png
+old-staged,ID,奶龙,1798935131,old-staged_ID_1798935131.png
+old-staged,ID,奶龙,1584924570,old-staged_ID_1584924570.png
+old-staged,ID,奶龙,474898962,old-staged_ID_474898962.png
+old-staged,ID,奶龙,2983795210,old-staged_ID_2983795210.png
+old-staged,ID,奶龙,106335033,old-staged_ID_106335033.png
+old-staged,ID,奶龙,2737697033,old-staged_ID_2737697033.png
+old-staged,ID,奶龙,1479539742,old-staged_ID_1479539742.png
+old-staged,ID,奶龙,1024011071,old-staged_ID_1024011071.png
+old-staged,ID,奶龙,2696480855,old-staged_ID_2696480855.png
+old-staged,ID,奶龙,1849346692,old-staged_ID_1849346692.png
+old-staged,ID,奶龙,2220330229,old-staged_ID_2220330229.png
+old-staged,ID,奶龙,3158350748,old-staged_ID_3158350748.png
+old-staged,ID,奶龙,2575299619,old-staged_ID_2575299619.png
+old-staged,ID,奶龙,1503651278,old-staged_ID_1503651278.png
+old-staged,ID,奶龙,2951286509,old-staged_ID_2951286509.png
+old-staged,ID,奶龙,3239006422,old-staged_ID_3239006422.png
+old-staged,BALL,"奶龙, holding a red ball, full body",1798935131,old-staged_BALL_1798935131.png
+old-staged,BALL,"奶龙, holding a red ball, full body",1584924570,old-staged_BALL_1584924570.png
+old-staged,HAT,"奶龙, wearing a blue hat, full body",1798935131,old-staged_HAT_1798935131.png
+old-staged,HAT,"奶龙, wearing a blue hat, full body",1584924570,old-staged_HAT_1584924570.png
+old-staged,BOOK,"奶龙, sitting and reading an open book",1798935131,old-staged_BOOK_1798935131.png
+old-staged,BOOK,"奶龙, sitting and reading an open book",1584924570,old-staged_BOOK_1584924570.png
+old-staged,SNOW,"奶龙, standing in a snowy field, full body",1798935131,old-staged_SNOW_1798935131.png
+old-staged,SNOW,"奶龙, standing in a snowy field, full body",1584924570,old-staged_SNOW_1584924570.png
+old-shuffled,ID,奶龙,1798935131,old-shuffled_ID_1798935131.png
+old-shuffled,ID,奶龙,1584924570,old-shuffled_ID_1584924570.png
+old-shuffled,ID,奶龙,474898962,old-shuffled_ID_474898962.png
+old-shuffled,ID,奶龙,2983795210,old-shuffled_ID_2983795210.png
+old-shuffled,ID,奶龙,106335033,old-shuffled_ID_106335033.png
+old-shuffled,ID,奶龙,2737697033,old-shuffled_ID_2737697033.png
+old-shuffled,ID,奶龙,1479539742,old-shuffled_ID_1479539742.png
+old-shuffled,ID,奶龙,1024011071,old-shuffled_ID_1024011071.png
+old-shuffled,ID,奶龙,2696480855,old-shuffled_ID_2696480855.png
+old-shuffled,ID,奶龙,1849346692,old-shuffled_ID_1849346692.png
+old-shuffled,ID,奶龙,2220330229,old-shuffled_ID_2220330229.png
+old-shuffled,ID,奶龙,3158350748,old-shuffled_ID_3158350748.png
+old-shuffled,ID,奶龙,2575299619,old-shuffled_ID_2575299619.png
+old-shuffled,ID,奶龙,1503651278,old-shuffled_ID_1503651278.png
+old-shuffled,ID,奶龙,2951286509,old-shuffled_ID_2951286509.png
+old-shuffled,ID,奶龙,3239006422,old-shuffled_ID_3239006422.png
+old-shuffled,BALL,"奶龙, holding a red ball, full body",1798935131,old-shuffled_BALL_1798935131.png
+old-shuffled,BALL,"奶龙, holding a red ball, full body",1584924570,old-shuffled_BALL_1584924570.png
+old-shuffled,HAT,"奶龙, wearing a blue hat, full body",1798935131,old-shuffled_HAT_1798935131.png
+old-shuffled,HAT,"奶龙, wearing a blue hat, full body",1584924570,old-shuffled_HAT_1584924570.png
+old-shuffled,BOOK,"奶龙, sitting and reading an open book",1798935131,old-shuffled_BOOK_1798935131.png
+old-shuffled,BOOK,"奶龙, sitting and reading an open book",1584924570,old-shuffled_BOOK_1584924570.png
+old-shuffled,SNOW,"奶龙, standing in a snowy field, full body",1798935131,old-shuffled_SNOW_1798935131.png
+old-shuffled,SNOW,"奶龙, standing in a snowy field, full body",1584924570,old-shuffled_SNOW_1584924570.png
+progressive,ID,奶龙,1798935131,progressive_ID_1798935131.png
+progressive,ID,奶龙,1584924570,progressive_ID_1584924570.png
+progressive,ID,奶龙,474898962,progressive_ID_474898962.png
+progressive,ID,奶龙,2983795210,progressive_ID_2983795210.png
+progressive,ID,奶龙,106335033,progressive_ID_106335033.png
+progressive,ID,奶龙,2737697033,progressive_ID_2737697033.png
+progressive,ID,奶龙,1479539742,progressive_ID_1479539742.png
+progressive,ID,奶龙,1024011071,progressive_ID_1024011071.png
+progressive,ID,奶龙,2696480855,progressive_ID_2696480855.png
+progressive,ID,奶龙,1849346692,progressive_ID_1849346692.png
+progressive,ID,奶龙,2220330229,progressive_ID_2220330229.png
+progressive,ID,奶龙,3158350748,progressive_ID_3158350748.png
+progressive,ID,奶龙,2575299619,progressive_ID_2575299619.png
+progressive,ID,奶龙,1503651278,progressive_ID_1503651278.png
+progressive,ID,奶龙,2951286509,progressive_ID_2951286509.png
+progressive,ID,奶龙,3239006422,progressive_ID_3239006422.png
+progressive,BALL,"奶龙, holding a red ball, full body",1798935131,progressive_BALL_1798935131.png
+progressive,BALL,"奶龙, holding a red ball, full body",1584924570,progressive_BALL_1584924570.png
+progressive,HAT,"奶龙, wearing a blue hat, full body",1798935131,progressive_HAT_1798935131.png
+progressive,HAT,"奶龙, wearing a blue hat, full body",1584924570,progressive_HAT_1584924570.png
+progressive,BOOK,"奶龙, sitting and reading an open book",1798935131,progressive_BOOK_1798935131.png
+progressive,BOOK,"奶龙, sitting and reading an open book",1584924570,progressive_BOOK_1584924570.png
+progressive,SNOW,"奶龙, standing in a snowy field, full body",1798935131,progressive_SNOW_1798935131.png
+progressive,SNOW,"奶龙, standing in a snowy field, full body",1584924570,progressive_SNOW_1584924570.png
+shuffled,ID,奶龙,1798935131,shuffled_ID_1798935131.png
+shuffled,ID,奶龙,1584924570,shuffled_ID_1584924570.png
+shuffled,ID,奶龙,474898962,shuffled_ID_474898962.png
+shuffled,ID,奶龙,2983795210,shuffled_ID_2983795210.png
+shuffled,ID,奶龙,106335033,shuffled_ID_106335033.png
+shuffled,ID,奶龙,2737697033,shuffled_ID_2737697033.png
+shuffled,ID,奶龙,1479539742,shuffled_ID_1479539742.png
+shuffled,ID,奶龙,1024011071,shuffled_ID_1024011071.png
+shuffled,ID,奶龙,2696480855,shuffled_ID_2696480855.png
+shuffled,ID,奶龙,1849346692,shuffled_ID_1849346692.png
+shuffled,ID,奶龙,2220330229,shuffled_ID_2220330229.png
+shuffled,ID,奶龙,3158350748,shuffled_ID_3158350748.png
+shuffled,ID,奶龙,2575299619,shuffled_ID_2575299619.png
+shuffled,ID,奶龙,1503651278,shuffled_ID_1503651278.png
+shuffled,ID,奶龙,2951286509,shuffled_ID_2951286509.png
+shuffled,ID,奶龙,3239006422,shuffled_ID_3239006422.png
+shuffled,BALL,"奶龙, holding a red ball, full body",1798935131,shuffled_BALL_1798935131.png
+shuffled,BALL,"奶龙, holding a red ball, full body",1584924570,shuffled_BALL_1584924570.png
+shuffled,HAT,"奶龙, wearing a blue hat, full body",1798935131,shuffled_HAT_1798935131.png
+shuffled,HAT,"奶龙, wearing a blue hat, full body",1584924570,shuffled_HAT_1584924570.png
+shuffled,BOOK,"奶龙, sitting and reading an open book",1798935131,shuffled_BOOK_1798935131.png
+shuffled,BOOK,"奶龙, sitting and reading an open book",1584924570,shuffled_BOOK_1584924570.png
+shuffled,SNOW,"奶龙, standing in a snowy field, full body",1798935131,shuffled_SNOW_1798935131.png
+shuffled,SNOW,"奶龙, standing in a snowy field, full body",1584924570,shuffled_SNOW_1584924570.png

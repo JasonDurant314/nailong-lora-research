@@ -1,0 +1,60 @@
+19|three-quarter|upper body|standing|neutral expression|none
+23|three-quarter|full body|sitting|laughing|next to a large phone
+25|side|full body|leaning back|eyes closed|wearing headphones
+27|three-quarter|full body|sitting|focused|holding a phone
+29|front|upper body|raising one hand|blushing|none
+30|front|full body|standing|neutral expression|none
+32|front|upper body|holding both arms out|neutral expression|none
+33|three-quarter|full body|sitting|smiling|on a rock holding a cup
+35|front|upper body|holding both hands to the sides of the head|eyes closed|none
+36|three-quarter|full body|balancing on a rope|open mouth|wearing headphones
+39|front|full body|sitting|relaxed|on a rope swing
+42|three-quarter|upper body|holding food|curious expression|holding a large drumstick
+43|front|full body|standing with arms out|looking upward|wearing a red cape
+44|front|upper body|holding both fists near the eyes|frowning|none
+45|three-quarter|full body|sitting with arms stretched|open mouth|beside a fan
+49|three-quarter|upper body|folding arms|uneasy expression|none
+51|three-quarter|upper body|reclining|unimpressed|in a wooden chair
+54|front|upper body|tilting head back|mouth wide open|none
+56|three-quarter|full body|standing with hands near mouth|worried expression|none
+57|front|upper body|holding a small object|neutral expression|holding a white and orange container
+59|three-quarter|full body|raising an arm|squinting|holding green paper
+60|three-quarter|full body|raising a fist|determined expression|none
+61|front|upper body|holding a snack|smiling with open mouth|holding a pale snack
+62|front|full body|standing|neutral expression|holding a white sheet beside a wooden bin
+63|front|upper body|raising a hand|attentive expression|wearing a stethoscope
+80|three-quarter|close-up|looking to one side|surprised expression|none
+84|front|upper body|holding a flower|gentle expression|holding a red rose
+86|three-quarter|full body|standing with hands behind back|head tilted|none
+87|three-quarter|full body|standing|relaxed|wearing purple sunglasses and a blue tie beside a black bag
+91|three-quarter|full body|walking|looking down|carrying a dark bag
+92|front|upper body|touching the side of the head|grimacing|none
+93|three-quarter|upper body|raising one hand|smiling|holding a walkie-talkie
+95|front|upper body|raising one hand|attentive expression|wearing a black police cap
+96|front|full body|bowing|eyes closed|none
+99|front|upper body|raising one hand to the cheek|surprised expression|none
+106|three-quarter|upper body|holding a lollipop|looking down|holding a pink lollipop
+107|three-quarter|upper body|dozing|eyes closed|none
+108|front|full body|waving|open-mouth smile|beside a cake
+109|front|full body|standing with both arms raised|open-mouth smile|none
+110|front|upper body|leaning over a table|looking down|working with a small gray object on a table
+116|rear three-quarter|full body|standing with arms extended|face turned away|none
+124|front|full body|walking|smiling|wearing a pale animal hat
+127|front|upper body|holding one arm forward|worried expression|none
+128|front|full body|lying on belly|open mouth|none
+131|front|upper body|leaning over a table|concentrated expression|writing on a sheet with a pen
+155|front|close-up|looking forward|half-lidded eyes|none
+158|three-quarter|full body|standing|concentrated expression|holding a mallet beside a wooden percussion instrument
+164|three-quarter|upper body|leaning over a work surface|smiling with open mouth|using a small press beside pastries
+267|front|full body|jumping with one foot forward|smiling with eyes closed|none
+167|three-quarter|full body|standing|uneasy expression|none
+253|three-quarter|full body|jumping|determined expression|holding a basketball
+254|high angle|full body|holding both arms apart|neutral expression|holding wooden paddles
+259|front|full body|standing with both arms raised|focused expression|holding pom-poms
+264|three-quarter|full body|balancing with arms extended|focused expression|on parallel bars
+265|side|full body|lying on belly|smiling|resting on a small pad
+266|side|full body|walking on a treadmill|smiling|on a treadmill
+275|three-quarter|full body|sitting|eyes closed|leaning against a tree trunk
+280|three-quarter|full body|standing|eyes closed and smiling|holding a bag among fallen leaves
+281|three-quarter|full body|standing and pointing|half-lidded eyes|none
+283|front|upper body|sitting|laughing|on a swing

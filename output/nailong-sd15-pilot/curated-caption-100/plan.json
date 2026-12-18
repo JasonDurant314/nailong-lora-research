@@ -1,0 +1,73 @@
+{
+  "prompt": "奶龙",
+  "negative_prompt": "",
+  "cfg": 7.5,
+  "descriptive_caption_probability": 1.0,
+  "text_lr": 3e-05,
+  "images": 30,
+  "training_steps": 1200,
+  "development_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071,
+    2148997299,
+    1998623538,
+    2908624126,
+    1853848372,
+    21451279,
+    4201320609,
+    1110664075,
+    2732975820
+  ],
+  "fresh_seeds": [
+    2696480855,
+    1849346692,
+    2220330229,
+    3158350748,
+    2575299619,
+    1503651278,
+    2951286509,
+    3239006422,
+    1013729621,
+    1661203586,
+    3698610578,
+    3960149747,
+    4241591317,
+    2029549153,
+    2159034728,
+    2739157969
+  ],
+  "baseline": "../curated-followup/caption-25",
+  "metadata_sha256": "74d67677a01efe0c9883cee0cb07c769a4f0314f156bb447facbbaa14ceb08a6",
+  "results": {
+    "generated": 32,
+    "valid_images": 32,
+    "weights_sha256": "8426c94260b0b0e43f263632199f47756584836a2ed1e30992795c2ac03c68d9",
+    "project_rubric_pre_review": {
+      "reviewer": "AI visual review of all 32 images; no human rating collected",
+      "recognizable_nailong_images": 0,
+      "failure_count": 32,
+      "nailong_fidelity_mean": 1.0,
+      "name_only_prompt_compliance": 0.0,
+      "naiwa_similarity_applicable_images": 0
+    },
+    "comparison_image": "奶龙LoRA_25与100百分比caption对照.jpg",
+    "local_retention": {
+      "retained": [
+        "comparison image containing all 32 samples",
+        "training configuration and log",
+        "manifest and outcome"
+      ],
+      "recycled": [
+        "individual generated PNGs",
+        "duplicate contact sheets",
+        "unused LoRA checkpoint"
+      ]
+    }
+  }
+}

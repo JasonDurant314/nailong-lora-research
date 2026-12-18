@@ -1,0 +1,22 @@
+Longest caption: 69 tokens
+training:r1-n10
+training:r1-n30
+training:r1-n60
+training:r2-n10
+training:r2-n30
+training:r2-n60
+training:r3-n10
+training:r3-n30
+training:r3-n60
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 18.48it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 23.84it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00, 22.83it/s]
+generation:base
+generation:r1-n10
+generation:r1-n30
+generation:r1-n60
+generation:r2-n10
+generation:r2-n30
+generation:r2-n60
+generation:r3-n10
+generation:r3-n30
+generation:r3-n60
+complete

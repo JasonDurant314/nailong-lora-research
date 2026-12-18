@@ -1,0 +1,153 @@
+{
+  "status": "locked",
+  "image_directory": "../../curated-pilot/data",
+  "metadata": "metadata.jsonl",
+  "train_seed": 988,
+  "total_optimizer_steps": 1200,
+  "schedule": [
+    {
+      "first_step": 1,
+      "last_step": 300,
+      "detailed": 0.5,
+      "short": 0.2,
+      "name_only": 0.3
+    },
+    {
+      "first_step": 301,
+      "last_step": 600,
+      "detailed": 0.3,
+      "short": 0.3,
+      "name_only": 0.4
+    },
+    {
+      "first_step": 601,
+      "last_step": 1200,
+      "detailed": 0.1,
+      "short": 0.3,
+      "name_only": 0.6
+    }
+  ],
+  "checkpoints": [
+    300,
+    600,
+    1200
+  ],
+  "comparison": {
+    "detailed_per_image": 10,
+    "short_per_image": 11,
+    "name_only_per_image": 19
+  },
+  "shared": {
+    "unet_rank": 8,
+    "unet_learning_rate": 0.0001,
+    "text_encoder_rank": 8,
+    "text_encoder_learning_rate": 3e-05,
+    "effective_batch_size": 1,
+    "lr_scheduler": "constant",
+    "resolution": 512,
+    "inference_steps": 30,
+    "sampler": "DDIM",
+    "cfg": 7.5,
+    "lora_scale": 1.0,
+    "negative_prompt": ""
+  },
+  "evaluation": {
+    "identity_prompt": "奶龙",
+    "paired_generation_seeds": true,
+    "primary": "Blinded fidelity on final fully denoised name-only generations.",
+    "additional": [
+      "Prompt adherence for fixed action and prop prompts",
+      "Visual quality",
+      "Naiwa similarity",
+      "Failure flags"
+    ],
+    "training_endpoint": 1200,
+    "only_final_adapters": true
+  },
+  "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "identity_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071,
+    2696480855,
+    1849346692,
+    2220330229,
+    3158350748,
+    2575299619,
+    1503651278,
+    2951286509,
+    3239006422
+  ],
+  "training_flags": [
+    "--variant",
+    "fp16",
+    "--caption_column",
+    "text",
+    "--resolution",
+    "512",
+    "--center_crop",
+    "--mixed_precision",
+    "fp16",
+    "--train_batch_size",
+    "1",
+    "--gradient_accumulation_steps",
+    "1",
+    "--rank",
+    "8",
+    "--learning_rate",
+    "0.0001",
+    "--lr_scheduler",
+    "constant",
+    "--lr_warmup_steps",
+    "0",
+    "--max_train_steps",
+    "1200",
+    "--checkpointing_steps",
+    "600",
+    "--report_to",
+    "tensorboard"
+  ],
+  "trainer_sha256": "09f8491f6be7c573cdd34ef728ab48b51b55dea30e44f84ed41734f8a19b2652",
+  "image_sha256": {
+    "NL001.png": "6f62a6a025122394dc795fef2c2519d649956e689b430d357d972c4b41ed4183",
+    "NL005.png": "9b582d29624b677cbefc255a55d1cbbb0ca376ce7b23dcb0ad529c92040e6249",
+    "NL006.png": "b95709eef2d5d3a93bb0991706029d3e3437bc235a8214f5f3baf2db39a5bb2e",
+    "NL007.png": "15fea77f99e0bedee2f41a662565165ad439714b86fc4f70b2ff6510e5f4f009",
+    "NL008.png": "7476a0d9b10e43df9b31a8f46bbb2fb9bda6e943645dce0ed601a6d64274c8a4",
+    "NL015.png": "d2998b3bb9081910a929c02d63dd133f238dfc3c077710da67bf15e8e7410d77",
+    "NL016.png": "fc16e974cba51a9e82f869ef2de8a474164c3d1b50277ba1de1e7a824582e922",
+    "NL019.png": "b9e3a8650dc355c15653a8062fe5bd9c70723e16b7a7365d23f12c633e94b1d0",
+    "NL021.png": "466f6526d8f3d4a51079524478a82c849ccb87790f3e685c45f560da62bffa7a",
+    "NL022.png": "722073c16131650f4a786758e011f959b86153e95068d91567c4968df005e183",
+    "NL023.png": "a4c7b08b1fdc9845a1e5988b40ff5cba4e66fa158cb7dfa34aba9bbb05739c9a",
+    "NL025.png": "1e57b9fa9e2c3a1bf67ca11f3b3fd0058902068da700c28cbf0eef11357273e9",
+    "NL026.png": "ea2a887e52fb0e374616b0c2114f36d90d739010d16612237ef14ec5b3b6d34a",
+    "NL027.png": "f718678e0ed7532935b249c4a8c3758969486f52980d07dc161024dfda861b33",
+    "NL028.png": "73fe5f988d60453b0b95da07d7a8accbabac71537dc86e826e4fad6b01bf7a8e",
+    "NL031.png": "3b99bda5fc3802176c9a5653301129a3f8070c1b24d763d7bc98d7c9458ebf32",
+    "NL035.png": "f5bea0a4756b83e1060f47ac47361b53ff9a1a271c8a1421cf5a143bef10adad",
+    "NL036.png": "67980cd5dcf595941422e6397534a58752dff629bf9e89b962d47f694a4c7cbf",
+    "NL038.png": "e7a4cfbea726a3f55b8acb5f855758e316ca8ee4f37d95fc1edeca36726ea723",
+    "NL039.png": "1528e35b48153c4266c039c4441714f29d97273892599ecbf2fdb52ed7b44348",
+    "NL043.png": "cc4beafcdb05afd064e3d3b2ae526fd82bda7ea7f8fbb4a0f9ffb6c684ca4cc9",
+    "NL044.png": "5ee447bbcf248f19847983abab06fd774c179ddc262970edd73341602f3b7952",
+    "NL046.png": "d16c874fedd154d9909dd2c30d767d8414b89d68ffadbd67a2fcea3af66d05f8",
+    "NL050.png": "1d5f5294d511d7a403c055ec29abeeeedd1f93d4102176e71a810bfb6adcc683",
+    "NL052.png": "090af1b04612de2186330f27d4dd409f66f142f04d2a2913e0acd5422e8f1ee2",
+    "NL053.png": "2d67b5ddf1c0fea224190c69f5a1d9929c6e34f8a1f932bffa0c086d9c503d98",
+    "NL055.png": "9dce89e9b77515f2bc172ce5d180fd753fbe3d7b8d9aeabdeec2c1f3d456caeb",
+    "NL056.png": "5851880012e6584ed47091ed446d02ad7daffcae27f146e0155e5c1a7aa21b8d",
+    "NL057.png": "2f763baa0b83f02d58df0f1ae0471e2a3b57de0e43d03720c84c1e49596cd87c",
+    "NL059.png": "9e39d36852ad1b074080c3550b117067ce2c60ffe28f092a0ff569e3ee04fe60"
+  },
+  "historical_references": [
+    "baseline25",
+    "old-staged",
+    "old-shuffled"
+  ]
+}

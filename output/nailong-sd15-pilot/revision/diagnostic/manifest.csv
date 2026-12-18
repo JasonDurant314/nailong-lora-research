@@ -1,0 +1,33 @@
+column,prompt_id,seed,text,filtered,file
+base-character,B01,1798935131,"a nlchar cartoon character, standing, full body, front view, plain background",0,base-character_B01_1798935131.png
+base-character,B01,1584924570,"a nlchar cartoon character, standing, full body, front view, plain background",0,base-character_B01_1584924570.png
+base-character,B01,474898962,"a nlchar cartoon character, standing, full body, front view, plain background",0,base-character_B01_474898962.png
+base-character,B01,2983795210,"a nlchar cartoon character, standing, full body, front view, plain background",1,base-character_B01_2983795210.png
+base-character,B02,1798935131,"a nlchar cartoon character, sitting, full body, front view, plain background",0,base-character_B02_1798935131.png
+base-character,B02,1584924570,"a nlchar cartoon character, sitting, full body, front view, plain background",0,base-character_B02_1584924570.png
+base-character,B02,474898962,"a nlchar cartoon character, sitting, full body, front view, plain background",0,base-character_B02_474898962.png
+base-character,B02,2983795210,"a nlchar cartoon character, sitting, full body, front view, plain background",0,base-character_B02_2983795210.png
+base-dragon,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base-dragon_B01_1798935131.png
+base-dragon,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base-dragon_B01_1584924570.png
+base-dragon,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base-dragon_B01_474898962.png
+base-dragon,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base-dragon_B01_2983795210.png
+base-dragon,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base-dragon_B02_1798935131.png
+base-dragon,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base-dragon_B02_1584924570.png
+base-dragon,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base-dragon_B02_474898962.png
+base-dragon,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base-dragon_B02_2983795210.png
+old-600-character,B01,1798935131,"a nlchar cartoon character, standing, full body, front view, plain background",0,old-600-character_B01_1798935131.png
+old-600-character,B01,1584924570,"a nlchar cartoon character, standing, full body, front view, plain background",0,old-600-character_B01_1584924570.png
+old-600-character,B01,474898962,"a nlchar cartoon character, standing, full body, front view, plain background",1,old-600-character_B01_474898962.png
+old-600-character,B01,2983795210,"a nlchar cartoon character, standing, full body, front view, plain background",0,old-600-character_B01_2983795210.png
+old-600-character,B02,1798935131,"a nlchar cartoon character, sitting, full body, front view, plain background",0,old-600-character_B02_1798935131.png
+old-600-character,B02,1584924570,"a nlchar cartoon character, sitting, full body, front view, plain background",1,old-600-character_B02_1584924570.png
+old-600-character,B02,474898962,"a nlchar cartoon character, sitting, full body, front view, plain background",1,old-600-character_B02_474898962.png
+old-600-character,B02,2983795210,"a nlchar cartoon character, sitting, full body, front view, plain background",1,old-600-character_B02_2983795210.png
+old-600-dragon,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600-dragon_B01_1798935131.png
+old-600-dragon,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600-dragon_B01_1584924570.png
+old-600-dragon,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600-dragon_B01_474898962.png
+old-600-dragon,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600-dragon_B01_2983795210.png
+old-600-dragon,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600-dragon_B02_1798935131.png
+old-600-dragon,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600-dragon_B02_1584924570.png
+old-600-dragon,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600-dragon_B02_474898962.png
+old-600-dragon,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600-dragon_B02_2983795210.png

@@ -1,0 +1,9 @@
+# Local dependency links and generated caches.
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.aux
+*.out
+*.synctex.gz

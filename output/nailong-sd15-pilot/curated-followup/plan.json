@@ -1,0 +1,106 @@
+{
+  "prompt": "奶龙",
+  "negative_prompt": "",
+  "text_lr": 3e-05,
+  "development_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071,
+    2148997299,
+    1998623538,
+    2908624126,
+    1853848372,
+    21451279,
+    4201320609,
+    1110664075,
+    2732975820
+  ],
+  "fresh_seeds": [
+    2696480855,
+    1849346692,
+    2220330229,
+    3158350748,
+    2575299619,
+    1503651278,
+    2951286509,
+    3239006422,
+    1013729621,
+    1661203586,
+    3698610578,
+    3960149747,
+    4241591317,
+    2029549153,
+    2159034728,
+    2739157969
+  ],
+  "cfg": {
+    "control": 7.5,
+    "cfg-5": 5.0,
+    "cfg-6": 6.0,
+    "caption-25": 7.5
+  },
+  "descriptive_caption_probability": {
+    "control": 0.125,
+    "caption-25": 0.25
+  },
+  "content_images": 30,
+  "training_steps": 1200,
+  "control_weights_sha256": "32ce3d764048258a772332f98d1f154e3001a1b89c9855cc8e37d37ec19c1d43",
+  "caption_variation": "Same 30 PNGs and same detailed caption. 2 descriptions + 6 name-only entries.",
+  "results": {
+    "summary": "comparison/summary.json",
+    "visual_review": "comparison/visual-review.csv",
+    "valid_images": 128,
+    "multiple_character_images": {
+      "control": 5,
+      "cfg-5": 4,
+      "cfg-6": 4,
+      "caption-25": 1
+    },
+    "paired_similarity_when_neither_image_has_multiple_characters": {
+      "cfg-5": {
+        "images": 27,
+        "baseline": 0.598234,
+        "candidate": 0.571371
+      },
+      "cfg-6": {
+        "images": 27,
+        "baseline": 0.598234,
+        "candidate": 0.588428
+      },
+      "caption-25": {
+        "images": 27,
+        "baseline": 0.598234,
+        "candidate": 0.584265
+      }
+    },
+    "historical_automatic_selection": {
+      "selection_priority": "Character similarity, with multi-character frequency reported separately.",
+      "retained_cfg": 7.5,
+      "retained_descriptive_caption_probability": 0.125,
+      "retained_weights": "../curated-ablation/text-3e-5/lora/pytorch_lora_weights.safetensors",
+      "single_character_alternative": {
+        "weights": "caption-25/lora/pytorch_lora_weights.safetensors",
+        "sha256": "10a7ea71a4b118745ab44a1ffc037e6b8b7c336c422899d8c7b794180d81689b",
+        "description": "Fewer multi-character images; lower mean character similarity in both cohorts."
+      }
+    }
+  },
+  "active_configuration": {
+    "selected_by": "user",
+    "group": "caption-25",
+    "cfg": 7.5,
+    "descriptive_caption_probability": 0.25,
+    "text_encoder_learning_rate": 3e-05,
+    "weights": "caption-25/lora/pytorch_lora_weights.safetensors",
+    "metadata": "caption-25-data/metadata.jsonl",
+    "optimization_metric": "Blinded human Nailong fidelity (1–5), with visual quality, prompt adherence, Naiwa similarity, and failures reported separately.",
+    "status": "best_current",
+    "full_caption_comparison": "../curated-caption-100/plan.json"
+  }
+}

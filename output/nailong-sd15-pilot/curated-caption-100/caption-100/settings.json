@@ -1,0 +1,6 @@
+{
+  "unet_lr": 0.0001,
+  "text_lr": 3e-05,
+  "unet_rank": 8,
+  "text_rank": 8
+}

@@ -1,0 +1,2543 @@
+{
+  "all": {
+    "images": 180,
+    "rater_records": 540,
+    "fidelity": {
+      "images": 180,
+      "mean": 3.3648148148148147,
+      "sd": 1.0185719377297342,
+      "at_least_4": 87
+    },
+    "quality": {
+      "images": 180,
+      "mean": 3.7296296296296294,
+      "sd": 0.5755076445191012,
+      "at_least_4": 99
+    },
+    "naiwa": {
+      "images": 177,
+      "mean": 1.822975517890772,
+      "sd": 0.4781059379544682,
+      "at_least_4": 0
+    },
+    "naiwa_fewer_than_three": 3,
+    "failure_any": 22,
+    "failure_all": 21,
+    "failure_rating_count": 64,
+    "checks_total": 720,
+    "checks_passed": 587,
+    "check_pass_by_item": [
+      206,
+      207,
+      174
+    ],
+    "checks_all_pass": 145
+  },
+  "by_run": {
+    "base": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 10,
+          "mean": 4.2,
+          "sd": 0.5018484351393875,
+          "at_least_4": 7
+        },
+        "naiwa": {
+          "images": 8,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 2,
+        "failure_any": 10,
+        "failure_all": 10,
+        "failure_rating_count": 30,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 1,
+          "mean": 1,
+          "sd": null,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 1,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 13,
+        "check_pass_by_item": [
+          6,
+          6,
+          1
+        ],
+        "checks_all_pass": 1
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.666666666666667,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.23570226039551626,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          5,
+          6
+        ],
+        "checks_all_pass": 5
+      }
+    },
+    "r1-n10": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.4,
+          "sd": 0.5837300238472753,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.2,
+          "sd": 0.6126243889817876,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 2.0,
+          "sd": 0.4444444444444444,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 0,
+        "failure_rating_count": 1,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.1666666666666665,
+          "sd": 1.1785113019775793,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.666666666666667,
+          "sd": 0.9428090415820635,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1.8333333333333333,
+          "sd": 1.178511301977579,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.1666666666666665,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          5,
+          4
+        ],
+        "checks_all_pass": 3
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.3333333333333335,
+          "sd": 0.9428090415820634,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 13,
+        "check_pass_by_item": [
+          6,
+          4,
+          3
+        ],
+        "checks_all_pass": 3
+      }
+    },
+    "r1-n30": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.5666666666666664,
+          "sd": 0.49814470603244204,
+          "at_least_4": 4
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.533333333333333,
+          "sd": 0.5018484351393874,
+          "at_least_4": 5
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 2.1333333333333333,
+          "sd": 0.32203059435976533,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.1666666666666665,
+          "sd": 0.7071067811865474,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          3,
+          6,
+          6
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.333333333333333,
+          "sd": 0.9428090415820635,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.7071067811865477,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 11,
+        "check_pass_by_item": [
+          5,
+          3,
+          3
+        ],
+        "checks_all_pass": 2
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      }
+    },
+    "r1-n60": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 4.2,
+          "sd": 0.2810913475705227,
+          "at_least_4": 10
+        },
+        "quality": {
+          "images": 10,
+          "mean": 4.033333333333333,
+          "sd": 0.10540925533894588,
+          "at_least_4": 10
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.9000000000000001,
+          "sd": 0.2249828525701843,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          3,
+          6,
+          6
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.23570226039551564,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 7,
+        "check_pass_by_item": [
+          3,
+          3,
+          1
+        ],
+        "checks_all_pass": 1
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          5,
+          6
+        ],
+        "checks_all_pass": 5
+      }
+    },
+    "r2-n10": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.4,
+          "sd": 0.6629526173411687,
+          "at_least_4": 4
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.533333333333333,
+          "sd": 0.4499657051403686,
+          "at_least_4": 3
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.6,
+          "sd": 0.2629368792488718,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.0,
+          "sd": 0.4714045207910319,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 6,
+        "check_pass_by_item": [
+          0,
+          0,
+          6
+        ],
+        "checks_all_pass": 0
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.6666666666666665,
+          "sd": 1.8856180831641267,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.166666666666667,
+          "sd": 1.178511301977579,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.3333333333333335,
+          "sd": 0.47140452079103173,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.6666666666666667,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 5,
+        "check_pass_by_item": [
+          3,
+          0,
+          2
+        ],
+        "checks_all_pass": 0
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      }
+    },
+    "r2-n30": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.7666666666666666,
+          "sd": 0.27442420078285484,
+          "at_least_4": 5
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.8,
+          "sd": 0.3583225665910466,
+          "at_least_4": 7
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.7,
+          "sd": 0.29186501192363773,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 1.4142135623730951,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.5,
+          "sd": 0.23570226039551564,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          6,
+          5
+        ],
+        "checks_all_pass": 5
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3,
+          "sd": 1.4142135623730951,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.0,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.7071067811865472,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 9,
+        "check_pass_by_item": [
+          3,
+          5,
+          1
+        ],
+        "checks_all_pass": 1
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      }
+    },
+    "r2-n60": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 4.166666666666667,
+          "sd": 0.5499719409228703,
+          "at_least_4": 8
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.7666666666666666,
+          "sd": 0.4172218523448575,
+          "at_least_4": 7
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.7,
+          "sd": 0.39907299991262163,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.333333333333333,
+          "sd": 0.9428090415820635,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 14,
+        "check_pass_by_item": [
+          3,
+          6,
+          5
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 1.4142135623730947,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.3333333333333335,
+          "sd": 1.885618083164127,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4.166666666666666,
+          "sd": 0.23570226039551564,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.5,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          6,
+          5
+        ],
+        "checks_all_pass": 5
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.166666666666666,
+          "sd": 0.23570226039551564,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.3333333333333335,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 14,
+        "check_pass_by_item": [
+          6,
+          5,
+          3
+        ],
+        "checks_all_pass": 3
+      }
+    },
+    "r3-n10": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.533333333333333,
+          "sd": 0.3912625969257557,
+          "at_least_4": 3
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.2,
+          "sd": 0.4216370213557839,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.7666666666666666,
+          "sd": 0.2744242007828549,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.1666666666666665,
+          "sd": 0.7071067811865474,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 14,
+        "check_pass_by_item": [
+          5,
+          3,
+          6
+        ],
+        "checks_all_pass": 2
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.6666666666666665,
+          "sd": 0.47140452079103173,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.6666666666666667,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 12,
+        "check_pass_by_item": [
+          6,
+          6,
+          0
+        ],
+        "checks_all_pass": 0
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          5,
+          6
+        ],
+        "checks_all_pass": 5
+      }
+    },
+    "r3-n30": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 3.7333333333333334,
+          "sd": 0.4388537257362556,
+          "at_least_4": 6
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.3,
+          "sd": 0.4567734398020992,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 1.7666666666666666,
+          "sd": 0.316227766016838,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 3,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.1666666666666665,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.166666666666667,
+          "sd": 1.178511301977579,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 0.9428090415820635,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.0,
+          "sd": 0.47140452079103173,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 9,
+        "check_pass_by_item": [
+          3,
+          3,
+          3
+        ],
+        "checks_all_pass": 2
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 2.833333333333333,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.23570226039551564,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      }
+    },
+    "r3-n60": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 4.1,
+          "sd": 0.2744242007828549,
+          "at_least_4": 9
+        },
+        "quality": {
+          "images": 10,
+          "mean": 3.9,
+          "sd": 0.3531166351571267,
+          "at_least_4": 8
+        },
+        "naiwa": {
+          "images": 10,
+          "mean": 2.033333333333333,
+          "sd": 0.24595492912420722,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.333333333333333,
+          "sd": 0.9428090415820635,
+          "at_least_4": 1
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 2.166666666666667,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 14,
+        "check_pass_by_item": [
+          3,
+          5,
+          6
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.666666666666667,
+          "sd": 0.47140452079103157,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.333333333333334,
+          "sd": 0.4714045207910319,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.8333333333333335,
+          "sd": 0.23570226039551578,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 3.5,
+          "sd": 0.7071067811865476,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 2,
+          "mean": 3.333333333333333,
+          "sd": 0.47140452079103157,
+          "at_least_4": 0
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.6666666666666665,
+          "sd": 0.47140452079103173,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 10,
+        "check_pass_by_item": [
+          4,
+          6,
+          0
+        ],
+        "checks_all_pass": 0
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 4.333333333333333,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.166666666666666,
+          "sd": 0.23570226039551564,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1.5,
+          "sd": 0.23570226039551595,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      }
+    }
+  },
+  "by_size": {
+    "base": {
+      "ID": {
+        "images": 10,
+        "rater_records": 30,
+        "fidelity": {
+          "images": 10,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 10,
+          "mean": 4.2,
+          "sd": 0.5018484351393875,
+          "at_least_4": 7
+        },
+        "naiwa": {
+          "images": 8,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 2,
+        "failure_any": 10,
+        "failure_all": 10,
+        "failure_rating_count": 30,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 1,
+          "mean": 1,
+          "sd": null,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 1,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 15,
+        "check_pass_by_item": [
+          6,
+          6,
+          3
+        ],
+        "checks_all_pass": 3
+      },
+      "N02": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 13,
+        "check_pass_by_item": [
+          6,
+          6,
+          1
+        ],
+        "checks_all_pass": 1
+      },
+      "N03": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.666666666666667,
+          "sd": 0.0,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 18,
+        "check_pass_by_item": [
+          6,
+          6,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N04": {
+        "images": 2,
+        "rater_records": 6,
+        "fidelity": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "quality": {
+          "images": 2,
+          "mean": 4.5,
+          "sd": 0.23570226039551626,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 2,
+          "mean": 1,
+          "sd": 0.0,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 2,
+        "failure_all": 2,
+        "failure_rating_count": 6,
+        "checks_total": 18,
+        "checks_passed": 17,
+        "check_pass_by_item": [
+          6,
+          5,
+          6
+        ],
+        "checks_all_pass": 5
+      }
+    },
+    "10": {
+      "ID": {
+        "images": 30,
+        "rater_records": 90,
+        "fidelity": {
+          "images": 30,
+          "mean": 3.4444444444444446,
+          "sd": 0.5419797209120918,
+          "at_least_4": 9
+        },
+        "quality": {
+          "images": 30,
+          "mean": 3.311111111111111,
+          "sd": 0.509926997504705,
+          "at_least_4": 7
+        },
+        "naiwa": {
+          "images": 30,
+          "mean": 1.788888888888889,
+          "sd": 0.3660217246795881,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 0,
+        "failure_rating_count": 1,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.111111111111111,
+          "sd": 0.7200822998230956,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.5555555555555554,
+          "sd": 0.40368671387966554,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.0555555555555554,
+          "sd": 0.6469300723559839,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 38,
+        "check_pass_by_item": [
+          11,
+          9,
+          18
+        ],
+        "checks_all_pass": 8
+      },
+      "N02": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.0,
+          "sd": 1.0954451150103324,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.5555555555555554,
+          "sd": 0.7200822998230956,
+          "at_least_4": 4
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 1.7222222222222223,
+          "sd": 0.4906533814626582,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 54,
+        "checks_passed": 54,
+        "check_pass_by_item": [
+          18,
+          18,
+          18
+        ],
+        "checks_all_pass": 18
+      },
+      "N03": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.2777777777777777,
+          "sd": 1.236781965275056,
+          "at_least_4": 4
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.5555555555555554,
+          "sd": 0.40368671387966554,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 1.5,
+          "sd": 0.27888667551135854,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 54,
+        "checks_passed": 32,
+        "check_pass_by_item": [
+          15,
+          11,
+          6
+        ],
+        "checks_all_pass": 3
+      },
+      "N04": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.388888888888889,
+          "sd": 0.7123253522144269,
+          "at_least_4": 3
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.7222222222222223,
+          "sd": 0.44305337860837524,
+          "at_least_4": 4
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.1666666666666665,
+          "sd": 0.45946829173634074,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 48,
+        "check_pass_by_item": [
+          18,
+          15,
+          15
+        ],
+        "checks_all_pass": 14
+      }
+    },
+    "30": {
+      "ID": {
+        "images": 30,
+        "rater_records": 90,
+        "fidelity": {
+          "images": 30,
+          "mean": 3.6888888888888887,
+          "sd": 0.4099652665722521,
+          "at_least_4": 15
+        },
+        "quality": {
+          "images": 30,
+          "mean": 3.5444444444444443,
+          "sd": 0.4753166585823875,
+          "at_least_4": 14
+        },
+        "naiwa": {
+          "images": 30,
+          "mean": 1.8666666666666667,
+          "sd": 0.35665538708128275,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.388888888888889,
+          "sd": 0.4430533786083752,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.888888888888889,
+          "sd": 0.65546138683345,
+          "at_least_4": 3
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.5555555555555554,
+          "sd": 0.5018484351393873,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 50,
+        "check_pass_by_item": [
+          15,
+          18,
+          17
+        ],
+        "checks_all_pass": 14
+      },
+      "N02": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3,
+          "sd": 0.8944271909999159,
+          "at_least_4": 2
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.7777777777777777,
+          "sd": 0.7793634629666747,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 1.6111111111111112,
+          "sd": 0.5741338081228362,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 48,
+        "check_pass_by_item": [
+          18,
+          18,
+          12
+        ],
+        "checks_all_pass": 12
+      },
+      "N03": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.5555555555555554,
+          "sd": 0.7200822998230956,
+          "at_least_4": 4
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.5,
+          "sd": 0.6236095644623235,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.0,
+          "sd": 0.421637021355784,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 29,
+        "check_pass_by_item": [
+          11,
+          11,
+          7
+        ],
+        "checks_all_pass": 5
+      },
+      "N04": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.2222222222222223,
+          "sd": 0.5018484351393874,
+          "at_least_4": 1
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.7222222222222223,
+          "sd": 0.32773069341672495,
+          "at_least_4": 3
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.1666666666666665,
+          "sd": 0.45946829173634074,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 51,
+        "check_pass_by_item": [
+          18,
+          18,
+          15
+        ],
+        "checks_all_pass": 15
+      }
+    },
+    "60": {
+      "ID": {
+        "images": 30,
+        "rater_records": 90,
+        "fidelity": {
+          "images": 30,
+          "mean": 4.155555555555556,
+          "sd": 0.378880518103957,
+          "at_least_4": 27
+        },
+        "quality": {
+          "images": 30,
+          "mean": 3.9,
+          "sd": 0.32928577068246717,
+          "at_least_4": 25
+        },
+        "naiwa": {
+          "images": 30,
+          "mean": 1.8777777777777778,
+          "sd": 0.32143515977760057,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 0,
+        "checks_passed": 0
+      },
+      "N01": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 4,
+          "sd": 0.6324555320336759,
+          "at_least_4": 5
+        },
+        "quality": {
+          "images": 6,
+          "mean": 4.388888888888889,
+          "sd": 0.6804138174397718,
+          "at_least_4": 4
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.2222222222222223,
+          "sd": 0.2721655269759087,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 43,
+        "check_pass_by_item": [
+          9,
+          17,
+          17
+        ],
+        "checks_all_pass": 9
+      },
+      "N02": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.5555555555555554,
+          "sd": 0.7200822998230955,
+          "at_least_4": 3
+        },
+        "quality": {
+          "images": 6,
+          "mean": 4.055555555555555,
+          "sd": 1.0835469874786576,
+          "at_least_4": 5
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 2.0555555555555554,
+          "sd": 0.32773069341672495,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 1,
+        "failure_all": 1,
+        "failure_rating_count": 3,
+        "checks_total": 54,
+        "checks_passed": 48,
+        "check_pass_by_item": [
+          18,
+          18,
+          12
+        ],
+        "checks_all_pass": 12
+      },
+      "N03": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 3.888888888888889,
+          "sd": 0.45542003404264875,
+          "at_least_4": 5
+        },
+        "quality": {
+          "images": 6,
+          "mean": 3.611111111111111,
+          "sd": 0.38968173148333735,
+          "at_least_4": 2
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 1.6666666666666667,
+          "sd": 0.29814239699997197,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 34,
+        "check_pass_by_item": [
+          13,
+          15,
+          6
+        ],
+        "checks_all_pass": 6
+      },
+      "N04": {
+        "images": 6,
+        "rater_records": 18,
+        "fidelity": {
+          "images": 6,
+          "mean": 4.111111111111111,
+          "sd": 0.65546138683345,
+          "at_least_4": 5
+        },
+        "quality": {
+          "images": 6,
+          "mean": 4.055555555555555,
+          "sd": 0.2509242175696936,
+          "at_least_4": 5
+        },
+        "naiwa": {
+          "images": 6,
+          "mean": 1.8888888888888888,
+          "sd": 0.40368671387966565,
+          "at_least_4": 0
+        },
+        "naiwa_fewer_than_three": 0,
+        "failure_any": 0,
+        "failure_all": 0,
+        "failure_rating_count": 0,
+        "checks_total": 54,
+        "checks_passed": 49,
+        "check_pass_by_item": [
+          18,
+          16,
+          15
+        ],
+        "checks_all_pass": 14
+      }
+    }
+  },
+  "agreement": {
+    "fidelity": {
+      "images": 180,
+      "units": 180,
+      "alpha": 0.8060939305936691,
+      "ci": null,
+      "pairs": 540,
+      "exact": 0.7722222222222223,
+      "within_one": 0.9944444444444445
+    },
+    "quality": {
+      "images": 180,
+      "units": 180,
+      "alpha": 0.7016698739989722,
+      "ci": null,
+      "pairs": 540,
+      "exact": 0.762962962962963,
+      "within_one": 1.0
+    },
+    "naiwa": {
+      "images": 177,
+      "units": 177,
+      "alpha": 0.49643231022686285,
+      "ci": null,
+      "pairs": 531,
+      "exact": 0.6685499058380414,
+      "within_one": 1.0
+    },
+    "failure": {
+      "images": 180,
+      "units": 180,
+      "alpha": 0.9823069852941176,
+      "ci": null,
+      "pairs": 540,
+      "exact": 0.9962962962962963,
+      "within_one": null
+    },
+    "checks": {
+      "images": 80,
+      "units": 240,
+      "alpha": 0.7789704243573158,
+      "ci": null,
+      "pairs": 720,
+      "exact": 0.9333333333333333,
+      "within_one": null
+    }
+  },
+  "identity_agreement": {
+    "fidelity": {
+      "images": 100,
+      "units": 100,
+      "alpha": 0.7007374313940724,
+      "ci": null,
+      "pairs": 300,
+      "exact": 0.7233333333333334,
+      "within_one": 0.99
+    },
+    "quality": {
+      "images": 100,
+      "units": 100,
+      "alpha": 0.7309930934818629,
+      "ci": null,
+      "pairs": 300,
+      "exact": 0.8,
+      "within_one": 1.0
+    },
+    "naiwa": {
+      "images": 98,
+      "units": 98,
+      "alpha": 0.38840174268156247,
+      "ci": null,
+      "pairs": 294,
+      "exact": 0.6802721088435374,
+      "within_one": 1.0
+    },
+    "failure": {
+      "images": 100,
+      "units": 100,
+      "alpha": 0.9641443818203621,
+      "ci": null,
+      "pairs": 300,
+      "exact": 0.9933333333333333,
+      "within_one": null
+    },
+    "checks": {
+      "images": 0,
+      "units": 0,
+      "alpha": null,
+      "ci": null,
+      "pairs": 0,
+      "exact": null,
+      "within_one": null
+    }
+  },
+  "trained_identity_agreement": {
+    "fidelity": {
+      "images": 90,
+      "units": 90,
+      "alpha": 0.5453805266834908,
+      "ci": null,
+      "pairs": 270,
+      "exact": 0.6925925925925925,
+      "within_one": 0.9888888888888889
+    },
+    "quality": {
+      "images": 90,
+      "units": 90,
+      "alpha": 0.7560042662550461,
+      "ci": null,
+      "pairs": 270,
+      "exact": 0.8444444444444444,
+      "within_one": 1.0
+    },
+    "naiwa": {
+      "images": 90,
+      "units": 90,
+      "alpha": 0.23566952309869948,
+      "ci": null,
+      "pairs": 270,
+      "exact": 0.6518518518518519,
+      "within_one": 1.0
+    },
+    "failure": {
+      "images": 90,
+      "units": 90,
+      "alpha": 0.0,
+      "ci": null,
+      "pairs": 270,
+      "exact": 0.9925925925925926,
+      "within_one": null
+    },
+    "checks": {
+      "images": 0,
+      "units": 0,
+      "alpha": null,
+      "ci": null,
+      "pairs": 0,
+      "exact": null,
+      "within_one": null
+    }
+  },
+  "checks_by_task": {
+    "N01": {
+      "images": 20,
+      "units": 60,
+      "alpha": 0.8557614826752619,
+      "ci": null,
+      "pairs": 180,
+      "exact": 0.9555555555555556,
+      "within_one": null
+    },
+    "N02": {
+      "images": 20,
+      "units": 60,
+      "alpha": 0.9354023818116204,
+      "ci": null,
+      "pairs": 180,
+      "exact": 0.9888888888888889,
+      "within_one": null
+    },
+    "N03": {
+      "images": 20,
+      "units": 60,
+      "alpha": 0.6690001320829481,
+      "ci": null,
+      "pairs": 180,
+      "exact": 0.8444444444444444,
+      "within_one": null
+    },
+    "N04": {
+      "images": 20,
+      "units": 60,
+      "alpha": 0.6383838383838384,
+      "ci": null,
+      "pairs": 180,
+      "exact": 0.9444444444444444,
+      "within_one": null
+    }
+  }
+}

@@ -1,0 +1,65 @@
+column,prompt_id,seed,text,filtered,file
+base,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base_B01_1798935131.png
+base,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base_B01_1584924570.png
+base,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base_B01_474898962.png
+base,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,base_B01_2983795210.png
+base,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base_B02_1798935131.png
+base,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base_B02_1584924570.png
+base,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base_B02_474898962.png
+base,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,base_B02_2983795210.png
+base,N01,106335033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,base_N01_106335033.png
+base,N01,2737697033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,base_N01_2737697033.png
+base,N02,106335033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,base_N02_106335033.png
+base,N02,2737697033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,base_N02_2737697033.png
+base,N03,106335033,a nlchar 3D cartoon dragon sitting and reading an open book,0,base_N03_106335033.png
+base,N03,2737697033,a nlchar 3D cartoon dragon sitting and reading an open book,0,base_N03_2737697033.png
+base,N04,106335033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,base_N04_106335033.png
+base,N04,2737697033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,base_N04_2737697033.png
+old-600,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600_B01_1798935131.png
+old-600,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600_B01_1584924570.png
+old-600,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600_B01_474898962.png
+old-600,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,old-600_B01_2983795210.png
+old-600,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600_B02_1798935131.png
+old-600,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600_B02_1584924570.png
+old-600,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600_B02_474898962.png
+old-600,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,old-600_B02_2983795210.png
+old-600,N01,106335033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,old-600_N01_106335033.png
+old-600,N01,2737697033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,old-600_N01_2737697033.png
+old-600,N02,106335033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,old-600_N02_106335033.png
+old-600,N02,2737697033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,old-600_N02_2737697033.png
+old-600,N03,106335033,a nlchar 3D cartoon dragon sitting and reading an open book,0,old-600_N03_106335033.png
+old-600,N03,2737697033,a nlchar 3D cartoon dragon sitting and reading an open book,0,old-600_N03_2737697033.png
+old-600,N04,106335033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,old-600_N04_106335033.png
+old-600,N04,2737697033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,old-600_N04_2737697033.png
+dragon-600,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-600_B01_1798935131.png
+dragon-600,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-600_B01_1584924570.png
+dragon-600,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-600_B01_474898962.png
+dragon-600,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-600_B01_2983795210.png
+dragon-600,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-600_B02_1798935131.png
+dragon-600,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-600_B02_1584924570.png
+dragon-600,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-600_B02_474898962.png
+dragon-600,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-600_B02_2983795210.png
+dragon-600,N01,106335033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,dragon-600_N01_106335033.png
+dragon-600,N01,2737697033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,dragon-600_N01_2737697033.png
+dragon-600,N02,106335033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,dragon-600_N02_106335033.png
+dragon-600,N02,2737697033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,dragon-600_N02_2737697033.png
+dragon-600,N03,106335033,a nlchar 3D cartoon dragon sitting and reading an open book,0,dragon-600_N03_106335033.png
+dragon-600,N03,2737697033,a nlchar 3D cartoon dragon sitting and reading an open book,0,dragon-600_N03_2737697033.png
+dragon-600,N04,106335033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",1,dragon-600_N04_106335033.png
+dragon-600,N04,2737697033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,dragon-600_N04_2737697033.png
+dragon-1200,B01,1798935131,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-1200_B01_1798935131.png
+dragon-1200,B01,1584924570,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-1200_B01_1584924570.png
+dragon-1200,B01,474898962,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-1200_B01_474898962.png
+dragon-1200,B01,2983795210,"a nlchar 3D cartoon dragon, standing, full body, front view, plain background",0,dragon-1200_B01_2983795210.png
+dragon-1200,B02,1798935131,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-1200_B02_1798935131.png
+dragon-1200,B02,1584924570,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",1,dragon-1200_B02_1584924570.png
+dragon-1200,B02,474898962,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-1200_B02_474898962.png
+dragon-1200,B02,2983795210,"a nlchar 3D cartoon dragon, sitting, full body, front view, plain background",0,dragon-1200_B02_2983795210.png
+dragon-1200,N01,106335033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,dragon-1200_N01_106335033.png
+dragon-1200,N01,2737697033,"a nlchar 3D cartoon dragon holding a red ball, full body",0,dragon-1200_N01_2737697033.png
+dragon-1200,N02,106335033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,dragon-1200_N02_106335033.png
+dragon-1200,N02,2737697033,"a nlchar 3D cartoon dragon wearing a blue hat, full body",0,dragon-1200_N02_2737697033.png
+dragon-1200,N03,106335033,a nlchar 3D cartoon dragon sitting and reading an open book,0,dragon-1200_N03_106335033.png
+dragon-1200,N03,2737697033,a nlchar 3D cartoon dragon sitting and reading an open book,0,dragon-1200_N03_2737697033.png
+dragon-1200,N04,106335033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,dragon-1200_N04_106335033.png
+dragon-1200,N04,2737697033,"a nlchar 3D cartoon dragon standing in a snowy field, full body",0,dragon-1200_N04_2737697033.png

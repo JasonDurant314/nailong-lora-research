@@ -1,0 +1,26 @@
+[
+  {
+    "rater": 1,
+    "html": "C:\\Users\\HUAWEI\\Desktop\\大二上\\大英四\\output\\人工盲评_HTML\\评分者1\\评分者1_盲评.html",
+    "fingerprint": "9df64a32b997f5593e72",
+    "sha256": "1105a73a8160feaa95e051c21f1d760787a6fb2bb4527ec472d67a59058286f2"
+  },
+  {
+    "rater": 2,
+    "html": "C:\\Users\\HUAWEI\\Desktop\\大二上\\大英四\\output\\人工盲评_HTML\\评分者2\\评分者2_盲评.html",
+    "fingerprint": "fc2b3bef93a96231a80c",
+    "sha256": "63f5b9dc325724ea4512be251eebd4009845374584639f8ac7e8b69bae65dbde"
+  },
+  {
+    "rater": 3,
+    "html": "C:\\Users\\HUAWEI\\Desktop\\大二上\\大英四\\output\\人工盲评_HTML\\评分者3\\评分者3_盲评.html",
+    "fingerprint": "524041628ea413b92b03",
+    "sha256": "e935f5f3da354f013a43d8e94f29f3d4c969e77c4c73a4560a556bcc2bdb46c4"
+  },
+  {
+    "rater": 4,
+    "html": "C:\\Users\\HUAWEI\\Desktop\\大二上\\大英四\\output\\人工盲评_HTML\\评分者4\\评分者4_盲评.html",
+    "fingerprint": "7589e0eb879d21e713de",
+    "sha256": "21915cca66d1a83cbbd501602a61412adce54e4ad27ebb92afbc7298bcdd699b"
+  }
+]

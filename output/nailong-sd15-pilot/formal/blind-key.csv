@@ -1,0 +1,601 @@
+﻿image_id,run_id,prompt_id,seed,file,dataset_size,test,prompt_text
+G0001,r3-n30,B01,1800672447,r3-n30_B01_1800672447.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0002,r2-n30,ID,1896741578,r2-n30_ID_1896741578.png,30,identity,奶龙
+G0003,r3-n60,ID,2736171546,r3-n60_ID_2736171546.png,60,identity,奶龙
+G0004,r1-n60,N01,2882931813,r1-n60_N01_2882931813.png,60,novel,"奶龙 holding a red ball, full body"
+G0005,r2-n60,N04,773390435,r2-n60_N04_773390435.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0006,r3-n10,N03,2882931813,r3-n10_N03_2882931813.png,10,novel,奶龙 sitting and reading an open book
+G0007,r1-n60,B01,2445214817,r1-n60_B01_2445214817.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0008,r1-n10,N03,425186534,r1-n10_N03_425186534.png,10,novel,奶龙 sitting and reading an open book
+G0009,r2-n10,N04,2017520912,r2-n10_N04_2017520912.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0010,r1-n30,N03,3161388420,r1-n30_N03_3161388420.png,30,novel,奶龙 sitting and reading an open book
+G0011,r3-n30,ID,1800419203,r3-n30_ID_1800419203.png,30,identity,奶龙
+G0012,r1-n10,B02,1800672447,r1-n10_B02_1800672447.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0013,base,B01,1061690952,base_B01_1061690952.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0014,r2-n30,N02,2017520912,r2-n30_N02_2017520912.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0015,r1-n30,ID,2736171546,r1-n30_ID_2736171546.png,30,identity,奶龙
+G0016,r3-n60,N03,425186534,r3-n60_N03_425186534.png,60,novel,奶龙 sitting and reading an open book
+G0017,base,B02,2445214817,base_B02_2445214817.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0018,r1-n60,ID,2524657257,r1-n60_ID_2524657257.png,60,identity,奶龙
+G0019,r1-n30,B02,2798900343,r1-n30_B02_2798900343.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0020,r2-n30,B01,1242516152,r2-n30_B01_1242516152.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0021,base,B02,2798900343,base_B02_2798900343.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0022,base,ID,3931748222,base_ID_3931748222.png,0,identity,奶龙
+G0023,r1-n60,ID,1517455798,r1-n60_ID_1517455798.png,60,identity,奶龙
+G0024,r3-n30,B01,3537370338,r3-n30_B01_3537370338.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0025,base,N03,2017520912,base_N03_2017520912.png,0,novel,奶龙 sitting and reading an open book
+G0026,r1-n30,N04,3161388420,r1-n30_N04_3161388420.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0027,r2-n30,N02,3161388420,r2-n30_N02_3161388420.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0028,r1-n60,B02,1691894405,r1-n60_B02_1691894405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0029,r2-n30,B02,3537370338,r2-n30_B02_3537370338.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0030,r1-n10,ID,1906345332,r1-n10_ID_1906345332.png,10,identity,奶龙
+G0031,r3-n10,N02,773390435,r3-n10_N02_773390435.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0032,r2-n10,B01,1800672447,r2-n10_B01_1800672447.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0033,r1-n10,B01,3537370338,r1-n10_B01_3537370338.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0034,r2-n30,B02,2814294071,r2-n30_B02_2814294071.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0035,r3-n10,B01,996846405,r3-n10_B01_996846405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0036,r1-n10,ID,2134443058,r1-n10_ID_2134443058.png,10,identity,奶龙
+G0037,r1-n10,ID,701535348,r1-n10_ID_701535348.png,10,identity,奶龙
+G0038,r3-n30,ID,2845234650,r3-n30_ID_2845234650.png,30,identity,奶龙
+G0039,r3-n10,B01,2798900343,r3-n10_B01_2798900343.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0040,r3-n30,N01,3161388420,r3-n30_N01_3161388420.png,30,novel,"奶龙 holding a red ball, full body"
+G0041,r2-n60,N03,773390435,r2-n60_N03_773390435.png,60,novel,奶龙 sitting and reading an open book
+G0042,r1-n30,B01,2814294071,r1-n30_B01_2814294071.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0043,r1-n30,B01,3537370338,r1-n30_B01_3537370338.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0044,base,ID,1857805347,base_ID_1857805347.png,0,identity,奶龙
+G0045,base,ID,836876111,base_ID_836876111.png,0,identity,奶龙
+G0046,r2-n10,ID,1896741578,r2-n10_ID_1896741578.png,10,identity,奶龙
+G0047,base,B02,3042649867,base_B02_3042649867.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0048,r1-n60,B02,1800672447,r1-n60_B02_1800672447.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0049,r3-n30,ID,2134443058,r3-n30_ID_2134443058.png,30,identity,奶龙
+G0050,r2-n30,N04,2017520912,r2-n30_N04_2017520912.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0051,r2-n60,B02,2814294071,r2-n60_B02_2814294071.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0052,r2-n30,N01,2882931813,r2-n30_N01_2882931813.png,30,novel,"奶龙 holding a red ball, full body"
+G0053,r1-n60,B02,2445214817,r1-n60_B02_2445214817.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0054,r3-n10,ID,1016107679,r3-n10_ID_1016107679.png,10,identity,奶龙
+G0055,r3-n10,B02,1691894405,r3-n10_B02_1691894405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0056,r2-n60,N02,3161388420,r2-n60_N02_3161388420.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0057,r2-n10,ID,1857805347,r2-n10_ID_1857805347.png,10,identity,奶龙
+G0058,r3-n10,B01,3042649867,r3-n10_B01_3042649867.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0059,r1-n60,B02,3537370338,r1-n60_B02_3537370338.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0060,r3-n30,N01,2882931813,r3-n30_N01_2882931813.png,30,novel,"奶龙 holding a red ball, full body"
+G0061,r3-n10,ID,1888795576,r3-n10_ID_1888795576.png,10,identity,奶龙
+G0062,r3-n60,N01,425186534,r3-n60_N01_425186534.png,60,novel,"奶龙 holding a red ball, full body"
+G0063,r3-n10,N03,2017520912,r3-n10_N03_2017520912.png,10,novel,奶龙 sitting and reading an open book
+G0064,r1-n60,N03,2882931813,r1-n60_N03_2882931813.png,60,novel,奶龙 sitting and reading an open book
+G0065,r3-n10,ID,110927910,r3-n10_ID_110927910.png,10,identity,奶龙
+G0066,r2-n10,N02,425186534,r2-n10_N02_425186534.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0067,base,N02,2017520912,base_N02_2017520912.png,0,novel,"奶龙 wearing a blue hat, full body"
+G0068,r1-n10,ID,836876111,r1-n10_ID_836876111.png,10,identity,奶龙
+G0069,r3-n10,N02,3161388420,r3-n10_N02_3161388420.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0070,r3-n30,N01,425186534,r3-n30_N01_425186534.png,30,novel,"奶龙 holding a red ball, full body"
+G0071,r3-n60,N04,773390435,r3-n60_N04_773390435.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0072,r1-n10,ID,1517455798,r1-n10_ID_1517455798.png,10,identity,奶龙
+G0073,base,ID,841105386,base_ID_841105386.png,0,identity,奶龙
+G0074,base,ID,1517455798,base_ID_1517455798.png,0,identity,奶龙
+G0075,r3-n60,ID,2845234650,r3-n60_ID_2845234650.png,60,identity,奶龙
+G0076,r3-n30,N04,2017520912,r3-n30_N04_2017520912.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0077,r3-n10,B01,3537370338,r3-n10_B01_3537370338.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0078,base,ID,110927910,base_ID_110927910.png,0,identity,奶龙
+G0079,r2-n10,N03,425186534,r2-n10_N03_425186534.png,10,novel,奶龙 sitting and reading an open book
+G0080,r2-n30,N02,425186534,r2-n30_N02_425186534.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0081,r1-n60,B02,3042649867,r1-n60_B02_3042649867.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0082,r1-n10,N01,425186534,r1-n10_N01_425186534.png,10,novel,"奶龙 holding a red ball, full body"
+G0083,r2-n30,N01,2017520912,r2-n30_N01_2017520912.png,30,novel,"奶龙 holding a red ball, full body"
+G0084,r3-n60,N01,773390435,r3-n60_N01_773390435.png,60,novel,"奶龙 holding a red ball, full body"
+G0085,r2-n60,N01,2882931813,r2-n60_N01_2882931813.png,60,novel,"奶龙 holding a red ball, full body"
+G0086,r2-n30,ID,701535348,r2-n30_ID_701535348.png,30,identity,奶龙
+G0087,r1-n60,B01,1242516152,r1-n60_B01_1242516152.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0088,r3-n60,ID,3264401665,r3-n60_ID_3264401665.png,60,identity,奶龙
+G0089,r3-n60,ID,110927910,r3-n60_ID_110927910.png,60,identity,奶龙
+G0090,r2-n30,N01,3161388420,r2-n30_N01_3161388420.png,30,novel,"奶龙 holding a red ball, full body"
+G0091,r1-n30,ID,1800419203,r1-n30_ID_1800419203.png,30,identity,奶龙
+G0092,r3-n30,B01,1242516152,r3-n30_B01_1242516152.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0093,r1-n60,ID,836876111,r1-n60_ID_836876111.png,60,identity,奶龙
+G0094,r3-n60,B01,996846405,r3-n60_B01_996846405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0095,r1-n10,B01,2798900343,r1-n10_B01_2798900343.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0096,base,B01,3537370338,base_B01_3537370338.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0097,r2-n30,ID,110927910,r2-n30_ID_110927910.png,30,identity,奶龙
+G0098,r2-n60,B02,3537370338,r2-n60_B02_3537370338.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0099,base,B02,1800672447,base_B02_1800672447.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0100,base,B01,2798900343,base_B01_2798900343.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0101,base,ID,134240371,base_ID_134240371.png,0,identity,奶龙
+G0102,r3-n30,B01,996846405,r3-n30_B01_996846405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0103,r1-n30,B01,2798900343,r1-n30_B01_2798900343.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0104,r2-n60,ID,1857805347,r2-n60_ID_1857805347.png,60,identity,奶龙
+G0105,r1-n60,ID,3931748222,r1-n60_ID_3931748222.png,60,identity,奶龙
+G0106,r3-n60,N02,773390435,r3-n60_N02_773390435.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0107,r3-n10,N02,425186534,r3-n10_N02_425186534.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0108,r1-n30,N02,773390435,r1-n30_N02_773390435.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0109,r2-n30,ID,3264401665,r2-n30_ID_3264401665.png,30,identity,奶龙
+G0110,r3-n30,N02,2017520912,r3-n30_N02_2017520912.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0111,r3-n10,ID,3386031584,r3-n10_ID_3386031584.png,10,identity,奶龙
+G0112,r2-n60,N01,425186534,r2-n60_N01_425186534.png,60,novel,"奶龙 holding a red ball, full body"
+G0113,base,ID,3264401665,base_ID_3264401665.png,0,identity,奶龙
+G0114,r1-n30,B01,1242516152,r1-n30_B01_1242516152.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0115,r1-n10,N01,2017520912,r1-n10_N01_2017520912.png,10,novel,"奶龙 holding a red ball, full body"
+G0116,r1-n10,B01,996846405,r1-n10_B01_996846405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0117,r2-n60,ID,134240371,r2-n60_ID_134240371.png,60,identity,奶龙
+G0118,r3-n10,ID,1857805347,r3-n10_ID_1857805347.png,10,identity,奶龙
+G0119,r1-n60,ID,1888795576,r1-n60_ID_1888795576.png,60,identity,奶龙
+G0120,r3-n60,N01,2882931813,r3-n60_N01_2882931813.png,60,novel,"奶龙 holding a red ball, full body"
+G0121,r3-n60,B01,2814294071,r3-n60_B01_2814294071.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0122,r1-n10,N03,773390435,r1-n10_N03_773390435.png,10,novel,奶龙 sitting and reading an open book
+G0123,r1-n10,ID,2736171546,r1-n10_ID_2736171546.png,10,identity,奶龙
+G0124,r1-n30,N01,2017520912,r1-n30_N01_2017520912.png,30,novel,"奶龙 holding a red ball, full body"
+G0125,r1-n30,ID,2332071587,r1-n30_ID_2332071587.png,30,identity,奶龙
+G0126,r3-n30,N02,2882931813,r3-n30_N02_2882931813.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0127,r2-n30,B01,2445214817,r2-n30_B01_2445214817.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0128,r3-n30,ID,1906345332,r3-n30_ID_1906345332.png,30,identity,奶龙
+G0129,r2-n60,ID,701535348,r2-n60_ID_701535348.png,60,identity,奶龙
+G0130,r1-n30,B01,3042649867,r1-n30_B01_3042649867.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0131,r3-n60,N04,425186534,r3-n60_N04_425186534.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0132,base,N01,425186534,base_N01_425186534.png,0,novel,"奶龙 holding a red ball, full body"
+G0133,r1-n30,B02,2445214817,r1-n30_B02_2445214817.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0134,r1-n60,N03,3161388420,r1-n60_N03_3161388420.png,60,novel,奶龙 sitting and reading an open book
+G0135,r2-n10,B01,1691894405,r2-n10_B01_1691894405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0136,r3-n30,N04,425186534,r3-n30_N04_425186534.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0137,r1-n30,B01,2445214817,r1-n30_B01_2445214817.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0138,r3-n10,ID,2845234650,r3-n10_ID_2845234650.png,10,identity,奶龙
+G0139,r1-n60,B01,2814294071,r1-n60_B01_2814294071.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0140,r1-n10,N04,2882931813,r1-n10_N04_2882931813.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0141,r2-n10,B01,996846405,r2-n10_B01_996846405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0142,r3-n10,ID,1896741578,r3-n10_ID_1896741578.png,10,identity,奶龙
+G0143,r1-n10,N04,773390435,r1-n10_N04_773390435.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0144,r1-n60,N03,2017520912,r1-n60_N03_2017520912.png,60,novel,奶龙 sitting and reading an open book
+G0145,r1-n10,B02,996846405,r1-n10_B02_996846405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0146,base,B01,1800672447,base_B01_1800672447.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0147,r1-n60,ID,701535348,r1-n60_ID_701535348.png,60,identity,奶龙
+G0148,r3-n10,B02,3042649867,r3-n10_B02_3042649867.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0149,r1-n60,B01,3042649867,r1-n60_B01_3042649867.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0150,r2-n30,N03,3161388420,r2-n30_N03_3161388420.png,30,novel,奶龙 sitting and reading an open book
+G0151,r2-n10,ID,2524657257,r2-n10_ID_2524657257.png,10,identity,奶龙
+G0152,base,B02,1242516152,base_B02_1242516152.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0153,base,N02,425186534,base_N02_425186534.png,0,novel,"奶龙 wearing a blue hat, full body"
+G0154,r3-n10,B01,1691894405,r3-n10_B01_1691894405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0155,r1-n60,N02,3161388420,r1-n60_N02_3161388420.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0156,r3-n30,B02,2814294071,r3-n30_B02_2814294071.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0157,r2-n30,N02,2882931813,r2-n30_N02_2882931813.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0158,base,N01,2882931813,base_N01_2882931813.png,0,novel,"奶龙 holding a red ball, full body"
+G0159,r3-n30,ID,134240371,r3-n30_ID_134240371.png,30,identity,奶龙
+G0160,r1-n60,ID,2134443058,r1-n60_ID_2134443058.png,60,identity,奶龙
+G0161,r3-n60,B02,3537370338,r3-n60_B02_3537370338.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0162,r1-n30,B02,1800672447,r1-n30_B02_1800672447.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0163,r3-n60,B02,1691894405,r3-n60_B02_1691894405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0164,r3-n10,ID,1906345332,r3-n10_ID_1906345332.png,10,identity,奶龙
+G0165,r2-n10,ID,841105386,r2-n10_ID_841105386.png,10,identity,奶龙
+G0166,r2-n30,ID,1906345332,r2-n30_ID_1906345332.png,30,identity,奶龙
+G0167,r2-n60,ID,2332071587,r2-n60_ID_2332071587.png,60,identity,奶龙
+G0168,r3-n10,N03,3161388420,r3-n10_N03_3161388420.png,10,novel,奶龙 sitting and reading an open book
+G0169,r3-n60,N03,3161388420,r3-n60_N03_3161388420.png,60,novel,奶龙 sitting and reading an open book
+G0170,r3-n30,ID,1857805347,r3-n30_ID_1857805347.png,30,identity,奶龙
+G0171,r1-n10,B02,3537370338,r1-n10_B02_3537370338.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0172,r1-n10,ID,1896741578,r1-n10_ID_1896741578.png,10,identity,奶龙
+G0173,r2-n10,B02,2798900343,r2-n10_B02_2798900343.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0174,r2-n60,N01,773390435,r2-n60_N01_773390435.png,60,novel,"奶龙 holding a red ball, full body"
+G0175,r3-n30,B02,1800672447,r3-n30_B02_1800672447.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0176,base,N04,2017520912,base_N04_2017520912.png,0,novel,"奶龙 standing in a snowy field, full body"
+G0177,r3-n60,B01,1061690952,r3-n60_B01_1061690952.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0178,r2-n60,ID,3931748222,r2-n60_ID_3931748222.png,60,identity,奶龙
+G0179,r3-n10,B02,3537370338,r3-n10_B02_3537370338.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0180,r2-n60,B01,2798900343,r2-n60_B01_2798900343.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0181,r2-n30,N03,773390435,r2-n30_N03_773390435.png,30,novel,奶龙 sitting and reading an open book
+G0182,r1-n60,N04,773390435,r1-n60_N04_773390435.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0183,r1-n30,N04,2017520912,r1-n30_N04_2017520912.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0184,base,ID,701535348,base_ID_701535348.png,0,identity,奶龙
+G0185,r3-n10,ID,2524657257,r3-n10_ID_2524657257.png,10,identity,奶龙
+G0186,r1-n30,N02,3161388420,r1-n30_N02_3161388420.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0187,r1-n60,N04,2882931813,r1-n60_N04_2882931813.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0188,r2-n60,N03,2017520912,r2-n60_N03_2017520912.png,60,novel,奶龙 sitting and reading an open book
+G0189,r2-n30,ID,2524657257,r2-n30_ID_2524657257.png,30,identity,奶龙
+G0190,r2-n30,B02,2798900343,r2-n30_B02_2798900343.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0191,r2-n30,N01,425186534,r2-n30_N01_425186534.png,30,novel,"奶龙 holding a red ball, full body"
+G0192,r2-n60,ID,2134443058,r2-n60_ID_2134443058.png,60,identity,奶龙
+G0193,r2-n10,B02,2814294071,r2-n10_B02_2814294071.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0194,base,N04,2882931813,base_N04_2882931813.png,0,novel,"奶龙 standing in a snowy field, full body"
+G0195,r3-n30,ID,2524657257,r3-n30_ID_2524657257.png,30,identity,奶龙
+G0196,r2-n10,B02,1242516152,r2-n10_B02_1242516152.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0197,r2-n10,B02,996846405,r2-n10_B02_996846405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0198,r3-n30,ID,1896741578,r3-n30_ID_1896741578.png,30,identity,奶龙
+G0199,r3-n60,B02,2814294071,r3-n60_B02_2814294071.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0200,r3-n60,N03,2017520912,r3-n60_N03_2017520912.png,60,novel,奶龙 sitting and reading an open book
+G0201,r2-n10,N04,3161388420,r2-n10_N04_3161388420.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0202,r3-n60,ID,1016107679,r3-n60_ID_1016107679.png,60,identity,奶龙
+G0203,r3-n60,ID,3931748222,r3-n60_ID_3931748222.png,60,identity,奶龙
+G0204,r1-n60,ID,110927910,r1-n60_ID_110927910.png,60,identity,奶龙
+G0205,r2-n30,B01,1691894405,r2-n30_B01_1691894405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0206,r3-n30,B01,1061690952,r3-n30_B01_1061690952.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0207,r2-n30,ID,2134443058,r2-n30_ID_2134443058.png,30,identity,奶龙
+G0208,r2-n30,ID,2736171546,r2-n30_ID_2736171546.png,30,identity,奶龙
+G0209,r3-n60,N02,425186534,r3-n60_N02_425186534.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0210,r1-n10,B02,3042649867,r1-n10_B02_3042649867.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0211,r3-n30,N03,2882931813,r3-n30_N03_2882931813.png,30,novel,奶龙 sitting and reading an open book
+G0212,r3-n60,B02,2798900343,r3-n60_B02_2798900343.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0213,base,B01,996846405,base_B01_996846405.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0214,r1-n10,N03,3161388420,r1-n10_N03_3161388420.png,10,novel,奶龙 sitting and reading an open book
+G0215,r1-n10,ID,3386031584,r1-n10_ID_3386031584.png,10,identity,奶龙
+G0216,r3-n30,N02,3161388420,r3-n30_N02_3161388420.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0217,r2-n10,B01,3537370338,r2-n10_B01_3537370338.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0218,r3-n10,B01,2445214817,r3-n10_B01_2445214817.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0219,r2-n30,ID,1888795576,r2-n30_ID_1888795576.png,30,identity,奶龙
+G0220,r2-n60,ID,841105386,r2-n60_ID_841105386.png,60,identity,奶龙
+G0221,r2-n60,ID,1517455798,r2-n60_ID_1517455798.png,60,identity,奶龙
+G0222,r1-n30,ID,3931748222,r1-n30_ID_3931748222.png,30,identity,奶龙
+G0223,r3-n10,B02,2814294071,r3-n10_B02_2814294071.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0224,r1-n30,B02,1061690952,r1-n30_B02_1061690952.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0225,r1-n10,N02,2017520912,r1-n10_N02_2017520912.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0226,r1-n30,ID,134240371,r1-n30_ID_134240371.png,30,identity,奶龙
+G0227,r3-n30,ID,3931748222,r3-n30_ID_3931748222.png,30,identity,奶龙
+G0228,r3-n10,ID,3931748222,r3-n10_ID_3931748222.png,10,identity,奶龙
+G0229,r1-n30,N03,2882931813,r1-n30_N03_2882931813.png,30,novel,奶龙 sitting and reading an open book
+G0230,r2-n60,ID,1906345332,r2-n60_ID_1906345332.png,60,identity,奶龙
+G0231,r3-n60,ID,134240371,r3-n60_ID_134240371.png,60,identity,奶龙
+G0232,r3-n60,B02,1800672447,r3-n60_B02_1800672447.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0233,r3-n30,N03,3161388420,r3-n30_N03_3161388420.png,30,novel,奶龙 sitting and reading an open book
+G0234,r3-n10,ID,841105386,r3-n10_ID_841105386.png,10,identity,奶龙
+G0235,r2-n30,N01,773390435,r2-n30_N01_773390435.png,30,novel,"奶龙 holding a red ball, full body"
+G0236,r3-n30,B02,1691894405,r3-n30_B02_1691894405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0237,r2-n60,ID,836876111,r2-n60_ID_836876111.png,60,identity,奶龙
+G0238,r3-n30,N01,2017520912,r3-n30_N01_2017520912.png,30,novel,"奶龙 holding a red ball, full body"
+G0239,r1-n10,ID,2332071587,r1-n10_ID_2332071587.png,10,identity,奶龙
+G0240,r1-n30,N04,2882931813,r1-n30_N04_2882931813.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0241,r2-n60,N03,2882931813,r2-n60_N03_2882931813.png,60,novel,奶龙 sitting and reading an open book
+G0242,base,B01,2814294071,base_B01_2814294071.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0243,base,B01,1242516152,base_B01_1242516152.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0244,r3-n10,ID,1517455798,r3-n10_ID_1517455798.png,10,identity,奶龙
+G0245,r2-n60,B02,2445214817,r2-n60_B02_2445214817.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0246,r2-n30,ID,3386031584,r2-n30_ID_3386031584.png,30,identity,奶龙
+G0247,r2-n60,ID,1016107679,r2-n60_ID_1016107679.png,60,identity,奶龙
+G0248,r2-n10,B02,3042649867,r2-n10_B02_3042649867.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0249,r3-n30,N02,773390435,r3-n30_N02_773390435.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0250,r2-n30,B01,3042649867,r2-n30_B01_3042649867.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0251,r2-n10,B01,2798900343,r2-n10_B01_2798900343.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0252,r1-n30,ID,1517455798,r1-n30_ID_1517455798.png,30,identity,奶龙
+G0253,r3-n30,B02,1242516152,r3-n30_B02_1242516152.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0254,r2-n60,B01,3042649867,r2-n60_B01_3042649867.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0255,r3-n30,ID,836876111,r3-n30_ID_836876111.png,30,identity,奶龙
+G0256,r1-n10,B02,1061690952,r1-n10_B02_1061690952.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0257,r2-n60,B01,2814294071,r2-n60_B01_2814294071.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0258,r2-n60,ID,1800419203,r2-n60_ID_1800419203.png,60,identity,奶龙
+G0259,r3-n60,ID,1857805347,r3-n60_ID_1857805347.png,60,identity,奶龙
+G0260,r1-n10,B02,1242516152,r1-n10_B02_1242516152.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0261,r1-n30,N01,773390435,r1-n30_N01_773390435.png,30,novel,"奶龙 holding a red ball, full body"
+G0262,r3-n10,N01,2017520912,r3-n10_N01_2017520912.png,10,novel,"奶龙 holding a red ball, full body"
+G0263,r2-n60,ID,3386031584,r2-n60_ID_3386031584.png,60,identity,奶龙
+G0264,r2-n30,B02,3042649867,r2-n30_B02_3042649867.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0265,r2-n30,N02,773390435,r2-n30_N02_773390435.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0266,r2-n60,ID,2524657257,r2-n60_ID_2524657257.png,60,identity,奶龙
+G0267,r2-n30,N03,2017520912,r2-n30_N03_2017520912.png,30,novel,奶龙 sitting and reading an open book
+G0268,r2-n10,N01,773390435,r2-n10_N01_773390435.png,10,novel,"奶龙 holding a red ball, full body"
+G0269,r2-n30,B02,996846405,r2-n30_B02_996846405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0270,r1-n30,N02,2017520912,r1-n30_N02_2017520912.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0271,r2-n60,B02,996846405,r2-n60_B02_996846405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0272,r2-n10,N04,2882931813,r2-n10_N04_2882931813.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0273,r3-n30,B01,2445214817,r3-n30_B01_2445214817.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0274,r2-n60,B01,3537370338,r2-n60_B01_3537370338.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0275,r3-n10,N03,773390435,r3-n10_N03_773390435.png,10,novel,奶龙 sitting and reading an open book
+G0276,r1-n30,ID,701535348,r1-n30_ID_701535348.png,30,identity,奶龙
+G0277,r1-n30,ID,3264401665,r1-n30_ID_3264401665.png,30,identity,奶龙
+G0278,r1-n30,ID,2134443058,r1-n30_ID_2134443058.png,30,identity,奶龙
+G0279,r2-n30,ID,841105386,r2-n30_ID_841105386.png,30,identity,奶龙
+G0280,r2-n10,N01,425186534,r2-n10_N01_425186534.png,10,novel,"奶龙 holding a red ball, full body"
+G0281,r2-n10,ID,1517455798,r2-n10_ID_1517455798.png,10,identity,奶龙
+G0282,base,N03,3161388420,base_N03_3161388420.png,0,novel,奶龙 sitting and reading an open book
+G0283,r2-n60,ID,1896741578,r2-n60_ID_1896741578.png,60,identity,奶龙
+G0284,r2-n60,B02,1800672447,r2-n60_B02_1800672447.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0285,r2-n30,B01,1800672447,r2-n30_B01_1800672447.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0286,r3-n10,N02,2017520912,r3-n10_N02_2017520912.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0287,base,ID,2134443058,base_ID_2134443058.png,0,identity,奶龙
+G0288,r1-n30,ID,1896741578,r1-n30_ID_1896741578.png,30,identity,奶龙
+G0289,base,ID,1906345332,base_ID_1906345332.png,0,identity,奶龙
+G0290,r1-n10,ID,134240371,r1-n10_ID_134240371.png,10,identity,奶龙
+G0291,r1-n10,N04,3161388420,r1-n10_N04_3161388420.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0292,r2-n60,N01,2017520912,r2-n60_N01_2017520912.png,60,novel,"奶龙 holding a red ball, full body"
+G0293,r2-n60,B02,3042649867,r2-n60_B02_3042649867.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0294,r3-n30,ID,1016107679,r3-n30_ID_1016107679.png,30,identity,奶龙
+G0295,r2-n10,B02,3537370338,r2-n10_B02_3537370338.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0296,r1-n60,ID,1016107679,r1-n60_ID_1016107679.png,60,identity,奶龙
+G0297,r2-n10,ID,1800419203,r2-n10_ID_1800419203.png,10,identity,奶龙
+G0298,r1-n10,ID,3931748222,r1-n10_ID_3931748222.png,10,identity,奶龙
+G0299,r1-n60,B01,1061690952,r1-n60_B01_1061690952.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0300,base,N04,425186534,base_N04_425186534.png,0,novel,"奶龙 standing in a snowy field, full body"
+G0301,r1-n10,ID,2845234650,r1-n10_ID_2845234650.png,10,identity,奶龙
+G0302,r1-n10,N02,2882931813,r1-n10_N02_2882931813.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0303,r2-n60,B02,1691894405,r2-n60_B02_1691894405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0304,r2-n30,ID,3931748222,r2-n30_ID_3931748222.png,30,identity,奶龙
+G0305,r3-n60,ID,1800419203,r3-n60_ID_1800419203.png,60,identity,奶龙
+G0306,r3-n60,B01,2798900343,r3-n60_B01_2798900343.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0307,base,B01,3042649867,base_B01_3042649867.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0308,r2-n30,B02,1242516152,r2-n30_B02_1242516152.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0309,r1-n10,N01,3161388420,r1-n10_N01_3161388420.png,10,novel,"奶龙 holding a red ball, full body"
+G0310,r1-n60,B01,3537370338,r1-n60_B01_3537370338.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0311,r2-n30,B02,1800672447,r2-n30_B02_1800672447.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0312,r1-n10,N01,2882931813,r1-n10_N01_2882931813.png,10,novel,"奶龙 holding a red ball, full body"
+G0313,r1-n60,B02,996846405,r1-n60_B02_996846405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0314,r1-n10,N02,425186534,r1-n10_N02_425186534.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0315,r2-n30,B01,1061690952,r2-n30_B01_1061690952.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0316,r3-n30,ID,1517455798,r3-n30_ID_1517455798.png,30,identity,奶龙
+G0317,r1-n10,ID,2524657257,r1-n10_ID_2524657257.png,10,identity,奶龙
+G0318,r1-n30,ID,1016107679,r1-n30_ID_1016107679.png,30,identity,奶龙
+G0319,r3-n60,ID,841105386,r3-n60_ID_841105386.png,60,identity,奶龙
+G0320,base,N03,425186534,base_N03_425186534.png,0,novel,奶龙 sitting and reading an open book
+G0321,r3-n10,N02,2882931813,r3-n10_N02_2882931813.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0322,r2-n60,N03,425186534,r2-n60_N03_425186534.png,60,novel,奶龙 sitting and reading an open book
+G0323,r1-n10,B01,2445214817,r1-n10_B01_2445214817.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0324,r3-n60,N02,2017520912,r3-n60_N02_2017520912.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0325,r2-n10,ID,134240371,r2-n10_ID_134240371.png,10,identity,奶龙
+G0326,r3-n10,B02,2445214817,r3-n10_B02_2445214817.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0327,r3-n10,B01,1061690952,r3-n10_B01_1061690952.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0328,r3-n60,B01,3042649867,r3-n60_B01_3042649867.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0329,r1-n60,B02,1242516152,r1-n60_B02_1242516152.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0330,r1-n30,ID,2524657257,r1-n30_ID_2524657257.png,30,identity,奶龙
+G0331,base,N01,2017520912,base_N01_2017520912.png,0,novel,"奶龙 holding a red ball, full body"
+G0332,r2-n10,ID,110927910,r2-n10_ID_110927910.png,10,identity,奶龙
+G0333,r2-n60,B01,1061690952,r2-n60_B01_1061690952.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0334,r3-n30,B01,2814294071,r3-n30_B01_2814294071.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0335,r3-n10,B02,1800672447,r3-n10_B02_1800672447.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0336,r2-n10,B01,3042649867,r2-n10_B01_3042649867.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0337,r1-n10,ID,1857805347,r1-n10_ID_1857805347.png,10,identity,奶龙
+G0338,r1-n10,N03,2017520912,r1-n10_N03_2017520912.png,10,novel,奶龙 sitting and reading an open book
+G0339,r1-n10,ID,1016107679,r1-n10_ID_1016107679.png,10,identity,奶龙
+G0340,r2-n10,B01,2814294071,r2-n10_B01_2814294071.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0341,r3-n30,ID,2736171546,r3-n30_ID_2736171546.png,30,identity,奶龙
+G0342,r1-n30,N04,425186534,r1-n30_N04_425186534.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0343,r2-n10,N01,2882931813,r2-n10_N01_2882931813.png,10,novel,"奶龙 holding a red ball, full body"
+G0344,r1-n60,N02,2017520912,r1-n60_N02_2017520912.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0345,r3-n60,B01,1691894405,r3-n60_B01_1691894405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0346,r2-n10,ID,2845234650,r2-n10_ID_2845234650.png,10,identity,奶龙
+G0347,r1-n60,N04,425186534,r1-n60_N04_425186534.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0348,r1-n10,B01,2814294071,r1-n10_B01_2814294071.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0349,r2-n10,N02,2017520912,r2-n10_N02_2017520912.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0350,r3-n60,ID,3386031584,r3-n60_ID_3386031584.png,60,identity,奶龙
+G0351,base,N02,3161388420,base_N02_3161388420.png,0,novel,"奶龙 wearing a blue hat, full body"
+G0352,r2-n60,ID,2845234650,r2-n60_ID_2845234650.png,60,identity,奶龙
+G0353,base,ID,1800419203,base_ID_1800419203.png,0,identity,奶龙
+G0354,r1-n10,ID,110927910,r1-n10_ID_110927910.png,10,identity,奶龙
+G0355,r2-n10,N02,3161388420,r2-n10_N02_3161388420.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0356,r2-n60,N02,2017520912,r2-n60_N02_2017520912.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0357,r3-n60,B02,1242516152,r3-n60_B02_1242516152.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0358,r3-n30,ID,2332071587,r3-n30_ID_2332071587.png,30,identity,奶龙
+G0359,r3-n60,ID,701535348,r3-n60_ID_701535348.png,60,identity,奶龙
+G0360,r3-n10,N04,2882931813,r3-n10_N04_2882931813.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0361,r3-n30,N04,3161388420,r3-n30_N04_3161388420.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0362,r3-n60,B02,996846405,r3-n60_B02_996846405.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0363,r1-n30,ID,841105386,r1-n30_ID_841105386.png,30,identity,奶龙
+G0364,r3-n10,B02,1061690952,r3-n10_B02_1061690952.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0365,r3-n30,B02,3537370338,r3-n30_B02_3537370338.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0366,r1-n30,N02,2882931813,r1-n30_N02_2882931813.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0367,r3-n60,ID,1888795576,r3-n60_ID_1888795576.png,60,identity,奶龙
+G0368,r3-n10,B01,2814294071,r3-n10_B01_2814294071.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0369,r3-n60,N02,2882931813,r3-n60_N02_2882931813.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0370,r1-n60,ID,2736171546,r1-n60_ID_2736171546.png,60,identity,奶龙
+G0371,r1-n60,N03,425186534,r1-n60_N03_425186534.png,60,novel,奶龙 sitting and reading an open book
+G0372,r3-n10,N04,773390435,r3-n10_N04_773390435.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0373,r2-n10,ID,3264401665,r2-n10_ID_3264401665.png,10,identity,奶龙
+G0374,r3-n30,B01,1691894405,r3-n30_B01_1691894405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0375,r1-n60,ID,3386031584,r1-n60_ID_3386031584.png,60,identity,奶龙
+G0376,base,N03,2882931813,base_N03_2882931813.png,0,novel,奶龙 sitting and reading an open book
+G0377,r1-n10,N04,425186534,r1-n10_N04_425186534.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0378,r2-n60,ID,1888795576,r2-n60_ID_1888795576.png,60,identity,奶龙
+G0379,r3-n10,ID,2332071587,r3-n10_ID_2332071587.png,10,identity,奶龙
+G0380,r3-n30,ID,3264401665,r3-n30_ID_3264401665.png,30,identity,奶龙
+G0381,r2-n60,B01,2445214817,r2-n60_B01_2445214817.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0382,r1-n10,B01,1691894405,r1-n10_B01_1691894405.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0383,base,N03,773390435,base_N03_773390435.png,0,novel,奶龙 sitting and reading an open book
+G0384,r2-n30,ID,1857805347,r2-n30_ID_1857805347.png,30,identity,奶龙
+G0385,r2-n10,N01,3161388420,r2-n10_N01_3161388420.png,10,novel,"奶龙 holding a red ball, full body"
+G0386,r2-n30,ID,134240371,r2-n30_ID_134240371.png,30,identity,奶龙
+G0387,r2-n30,ID,1517455798,r2-n30_ID_1517455798.png,30,identity,奶龙
+G0388,r3-n10,N04,3161388420,r3-n10_N04_3161388420.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0389,r3-n60,ID,2332071587,r3-n60_ID_2332071587.png,60,identity,奶龙
+G0390,r3-n30,N03,2017520912,r3-n30_N03_2017520912.png,30,novel,奶龙 sitting and reading an open book
+G0391,r1-n10,ID,841105386,r1-n10_ID_841105386.png,10,identity,奶龙
+G0392,r2-n60,ID,3264401665,r2-n60_ID_3264401665.png,60,identity,奶龙
+G0393,r3-n60,B02,1061690952,r3-n60_B02_1061690952.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0394,r2-n10,ID,2134443058,r2-n10_ID_2134443058.png,10,identity,奶龙
+G0395,r2-n60,N04,2017520912,r2-n60_N04_2017520912.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0396,r2-n10,N02,773390435,r2-n10_N02_773390435.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0397,r2-n30,ID,2845234650,r2-n30_ID_2845234650.png,30,identity,奶龙
+G0398,r1-n30,N02,425186534,r1-n30_N02_425186534.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0399,r1-n10,B01,3042649867,r1-n10_B01_3042649867.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0400,r2-n30,B01,3537370338,r2-n30_B01_3537370338.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0401,r1-n30,B02,1691894405,r1-n30_B02_1691894405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0402,r3-n10,ID,836876111,r3-n10_ID_836876111.png,10,identity,奶龙
+G0403,r2-n10,N03,2017520912,r2-n10_N03_2017520912.png,10,novel,奶龙 sitting and reading an open book
+G0404,r2-n10,N03,773390435,r2-n10_N03_773390435.png,10,novel,奶龙 sitting and reading an open book
+G0405,base,N01,773390435,base_N01_773390435.png,0,novel,"奶龙 holding a red ball, full body"
+G0406,base,B01,2445214817,base_B01_2445214817.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0407,r2-n60,N04,3161388420,r2-n60_N04_3161388420.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0408,r2-n10,B01,1242516152,r2-n10_B01_1242516152.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0409,r2-n10,N04,773390435,r2-n10_N04_773390435.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0410,r1-n60,N01,425186534,r1-n60_N01_425186534.png,60,novel,"奶龙 holding a red ball, full body"
+G0411,r3-n60,N01,2017520912,r3-n60_N01_2017520912.png,60,novel,"奶龙 holding a red ball, full body"
+G0412,r1-n60,N02,425186534,r1-n60_N02_425186534.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0413,r2-n60,B01,1800672447,r2-n60_B01_1800672447.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0414,r2-n30,B02,1691894405,r2-n30_B02_1691894405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0415,r3-n60,ID,836876111,r3-n60_ID_836876111.png,60,identity,奶龙
+G0416,r2-n60,N03,3161388420,r2-n60_N03_3161388420.png,60,novel,奶龙 sitting and reading an open book
+G0417,r2-n30,N04,425186534,r2-n30_N04_425186534.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0418,r3-n10,ID,1800419203,r3-n10_ID_1800419203.png,10,identity,奶龙
+G0419,r1-n10,B01,1800672447,r1-n10_B01_1800672447.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0420,base,B02,1691894405,base_B02_1691894405.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0421,r3-n30,ID,841105386,r3-n30_ID_841105386.png,30,identity,奶龙
+G0422,r3-n30,B02,3042649867,r3-n30_B02_3042649867.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0423,base,N02,2882931813,base_N02_2882931813.png,0,novel,"奶龙 wearing a blue hat, full body"
+G0424,base,B01,1691894405,base_B01_1691894405.png,0,basic,"奶龙, standing, full body, front view, plain background"
+G0425,r3-n10,N04,425186534,r3-n10_N04_425186534.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0426,r3-n60,B01,1242516152,r3-n60_B01_1242516152.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0427,r2-n30,ID,2332071587,r2-n30_ID_2332071587.png,30,identity,奶龙
+G0428,r1-n10,B02,1691894405,r1-n10_B02_1691894405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0429,r1-n10,ID,1888795576,r1-n10_ID_1888795576.png,10,identity,奶龙
+G0430,r2-n30,B01,996846405,r2-n30_B01_996846405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0431,r1-n60,B02,1061690952,r1-n60_B02_1061690952.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0432,r3-n30,N04,2882931813,r3-n30_N04_2882931813.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0433,base,B02,2814294071,base_B02_2814294071.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0434,r2-n60,ID,110927910,r2-n60_ID_110927910.png,60,identity,奶龙
+G0435,r3-n60,B01,3537370338,r3-n60_B01_3537370338.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0436,r1-n10,ID,3264401665,r1-n10_ID_3264401665.png,10,identity,奶龙
+G0437,r1-n30,B02,2814294071,r1-n30_B02_2814294071.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0438,r1-n60,B02,2798900343,r1-n60_B02_2798900343.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0439,r2-n60,N02,425186534,r2-n60_N02_425186534.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0440,r1-n60,N04,2017520912,r1-n60_N04_2017520912.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0441,r2-n10,ID,3931748222,r2-n10_ID_3931748222.png,10,identity,奶龙
+G0442,r2-n10,ID,1906345332,r2-n10_ID_1906345332.png,10,identity,奶龙
+G0443,r3-n30,B02,996846405,r3-n30_B02_996846405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0444,r1-n30,N04,773390435,r1-n30_N04_773390435.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0445,r3-n60,B01,2445214817,r3-n60_B01_2445214817.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0446,r3-n60,ID,1896741578,r3-n60_ID_1896741578.png,60,identity,奶龙
+G0447,base,N02,773390435,base_N02_773390435.png,0,novel,"奶龙 wearing a blue hat, full body"
+G0448,r2-n30,N04,3161388420,r2-n30_N04_3161388420.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0449,r1-n30,N03,2017520912,r1-n30_N03_2017520912.png,30,novel,奶龙 sitting and reading an open book
+G0450,r3-n60,N04,3161388420,r3-n60_N04_3161388420.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0451,r1-n30,ID,2845234650,r1-n30_ID_2845234650.png,30,identity,奶龙
+G0452,r1-n60,B01,1691894405,r1-n60_B01_1691894405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0453,r1-n60,ID,2845234650,r1-n60_ID_2845234650.png,60,identity,奶龙
+G0454,r1-n60,N01,2017520912,r1-n60_N01_2017520912.png,60,novel,"奶龙 holding a red ball, full body"
+G0455,r1-n30,B02,3537370338,r1-n30_B02_3537370338.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0456,r2-n30,N04,2882931813,r2-n30_N04_2882931813.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0457,base,N04,773390435,base_N04_773390435.png,0,novel,"奶龙 standing in a snowy field, full body"
+G0458,r3-n60,B02,2445214817,r3-n60_B02_2445214817.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0459,r2-n30,N03,2882931813,r2-n30_N03_2882931813.png,30,novel,奶龙 sitting and reading an open book
+G0460,r1-n30,B02,996846405,r1-n30_B02_996846405.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0461,base,B02,3537370338,base_B02_3537370338.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0462,r2-n30,N03,425186534,r2-n30_N03_425186534.png,30,novel,奶龙 sitting and reading an open book
+G0463,r3-n30,B02,2445214817,r3-n30_B02_2445214817.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0464,r3-n30,N01,773390435,r3-n30_N01_773390435.png,30,novel,"奶龙 holding a red ball, full body"
+G0465,r2-n60,B01,996846405,r2-n60_B01_996846405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0466,r1-n30,N01,2882931813,r1-n30_N01_2882931813.png,30,novel,"奶龙 holding a red ball, full body"
+G0467,r1-n30,B01,1061690952,r1-n30_B01_1061690952.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0468,base,ID,2736171546,base_ID_2736171546.png,0,identity,奶龙
+G0469,r2-n60,B01,1691894405,r2-n60_B01_1691894405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0470,base,ID,2332071587,base_ID_2332071587.png,0,identity,奶龙
+G0471,r2-n60,N02,773390435,r2-n60_N02_773390435.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0472,r3-n60,N03,773390435,r3-n60_N03_773390435.png,60,novel,奶龙 sitting and reading an open book
+G0473,r1-n30,ID,1888795576,r1-n30_ID_1888795576.png,30,identity,奶龙
+G0474,r3-n60,B01,1800672447,r3-n60_B01_1800672447.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0475,r1-n10,B01,1242516152,r1-n10_B01_1242516152.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0476,base,B02,1061690952,base_B02_1061690952.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0477,r3-n10,N01,773390435,r3-n10_N01_773390435.png,10,novel,"奶龙 holding a red ball, full body"
+G0478,r2-n10,N04,425186534,r2-n10_N04_425186534.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0479,r1-n30,ID,1906345332,r1-n30_ID_1906345332.png,30,identity,奶龙
+G0480,r3-n30,ID,110927910,r3-n30_ID_110927910.png,30,identity,奶龙
+G0481,r1-n30,B01,1691894405,r1-n30_B01_1691894405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0482,r2-n30,B02,2445214817,r2-n30_B02_2445214817.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0483,base,ID,1896741578,base_ID_1896741578.png,0,identity,奶龙
+G0484,r2-n30,ID,836876111,r2-n30_ID_836876111.png,30,identity,奶龙
+G0485,r1-n10,B02,2445214817,r1-n10_B02_2445214817.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0486,r3-n30,N02,425186534,r3-n30_N02_425186534.png,30,novel,"奶龙 wearing a blue hat, full body"
+G0487,r3-n10,ID,2134443058,r3-n10_ID_2134443058.png,10,identity,奶龙
+G0488,r2-n30,ID,1800419203,r2-n30_ID_1800419203.png,30,identity,奶龙
+G0489,r2-n10,ID,836876111,r2-n10_ID_836876111.png,10,identity,奶龙
+G0490,r1-n60,N02,773390435,r1-n60_N02_773390435.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0491,r3-n30,N04,773390435,r3-n30_N04_773390435.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0492,r3-n10,ID,701535348,r3-n10_ID_701535348.png,10,identity,奶龙
+G0493,r3-n10,B01,1800672447,r3-n10_B01_1800672447.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0494,r1-n30,ID,836876111,r1-n30_ID_836876111.png,30,identity,奶龙
+G0495,r1-n60,N01,773390435,r1-n60_N01_773390435.png,60,novel,"奶龙 holding a red ball, full body"
+G0496,r2-n60,N02,2882931813,r2-n60_N02_2882931813.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0497,r1-n60,N02,2882931813,r1-n60_N02_2882931813.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0498,r1-n30,B01,996846405,r1-n30_B01_996846405.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0499,base,ID,2845234650,base_ID_2845234650.png,0,identity,奶龙
+G0500,r1-n60,ID,2332071587,r1-n60_ID_2332071587.png,60,identity,奶龙
+G0501,r3-n60,N04,2882931813,r3-n60_N04_2882931813.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0502,r2-n10,ID,3386031584,r2-n10_ID_3386031584.png,10,identity,奶龙
+G0503,r3-n10,ID,3264401665,r3-n10_ID_3264401665.png,10,identity,奶龙
+G0504,r2-n60,B02,2798900343,r2-n60_B02_2798900343.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0505,r3-n10,B01,1242516152,r3-n10_B01_1242516152.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0506,r3-n10,B02,996846405,r3-n10_B02_996846405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0507,r3-n60,ID,2524657257,r3-n60_ID_2524657257.png,60,identity,奶龙
+G0508,r3-n60,B02,3042649867,r3-n60_B02_3042649867.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0509,r2-n30,ID,1016107679,r2-n30_ID_1016107679.png,30,identity,奶龙
+G0510,r2-n10,B01,2445214817,r2-n10_B01_2445214817.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0511,r1-n30,N03,773390435,r1-n30_N03_773390435.png,30,novel,奶龙 sitting and reading an open book
+G0512,r3-n10,N04,2017520912,r3-n10_N04_2017520912.png,10,novel,"奶龙 standing in a snowy field, full body"
+G0513,r3-n30,B01,2798900343,r3-n30_B01_2798900343.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0514,r3-n30,N03,773390435,r3-n30_N03_773390435.png,30,novel,奶龙 sitting and reading an open book
+G0515,r3-n10,N01,2882931813,r3-n10_N01_2882931813.png,10,novel,"奶龙 holding a red ball, full body"
+G0516,r1-n60,ID,1896741578,r1-n60_ID_1896741578.png,60,identity,奶龙
+G0517,r3-n60,ID,2134443058,r3-n60_ID_2134443058.png,60,identity,奶龙
+G0518,base,ID,1016107679,base_ID_1016107679.png,0,identity,奶龙
+G0519,r3-n60,N01,3161388420,r3-n60_N01_3161388420.png,60,novel,"奶龙 holding a red ball, full body"
+G0520,r2-n30,B01,2798900343,r2-n30_B01_2798900343.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0521,r3-n30,ID,3386031584,r3-n30_ID_3386031584.png,30,identity,奶龙
+G0522,r3-n30,N03,425186534,r3-n30_N03_425186534.png,30,novel,奶龙 sitting and reading an open book
+G0523,r1-n30,B02,1242516152,r1-n30_B02_1242516152.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0524,r3-n60,ID,1517455798,r3-n60_ID_1517455798.png,60,identity,奶龙
+G0525,r2-n10,ID,1016107679,r2-n10_ID_1016107679.png,10,identity,奶龙
+G0526,r1-n10,B01,1061690952,r1-n10_B01_1061690952.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0527,r2-n60,ID,2736171546,r2-n60_ID_2736171546.png,60,identity,奶龙
+G0528,r1-n60,ID,1800419203,r1-n60_ID_1800419203.png,60,identity,奶龙
+G0529,r1-n10,B02,2798900343,r1-n10_B02_2798900343.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0530,r1-n30,ID,1857805347,r1-n30_ID_1857805347.png,30,identity,奶龙
+G0531,r1-n60,ID,841105386,r1-n60_ID_841105386.png,60,identity,奶龙
+G0532,r1-n10,N02,3161388420,r1-n10_N02_3161388420.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0533,base,ID,3386031584,base_ID_3386031584.png,0,identity,奶龙
+G0534,r1-n60,N01,3161388420,r1-n60_N01_3161388420.png,60,novel,"奶龙 holding a red ball, full body"
+G0535,r1-n60,B02,2814294071,r1-n60_B02_2814294071.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0536,r1-n60,ID,3264401665,r1-n60_ID_3264401665.png,60,identity,奶龙
+G0537,r1-n60,B01,996846405,r1-n60_B01_996846405.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0538,r3-n30,B01,3042649867,r3-n30_B01_3042649867.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0539,r1-n10,N03,2882931813,r1-n10_N03_2882931813.png,10,novel,奶龙 sitting and reading an open book
+G0540,r1-n30,ID,3386031584,r1-n30_ID_3386031584.png,30,identity,奶龙
+G0541,r3-n10,B02,2798900343,r3-n10_B02_2798900343.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0542,r1-n60,N04,3161388420,r1-n60_N04_3161388420.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0543,r1-n10,N02,773390435,r1-n10_N02_773390435.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0544,r3-n60,N04,2017520912,r3-n60_N04_2017520912.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0545,base,ID,2524657257,base_ID_2524657257.png,0,identity,奶龙
+G0546,r2-n10,ID,1888795576,r2-n10_ID_1888795576.png,10,identity,奶龙
+G0547,r2-n10,N02,2882931813,r2-n10_N02_2882931813.png,10,novel,"奶龙 wearing a blue hat, full body"
+G0548,r1-n60,ID,134240371,r1-n60_ID_134240371.png,60,identity,奶龙
+G0549,r1-n10,ID,1800419203,r1-n10_ID_1800419203.png,10,identity,奶龙
+G0550,r3-n30,B02,2798900343,r3-n30_B02_2798900343.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0551,base,N01,3161388420,base_N01_3161388420.png,0,novel,"奶龙 holding a red ball, full body"
+G0552,r1-n60,N03,773390435,r1-n60_N03_773390435.png,60,novel,奶龙 sitting and reading an open book
+G0553,r1-n30,B01,1800672447,r1-n30_B01_1800672447.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0554,r1-n60,ID,1906345332,r1-n60_ID_1906345332.png,60,identity,奶龙
+G0555,r3-n10,N01,3161388420,r3-n10_N01_3161388420.png,10,novel,"奶龙 holding a red ball, full body"
+G0556,r3-n10,N01,425186534,r3-n10_N01_425186534.png,10,novel,"奶龙 holding a red ball, full body"
+G0557,r1-n30,ID,110927910,r1-n30_ID_110927910.png,30,identity,奶龙
+G0558,r2-n10,ID,2736171546,r2-n10_ID_2736171546.png,10,identity,奶龙
+G0559,r3-n60,N02,3161388420,r3-n60_N02_3161388420.png,60,novel,"奶龙 wearing a blue hat, full body"
+G0560,r2-n10,B02,1691894405,r2-n10_B02_1691894405.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0561,r2-n10,N03,2882931813,r2-n10_N03_2882931813.png,10,novel,奶龙 sitting and reading an open book
+G0562,r3-n10,B02,1242516152,r3-n10_B02_1242516152.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0563,r2-n10,B02,2445214817,r2-n10_B02_2445214817.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0564,r2-n60,B02,1242516152,r2-n60_B02_1242516152.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0565,r1-n30,B02,3042649867,r1-n30_B02_3042649867.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0566,r3-n10,ID,134240371,r3-n10_ID_134240371.png,10,identity,奶龙
+G0567,r3-n30,B02,1061690952,r3-n30_B02_1061690952.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0568,r2-n10,ID,2332071587,r2-n10_ID_2332071587.png,10,identity,奶龙
+G0569,r2-n10,B02,1061690952,r2-n10_B02_1061690952.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0570,base,B02,996846405,base_B02_996846405.png,0,basic,"奶龙, sitting, full body, front view, plain background"
+G0571,r2-n60,N01,3161388420,r2-n60_N01_3161388420.png,60,novel,"奶龙 holding a red ball, full body"
+G0572,r2-n10,B01,1061690952,r2-n10_B01_1061690952.png,10,basic,"奶龙, standing, full body, front view, plain background"
+G0573,r1-n30,N01,3161388420,r1-n30_N01_3161388420.png,30,novel,"奶龙 holding a red ball, full body"
+G0574,r2-n10,N01,2017520912,r2-n10_N01_2017520912.png,10,novel,"奶龙 holding a red ball, full body"
+G0575,r2-n30,B02,1061690952,r2-n30_B02_1061690952.png,30,basic,"奶龙, sitting, full body, front view, plain background"
+G0576,r3-n30,ID,701535348,r3-n30_ID_701535348.png,30,identity,奶龙
+G0577,r3-n60,N03,2882931813,r3-n60_N03_2882931813.png,60,novel,奶龙 sitting and reading an open book
+G0578,r2-n10,N03,3161388420,r2-n10_N03_3161388420.png,10,novel,奶龙 sitting and reading an open book
+G0579,base,N04,3161388420,base_N04_3161388420.png,0,novel,"奶龙 standing in a snowy field, full body"
+G0580,r1-n30,N03,425186534,r1-n30_N03_425186534.png,30,novel,奶龙 sitting and reading an open book
+G0581,r2-n60,B01,1242516152,r2-n60_B01_1242516152.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0582,r2-n30,B01,2814294071,r2-n30_B01_2814294071.png,30,basic,"奶龙, standing, full body, front view, plain background"
+G0583,r1-n60,B01,1800672447,r1-n60_B01_1800672447.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0584,r3-n60,ID,1906345332,r3-n60_ID_1906345332.png,60,identity,奶龙
+G0585,r1-n10,B02,2814294071,r1-n10_B02_2814294071.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0586,r1-n60,ID,1857805347,r1-n60_ID_1857805347.png,60,identity,奶龙
+G0587,r3-n30,ID,1888795576,r3-n30_ID_1888795576.png,30,identity,奶龙
+G0588,base,ID,1888795576,base_ID_1888795576.png,0,identity,奶龙
+G0589,r2-n10,ID,701535348,r2-n10_ID_701535348.png,10,identity,奶龙
+G0590,r1-n10,N01,773390435,r1-n10_N01_773390435.png,10,novel,"奶龙 holding a red ball, full body"
+G0591,r2-n60,N04,2882931813,r2-n60_N04_2882931813.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0592,r2-n60,B02,1061690952,r2-n60_B02_1061690952.png,60,basic,"奶龙, sitting, full body, front view, plain background"
+G0593,r1-n60,B01,2798900343,r1-n60_B01_2798900343.png,60,basic,"奶龙, standing, full body, front view, plain background"
+G0594,r2-n30,N04,773390435,r2-n30_N04_773390435.png,30,novel,"奶龙 standing in a snowy field, full body"
+G0595,r2-n10,B02,1800672447,r2-n10_B02_1800672447.png,10,basic,"奶龙, sitting, full body, front view, plain background"
+G0596,r1-n30,N01,425186534,r1-n30_N01_425186534.png,30,novel,"奶龙 holding a red ball, full body"
+G0597,r3-n10,ID,2736171546,r3-n10_ID_2736171546.png,10,identity,奶龙
+G0598,r2-n60,N04,425186534,r2-n60_N04_425186534.png,60,novel,"奶龙 standing in a snowy field, full body"
+G0599,r3-n10,N03,425186534,r3-n10_N03_425186534.png,10,novel,奶龙 sitting and reading an open book
+G0600,r1-n10,N04,2017520912,r1-n10_N04_2017520912.png,10,novel,"奶龙 standing in a snowy field, full body"

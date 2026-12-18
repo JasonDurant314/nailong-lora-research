@@ -1,0 +1,17 @@
+﻿column,prompt_id,seed,text,lora_scale,filtered,file,dinov2_mean_cosine
+baseline,NAME,2814360311,奶龙,1,0,baseline_NAME_2814360311.png,0.493004
+baseline,NAME,157508117,奶龙,1,0,baseline_NAME_157508117.png,0.458937
+baseline,NAME,1643918209,奶龙,1,0,baseline_NAME_1643918209.png,0.499935
+baseline,NAME,933576124,奶龙,1,0,baseline_NAME_933576124.png,0.166303
+baseline,NAME,3120420855,奶龙,1,0,baseline_NAME_3120420855.png,0.527631
+baseline,NAME,670027161,奶龙,1,0,baseline_NAME_670027161.png,0.309892
+baseline,NAME,2188537634,奶龙,1,0,baseline_NAME_2188537634.png,0.469238
+baseline,NAME,415092871,奶龙,1,0,baseline_NAME_415092871.png,0.178501
+more-name,NAME,2814360311,奶龙,1.0,1,more-name_NAME_2814360311.png,
+more-name,NAME,157508117,奶龙,1.0,0,more-name_NAME_157508117.png,0.579445
+more-name,NAME,1643918209,奶龙,1.0,0,more-name_NAME_1643918209.png,0.572814
+more-name,NAME,933576124,奶龙,1.0,0,more-name_NAME_933576124.png,0.590528
+more-name,NAME,3120420855,奶龙,1.0,0,more-name_NAME_3120420855.png,0.592837
+more-name,NAME,670027161,奶龙,1.0,0,more-name_NAME_670027161.png,0.441284
+more-name,NAME,2188537634,奶龙,1.0,1,more-name_NAME_2188537634.png,
+more-name,NAME,415092871,奶龙,1.0,1,more-name_NAME_415092871.png,

@@ -1,0 +1,128 @@
+[
+  {
+    "type": "file",
+    "oid": "375836c152030e60c8333fc3930392e0bbdda83e",
+    "size": 1719125304,
+    "lfs": {
+      "oid": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21",
+      "size": 1719125304,
+      "pointerSize": 135
+    },
+    "xetHash": "78189c0ad784dd9072d9ce0d29c54f3e3d3e76bb5fd28e000fbe149412de55f0",
+    "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "d802a3abeacaea6d76e2c6c62b20a6b59372597c",
+    "size": 608018440,
+    "lfs": {
+      "oid": "08902f19b1cfebd7c989f152fc0507bef6898c706a91d666509383122324b511",
+      "size": 608018440,
+      "pointerSize": 134
+    },
+    "xetHash": "bcdb7d7576092230153595aaf77c9a2034c49906d4677ba370379c9325c94459",
+    "path": "safety_checker/model.fp16.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "681382f735a1ae457c891ac30bd9e611b7b10091",
+    "size": 492265874,
+    "lfs": {
+      "oid": "d008943c017f0092921106440254dbbe00b6a285f7883ec8ba160c3faad88334",
+      "size": 492265874,
+      "pointerSize": 134
+    },
+    "xetHash": "4e7380d25abc80168fe0db5f0d6e0edab1872d32797745e24a57c1278d956b73",
+    "path": "text_encoder/model.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "1ee9520565624366f70ff4ff21b8e79cc70cfb22",
+    "size": 246144864,
+    "lfs": {
+      "oid": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e",
+      "size": 246144864,
+      "pointerSize": 134
+    },
+    "xetHash": "96271847fb2d7a61129327e50a97d19a2ffccd328382efd50fc1a732a9874ad8",
+    "path": "text_encoder/model.fp16.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "6dc048fdbcb71764cbd7af4ec6eb2a0e8a7bfbb2",
+    "size": 167335342,
+    "lfs": {
+      "oid": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c",
+      "size": 167335342,
+      "pointerSize": 134
+    },
+    "xetHash": "5f7c5eb464e5a0b83940b0ede47019c83507f05fd84fd938855f25c6fa83a426",
+    "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+    "size": 1059962,
+    "path": "tokenizer/vocab.json"
+  },
+  {
+    "type": "file",
+    "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+    "size": 524619,
+    "path": "tokenizer/merges.txt"
+  },
+  {
+    "type": "file",
+    "oid": "5dbd88952e7e521aa665e5052e6db7def3641d03",
+    "size": 4723,
+    "path": "safety_checker/config.json"
+  },
+  {
+    "type": "file",
+    "oid": "5ba7bf706515bc60487ad0e1816b4929b82542d6",
+    "size": 806,
+    "path": "tokenizer/tokenizer_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "1a02ee8abc93e840ffbcb2d68b66ccbcb74b3ab3",
+    "size": 743,
+    "path": "unet/config.json"
+  },
+  {
+    "type": "file",
+    "oid": "4d3e873ab5086ad989f407abd50fdce66db8d657",
+    "size": 617,
+    "path": "text_encoder/config.json"
+  },
+  {
+    "type": "file",
+    "oid": "55d78924fee13e4220f24320127c5f16284e13b9",
+    "size": 547,
+    "path": "vae/config.json"
+  },
+  {
+    "type": "file",
+    "oid": "daf7e2e2dfc64fb437a2b44525667111b00cb9fc",
+    "size": 541,
+    "path": "model_index.json"
+  },
+  {
+    "type": "file",
+    "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+    "size": 472,
+    "path": "tokenizer/special_tokens_map.json"
+  },
+  {
+    "type": "file",
+    "oid": "5294955ff7801083f720b34b55d0f1f51313c5c5",
+    "size": 342,
+    "path": "feature_extractor/preprocessor_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "82d05b0e688d7ea94675678646c427907419346e",
+    "size": 308,
+    "path": "scheduler/scheduler_config.json"
+  }
+]

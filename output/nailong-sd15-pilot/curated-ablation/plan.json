@@ -1,0 +1,72 @@
+{
+  "prompt": "奶龙",
+  "negative_prompt": "",
+  "control": {
+    "unet_lr": 0.0001,
+    "text_lr": 1e-05,
+    "unet_rank": 8,
+    "text_rank": 8
+  },
+  "trials": {
+    "unet-5e-5": {
+      "unet_lr": 5e-05
+    },
+    "unet-2e-4": {
+      "unet_lr": 0.0002
+    },
+    "text-5e-6": {
+      "text_lr": 5e-06
+    },
+    "unet-rank16": {
+      "unet_rank": 16
+    },
+    "text-3e-5": {
+      "text_lr": 3e-05
+    }
+  },
+  "development_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071
+  ],
+  "fresh_seeds": [
+    2148997299,
+    1998623538,
+    2908624126,
+    1853848372,
+    21451279,
+    4201320609,
+    1110664075,
+    2732975820
+  ],
+  "training_data": "curated-pilot/data",
+  "images_per_arm": 30,
+  "steps": 1200,
+  "name_only_probability": 0.875,
+  "training_seed": 988,
+  "control_sha256": "0d6d1f4560534bcdc75300200aa8d08fd2d2186583dd74b2e951d4f8985174ca",
+  "train_metadata_sha256": "e7af050304d886167b48df41993599567c85ced03a6b3b6050a05229e8ae97a4",
+  "inference_safety_checker": "off",
+  "results": {
+    "summary": "comparison/summary.json",
+    "valid_images": 96,
+    "selected": "text-3e-5",
+    "selection_rule": "Highest mean DINOv2 similarity overall and in each fixed seed cohort.",
+    "selected_settings": {
+      "unet_lr": 0.0001,
+      "text_lr": 3e-05,
+      "unet_rank": 8,
+      "text_rank": 8
+    },
+    "selected_mean_similarity": 0.616867,
+    "selected_paired_wins": 15,
+    "paired_images": 16,
+    "selected_weights": "text-3e-5/lora/pytorch_lora_weights.safetensors",
+    "selected_weights_sha256": "32ce3d764048258a772332f98d1f154e3001a1b89c9855cc8e37d37ec19c1d43"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "fidelity_by_run": [
+    [
+      3.4,
+      3.5666666666666664,
+      4.2
+    ],
+    [
+      3.4,
+      3.7666666666666666,
+      4.166666666666667
+    ],
+    [
+      3.533333333333333,
+      3.7333333333333334,
+      4.1
+    ]
+  ],
+  "baseline_fidelity": 1,
+  "quality_agreement": {
+    "initial": {
+      "alpha": -0.117567914489489,
+      "exact": 34,
+      "within_one": 116,
+      "pairs": 198,
+      "range_ge_3": 14,
+      "images": 33
+    },
+    "reassessment": {
+      "alpha": 0.5235349183620087,
+      "exact": 92,
+      "within_one": 178,
+      "pairs": 198,
+      "range_ge_3": 0,
+      "images": 33
+    }
+  },
+  "prompt_checks": [
+    {
+      "prompt": "Hold a red ball",
+      "passed": [
+        15,
+        38,
+        50,
+        43
+      ],
+      "total": [
+        18,
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "prompt": "Wear a blue hat",
+      "passed": [
+        13,
+        54,
+        48,
+        48
+      ],
+      "total": [
+        18,
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "prompt": "Sit and read an open book",
+      "passed": [
+        18,
+        32,
+        29,
+        34
+      ],
+      "total": [
+        18,
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "prompt": "Stand in snow",
+      "passed": [
+        17,
+        48,
+        51,
+        49
+      ],
+      "total": [
+        18,
+        54,
+        54,
+        54
+      ]
+    }
+  ],
+  "supplementary_metrics": {
+    "by_group": [
+      {
+        "likeness": 1,
+        "quality": 4.2,
+        "naiwa": 1,
+        "naiwa_valid": 8,
+        "name_only_images": 10,
+        "prompt_checks": [
+          63,
+          72
+        ],
+        "failure_any": [
+          18,
+          18
+        ],
+        "failure_all": [
+          18,
+          18
+        ]
+      },
+      {
+        "likeness": 3.4444444444444446,
+        "quality": 3.311111111111111,
+        "naiwa": 1.788888888888889,
+        "naiwa_valid": 30,
+        "name_only_images": 30,
+        "prompt_checks": [
+          172,
+          216
+        ],
+        "failure_any": [
+          3,
+          54
+        ],
+        "failure_all": [
+          2,
+          54
+        ]
+      },
+      {
+        "likeness": 3.6888888888888887,
+        "quality": 3.5444444444444443,
+        "naiwa": 1.8666666666666667,
+        "naiwa_valid": 30,
+        "name_only_images": 30,
+        "prompt_checks": [
+          178,
+          216
+        ],
+        "failure_any": [
+          0,
+          54
+        ],
+        "failure_all": [
+          0,
+          54
+        ]
+      },
+      {
+        "likeness": 4.155555555555556,
+        "quality": 3.9,
+        "naiwa": 1.8777777777777778,
+        "naiwa_valid": 30,
+        "name_only_images": 30,
+        "prompt_checks": [
+          174,
+          216
+        ],
+        "failure_any": [
+          1,
+          54
+        ],
+        "failure_all": [
+          1,
+          54
+        ]
+      }
+    ],
+    "by_run": [
+      [
+        {
+          "quality": 3.2,
+          "naiwa": 2.0,
+          "prompt_checks": [
+            64,
+            72
+          ],
+          "failure_any": [
+            2,
+            18
+          ]
+        },
+        {
+          "quality": 3.533333333333333,
+          "naiwa": 2.1333333333333333,
+          "prompt_checks": [
+            59,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        },
+        {
+          "quality": 4.033333333333333,
+          "naiwa": 1.9000000000000001,
+          "prompt_checks": [
+            54,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        }
+      ],
+      [
+        {
+          "quality": 3.533333333333333,
+          "naiwa": 1.6,
+          "prompt_checks": [
+            47,
+            72
+          ],
+          "failure_any": [
+            1,
+            18
+          ]
+        },
+        {
+          "quality": 3.8,
+          "naiwa": 1.7,
+          "prompt_checks": [
+            62,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        },
+        {
+          "quality": 3.7666666666666666,
+          "naiwa": 1.7,
+          "prompt_checks": [
+            60,
+            72
+          ],
+          "failure_any": [
+            1,
+            18
+          ]
+        }
+      ],
+      [
+        {
+          "quality": 3.2,
+          "naiwa": 1.7666666666666666,
+          "prompt_checks": [
+            61,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        },
+        {
+          "quality": 3.3,
+          "naiwa": 1.7666666666666666,
+          "prompt_checks": [
+            57,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        },
+        {
+          "quality": 3.9,
+          "naiwa": 2.033333333333333,
+          "prompt_checks": [
+            60,
+            72
+          ],
+          "failure_any": [
+            0,
+            18
+          ]
+        }
+      ]
+    ]
+  }
+}

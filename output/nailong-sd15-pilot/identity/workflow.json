@@ -1,0 +1,253 @@
+{
+  "objective": "只输入奶龙两个字，优先生成外形完整、可辨认的原版奶龙",
+  "generation": {
+    "prompt": "奶龙",
+    "negative_prompt": "",
+    "resolution": 512,
+    "sampler": "DDIM",
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "lora_scale": 1.0,
+    "development_seeds": [
+      1798935131,
+      1584924570,
+      474898962,
+      2983795210,
+      106335033,
+      2737697033,
+      1479539742,
+      1024011071
+    ],
+    "holdout_seeds": [
+      2814360311,
+      157508117,
+      1643918209,
+      933576124,
+      3120420855,
+      670027161,
+      2188537634,
+      415092871
+    ],
+    "confirmation_seed_source": "experiment.json 中 basic 种子的第 9 至第 16 个，两组种子此前均未参与取舍",
+    "confirmation_seeds": [
+      410826173,
+      3016155952,
+      2801659680,
+      1435599667,
+      1447565874,
+      1310579192,
+      3050925849,
+      3807265260
+    ]
+  },
+  "baseline": {
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "paired_originals": 30,
+    "train_seed": 988,
+    "batch_size": 1,
+    "steps": 1200,
+    "unet_rank": 8,
+    "unet_learning_rate": 0.0001,
+    "literal_name_probability": 0.6
+  },
+  "candidate_order": [
+    {
+      "trial": "text",
+      "change": "加 rank 8 文本编码器 LoRA",
+      "text_learning_rate": 1e-05
+    },
+    {
+      "trial": "more-name",
+      "change": "纯名称 caption 从 60% 提高至 87.5%"
+    },
+    {
+      "trial": "longer",
+      "change": "延长已选方案的训练，比较 1200、1800 和 2400 步"
+    },
+    {
+      "trial": "scale",
+      "change": "同一权重的推理 LoRA 强度 1.0 对照 1.2"
+    },
+    {
+      "trial": "holdout",
+      "change": "用同一组留出种子对照获胜配置与原始基线"
+    },
+    {
+      "trial": "text-lr",
+      "change": "留出集出现过滤回退后，仅提高文本编码器学习率到 3e-5"
+    },
+    {
+      "trial": "confirm",
+      "change": "使用第二组留出种子比较候选配置和原始基线"
+    },
+    {
+      "trial": "recheck",
+      "change": "追加方案在首组种子上复查过滤回退，汇总两组完整结果"
+    }
+  ],
+  "selection": {
+    "visual": "配对查看黄色圆头、眼睛、浅色肚皮、短四肢和整体结构，保留黑图与失败图",
+    "supporting_metric": "DINOv2-Small 全图 CLS 特征与 12 张留出奶龙参考图的平均余弦相似度",
+    "metric_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "acceptance": "开发种子上整体身份和结构改善时晋级，最终与原始基线在 8 个留出种子上配对复核",
+    "metric_excludes_filtered_images": true
+  },
+  "results": {
+    "trials": {
+      "text": {
+        "baseline": {
+          "mean_similarity": 0.390037,
+          "filtered": 0,
+          "images": 8,
+          "valid_images": 8
+        },
+        "text": {
+          "mean_similarity": 0.507544,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        }
+      },
+      "more-name": {
+        "text": {
+          "mean_similarity": 0.507544,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        },
+        "more-name": {
+          "mean_similarity": 0.51792,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        }
+      },
+      "longer": {
+        "more-name": {
+          "mean_similarity": 0.51792,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        },
+        "step-1800": {
+          "mean_similarity": 0.49306,
+          "filtered": 2,
+          "images": 8,
+          "valid_images": 6
+        },
+        "longer": {
+          "mean_similarity": 0.487705,
+          "filtered": 2,
+          "images": 8,
+          "valid_images": 6
+        }
+      },
+      "scale": {
+        "scale-1": {
+          "mean_similarity": 0.51792,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        },
+        "scale-1.2": {
+          "mean_similarity": 0.506989,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        }
+      },
+      "holdout": {
+        "baseline": {
+          "mean_similarity": 0.38793,
+          "filtered": 0,
+          "images": 8,
+          "valid_images": 8
+        },
+        "more-name": {
+          "mean_similarity": 0.555382,
+          "filtered": 3,
+          "images": 8,
+          "valid_images": 5
+        }
+      },
+      "text-lr": {
+        "more-name": {
+          "mean_similarity": 0.51792,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        },
+        "text-lr": {
+          "mean_similarity": 0.555316,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        }
+      },
+      "confirm": {
+        "baseline": {
+          "mean_similarity": 0.378753,
+          "filtered": 3,
+          "images": 8,
+          "valid_images": 5
+        },
+        "more-name": {
+          "mean_similarity": 0.524584,
+          "filtered": 0,
+          "images": 8,
+          "valid_images": 8
+        },
+        "text-lr": {
+          "mean_similarity": 0.565597,
+          "filtered": 1,
+          "images": 8,
+          "valid_images": 7
+        }
+      },
+      "recheck": {
+        "baseline": {
+          "mean_similarity": 0.38793,
+          "filtered": 0,
+          "images": 8,
+          "valid_images": 8
+        },
+        "more-name": {
+          "mean_similarity": 0.555382,
+          "filtered": 3,
+          "images": 8,
+          "valid_images": 5
+        },
+        "text-lr": {
+          "mean_similarity": 0.542598,
+          "filtered": 2,
+          "images": 8,
+          "valid_images": 6
+        }
+      }
+    },
+    "verified_image_count": 152,
+    "selected": {
+      "trial": "more-name",
+      "train_steps": 1200,
+      "literal_name_probability": 0.875,
+      "text_encoder_rank": 8,
+      "text_encoder_learning_rate": 1e-05,
+      "lora_scale": 1.0,
+      "weights": "more-name/lora/pytorch_lora_weights.safetensors",
+      "sha256": "fc2ec4c70d783859ada65eecf9071b30d7be0bf61842d200b63e2e7f2838ee29",
+      "parameter_counts": {
+        "unet": 1594368,
+        "text_encoder": 589824
+      },
+      "rule": "Highest mean held-out identity similarity and lowest filter count on the second independent seed set.",
+      "limitation": "The first independent seed set contains three filtered outputs for this model."
+    },
+    "ablation": {
+      "plan": "../ablation/plan.json",
+      "summary": "../ablation/comparison/summary.json",
+      "highest_mean_similarity": "unet-rank16",
+      "highest_fresh_mean_similarity": "control"
+    }
+  }
+}

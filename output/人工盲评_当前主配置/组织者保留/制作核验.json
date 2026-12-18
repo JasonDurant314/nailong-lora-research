@@ -1,0 +1,11 @@
+{
+  "raters": 4,
+  "unique_images": 40,
+  "independent_orders": 8,
+  "pdf_booklets": 8,
+  "blank_rating_rows": 320,
+  "score_workbooks": 4,
+  "all_image_hashes_and_pdf_page_references_verified": true,
+  "all_rating_fields_blank": true,
+  "public_packages_contain_no_group_key": true
+}

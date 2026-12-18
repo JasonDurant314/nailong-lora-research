@@ -1,0 +1,72 @@
+{
+  "control": {
+    "all": {
+      "mean_similarity": 0.54461,
+      "paired_mean_similarity": 0.54461,
+      "paired_control_mean_similarity": 0.54461,
+      "paired_wins": 0,
+      "paired_images": 16,
+      "valid_images": 16,
+      "filtered": 0,
+      "blank": 0,
+      "images": 16
+    },
+    "development": {
+      "mean_similarity": 0.521868,
+      "paired_mean_similarity": 0.521868,
+      "paired_control_mean_similarity": 0.521868,
+      "paired_wins": 0,
+      "paired_images": 8,
+      "valid_images": 8,
+      "filtered": 0,
+      "blank": 0,
+      "images": 8
+    },
+    "fresh": {
+      "mean_similarity": 0.567351,
+      "paired_mean_similarity": 0.567351,
+      "paired_control_mean_similarity": 0.567351,
+      "paired_wins": 0,
+      "paired_images": 8,
+      "valid_images": 8,
+      "filtered": 0,
+      "blank": 0,
+      "images": 8
+    }
+  },
+  "curated": {
+    "all": {
+      "mean_similarity": 0.58105,
+      "paired_mean_similarity": 0.58105,
+      "paired_control_mean_similarity": 0.54461,
+      "paired_wins": 12,
+      "paired_images": 16,
+      "valid_images": 16,
+      "filtered": 0,
+      "blank": 0,
+      "images": 16
+    },
+    "development": {
+      "mean_similarity": 0.571388,
+      "paired_mean_similarity": 0.571388,
+      "paired_control_mean_similarity": 0.521868,
+      "paired_wins": 6,
+      "paired_images": 8,
+      "valid_images": 8,
+      "filtered": 0,
+      "blank": 0,
+      "images": 8
+    },
+    "fresh": {
+      "mean_similarity": 0.590711,
+      "paired_mean_similarity": 0.590711,
+      "paired_control_mean_similarity": 0.567351,
+      "paired_wins": 6,
+      "paired_images": 8,
+      "valid_images": 8,
+      "filtered": 0,
+      "blank": 0,
+      "images": 8
+    }
+  }
+}

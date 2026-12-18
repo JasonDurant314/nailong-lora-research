@@ -1,0 +1,66 @@
+{
+  "prompt": "奶龙",
+  "negative_prompt": "",
+  "control": {
+    "unet_lr": 0.0001,
+    "text_lr": 1e-05,
+    "unet_rank": 8,
+    "text_rank": 8
+  },
+  "trials": {
+    "unet-5e-5": {
+      "unet_lr": 5e-05
+    },
+    "unet-2e-4": {
+      "unet_lr": 0.0002
+    },
+    "text-5e-6": {
+      "text_lr": 5e-06
+    },
+    "unet-rank16": {
+      "unet_rank": 16
+    }
+  },
+  "archived": {
+    "text-3e-5": {
+      "text_lr": 3e-05
+    }
+  },
+  "development_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071
+  ],
+  "fresh_seeds": [
+    2148997299,
+    1998623538,
+    2908624126,
+    1853848372,
+    21451279,
+    4201320609,
+    1110664075,
+    2732975820
+  ],
+  "results": {
+    "summary": "comparison/summary.json",
+    "images": 96,
+    "valid_images": 96,
+    "restored_filtered_images": 23,
+    "highest_mean_similarity": "unet-rank16",
+    "highest_fresh_mean_similarity": "control",
+    "mean_similarity": {
+      "control": 0.54333,
+      "unet-5e-5": 0.53155,
+      "unet-2e-4": 0.542563,
+      "text-5e-6": 0.525466,
+      "unet-rank16": 0.552844,
+      "text-3e-5": 0.542721
+    },
+    "inference_safety_checker": "off for recovered images"
+  }
+}

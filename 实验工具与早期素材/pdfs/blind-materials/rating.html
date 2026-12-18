@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奶龙图片人工盲评</title>
+<style>
+:root{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#172a41;background:#eef2f6;font-size:16px;line-height:1.6;color-scheme:light}
+*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,select{cursor:pointer}
+button{border:1px solid #c0cbd7;background:white;color:#203a5c;border-radius:6px;padding:9px 14px}
+button:hover{background:#f0f5fa}button:disabled{opacity:.5;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #5e90c6;outline-offset:2px}
+.primary{background:#234e80;color:white;border-color:#234e80}.primary:hover{background:#1a3c65}
+header{background:#172e4b;color:white;padding:18px max(22px,calc((100vw - 1420px)/2));display:flex;gap:20px;align-items:center;justify-content:space-between}
+h1{font-size:22px;margin:0;font-weight:650}header p{margin:3px 0 0;color:#d3dfed;font-size:14px}.header-actions{display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:1420px;margin:0 auto;padding:20px 22px 32px}.workflow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}
+.workflow button[aria-current="step"]{background:#234e80;color:white;border-color:#234e80}.workflow span{margin-left:auto}
+progress{width:100%;height:7px;accent-color:#234e80;margin:0 0 16px}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(390px,1fr);gap:24px;align-items:start}
+.viewer,.rating{background:white;border:1px solid #d6dee7;border-radius:8px}.viewer{position:sticky;top:14px;overflow:hidden}
+.image-bar{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #e1e7ee}.image-bar strong{font-size:19px}
+#main-image{display:block;width:100%;max-height:68vh;min-height:240px;object-fit:contain;background:#f8fafc;cursor:zoom-in}
+.image-tip{margin:0;padding:8px 18px;font-size:14px;color:#59697d}
+.rating{padding:20px 22px}h2{font-size:18px;margin:0 0 8px}h3{font-size:16px;margin:0 0 8px}
+.prompt{background:#eef4fa;border-left:4px solid #315e91;padding:12px 14px;margin-bottom:18px}
+.prompt p{margin:0;font-size:18px}fieldset{border:0;margin:0 0 20px;padding:0;min-width:0}legend{font-weight:650;margin-bottom:6px}
+.hint{font-size:14px;color:#52657b;margin:0 0 8px}.choices{display:flex;flex-wrap:wrap;gap:7px}
+.choice{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid #c5d0dc;border-radius:5px;cursor:pointer;background:white}
+.choice:has(input:checked){border-color:#315e91;background:#fff0b8;color:#172a41}.choice input{accent-color:#234e80;margin:0}
+.requirement{margin:12px 0}.requirement p{margin:0 0 5px}textarea{width:100%;min-height:70px;resize:vertical;border:1px solid #b7c5d4;border-radius:5px;padding:9px;color:#172a41}
+.notes-label{display:block;font-weight:650;margin:0 0 6px}.navigation{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid #dfe6ed;padding-top:16px;margin-top:16px}
+select{max-width:220px;border:1px solid #b9c6d4;background:white;padding:8px 28px 8px 10px;border-radius:5px;color:#172a41}
+.save-line{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding-top:12px;font-size:14px;color:#52657b}
+.error{color:#9e2c24}.ok{color:#245c45}#message{min-height:24px;font-size:14px;margin:8px 0 0}.bottom-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+details{border-top:1px solid #dfe6ed;margin-top:20px;padding-top:12px}summary{cursor:pointer;font-weight:650}details p{font-size:14px;margin:8px 0}
+dialog{border:1px solid #b9c7d6;border-radius:8px;max-width:min(1000px,94vw);max-height:92vh;padding:20px 24px;color:#172a41}
+dialog::backdrop{background:#142237a8}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:14px}
+.reference-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.reference-grid figure{margin:0}.reference-grid img{width:100%;display:block}.reference-grid figcaption{font-size:14px;margin-top:3px}
+#zoom{max-width:96vw;padding:12px}#zoom img{display:block;max-width:88vw;max-height:78vh;object-fit:contain}
+.session{background:#fff6d5;border:1px solid #dfc979;padding:12px 16px;border-radius:6px;margin-bottom:18px}
+.session button{margin:8px 6px 0 0}.file-input{display:none}.stage-complete{padding:10px 12px;background:#eaf4ee;border:1px solid #bfd4c8;margin-bottom:16px}
+[hidden]{display:none!important}
+@media(max-width:860px){header{align-items:flex-start;flex-direction:column;padding:16px}.grid{grid-template-columns:1fr;gap:16px}.viewer{position:static}#main-image{max-height:62vh}main{padding:16px}.rating{padding:17px}.workflow span{margin-left:0}.reference-grid{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>奶龙图片人工盲评</h1><p id="participant"></p></div>
+  <div class="header-actions"><button id="references">查看奶龙参考图</button><button id="practice">校准练习</button><button id="help">评分说明</button></div>
+</header>
+<main>
+  <section id="resume" class="session" hidden><strong>找到本地评分进度</strong><div id="resume-text"></div><button id="continue" class="primary">继续评分</button><button id="view-without-saving">只读查看</button></section>
+  <div class="workflow">
+    <button id="phase1" aria-current="step">第一轮　角色与质量</button>
+    <button id="phase2" disabled>第二轮　奶蛙相似度</button>
+    <span id="progress-label"></span>
+  </div>
+  <progress id="progress" max="40" value="0" aria-label="本轮评分进度"></progress>
+  <div class="grid">
+    <section class="viewer" aria-label="待评图片">
+      <div class="image-bar"><strong id="image-id"></strong><span id="position"></span></div>
+      <img id="main-image" alt="当前待评图片，点击可放大" tabindex="0" role="button">
+      <p class="image-tip">点击图片查看大图。图片编号与匿名原图一致。</p>
+    </section>
+    <section class="rating" aria-label="评分表单">
+      <div id="round-complete" class="stage-complete" hidden></div>
+      <div id="prompt-area" class="prompt"><h2>本图提示词</h2><p id="prompt"></p></div>
+      <form id="form" novalidate></form>
+      <div class="navigation">
+        <button id="previous">上一张</button><button id="next" class="primary">下一张</button>
+        <label for="jump" class="hint">跳转</label><select id="jump" aria-label="按图片编号跳转"></select>
+        <button id="missing">下一张未完成</button>
+      </div>
+      <p id="message" role="status" aria-live="polite"></p>
+      <div class="save-line"><span id="save-status" role="status"></span></div>
+      <div class="bottom-actions">
+        <button id="finish">完成第一轮，进入第二轮</button>
+        <button id="export-csv">导出评分 CSV</button><button id="export-json">备份进度 JSON</button>
+        <button id="import-json">恢复进度</button><input id="import-file" class="file-input" type="file" accept=".json,application/json">
+      </div>
+      <details><summary>评分时如何判断</summary><div id="inline-rules"></div></details>
+    </section>
+  </div>
+</main>
+<dialog id="reference-dialog"><div class="dialog-top"><h2 id="reference-title"></h2><button data-close>关闭</button></div><p id="reference-intro"></p><div id="reference-images" class="reference-grid"></div></dialog>
+<dialog id="help-dialog"><div class="dialog-top"><h2>评分说明</h2><button data-close>关闭</button></div><div id="help-body"></div></dialog>
+<dialog id="practice-dialog"><div class="dialog-top"><h2>评分校准练习</h2><button data-close>关闭</button></div><p>正式评分前，四位评分者先根据固定参考图讨论这四张练习图的评分尺度。练习分数记在临时纸上，随后各自独立评价正式图片。</p><div id="practice-images" class="reference-grid"></div></dialog>
+<dialog id="zoom"><div class="dialog-top"><strong id="zoom-label"></strong><button data-close>关闭大图</button></div><img id="zoom-image" alt="当前待评图片大图"></dialog>
+<script id="rating-data" type="application/json">__RATING_DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.querySelector("#rating-data").textContent);
+const $ = id => document.getElementById(id);
+const key = "nailong-blind-html-v1-" + data.rater + "-" + data.datasetId;
+const rules = {
+  first: [
+    "奶龙还原度 1–5 分。1 分基本无法辨认，3 分可辨认但主要比例或特征明显偏离，5 分主要特征与比例接近奶龙参考图。2、4 分介于相邻状态之间。",
+    "视觉质量 1–5 分。1 分严重结构或成像问题，3 分主体完整但有明显缺陷，5 分画面清楚、结构协调、无明显伪影。两个指标分别打分。",
+    "提示词要求逐项记 0 或 1。确认完成记 1，未完成或无法确认记 0。仅“奶龙”的图片没有额外动作要求。",
+    "生成失败填 0 或 1。无可辨认角色、严重损坏等记 1 并写原因。无法辨认奶龙时还原度记 1，无法确认完成的要求记 0。可评价的畸形图照常评分。",
+    "多角色时，还原度评价画面中最大的目标角色。大小相近时选靠左者，并在备注写“多角色”。视觉质量评价整幅图片。",
+    "按本页面顺序独立评分。完成并保存第一轮后再做第二轮，保留自己的原始评分。"
+  ],
+  second: [
+    "依据本轮固定奶蛙参考图，观察眼睛突出程度与位置、头脸延长轮廓、头身过渡、梨形躯干和四肢比例是否形成相似组合。",
+    "奶蛙相似度 1–5 分。1 分基本没有参考特征，3 分部分特征相似，5 分整体接近参考图。2、4 分介于相邻状态之间。",
+    "主体可评价时选“可评价”，再打 1–5 分。无法判别主体时选“无法评价”，填写原因，相似度留空。可评价的畸形图照常评分。",
+    "多角色时仍评价画面中最大的目标角色。大小相近时选靠左者，备注记录多角色。完成后导出 CSV 返回组织者。"
+  ]
+};
+let phase = "first";
+let positions = {first: 0, second: 0};
+let answers = {first: {}, second: {}};
+let readOnly = false;
+let pendingSaved = null;
+const storageGet = () => {try{return localStorage.getItem(key);}catch{return null;}};
+try {
+  const saved = storageGet();
+  if (saved) {
+    const parsed = JSON.parse(saved);
+    if (validBackup(parsed)) {
+      pendingSaved = parsed;
+      answers = structuredClone(parsed.answers);
+      positions = structuredClone(parsed.positions);
+      phase = parsed.phase;
+      if (phase === "second" && completed("first") !== 40) phase = "first";
+      $("resume").hidden = false;
+      $("resume-text").textContent = "本浏览器保存了评分者 " + data.rater + " 的进度。选择继续后可恢复。";
+    }
+  }
+} catch { $("save-status").textContent = "旧进度无法读取，可使用备份 JSON 恢复。"; }
+
+function emptyAnswer(round) {
+  return round === "first"
+    ? {fidelity: null, quality: null, failure: null, failureReason: "", checks: [null,null,null], notes: ""}
+    : {applicable: null, similarity: null, reason: "", notes: ""};
+}
+function order(round = phase) {return data.orders[round];}
+function currentId() {return order()[positions[phase]];}
+function getAnswer(round = phase, id = currentId()) {return answers[round][id] || emptyAnswer(round);}
+function numberIn(value, low, high) {return Number.isInteger(value) && value >= low && value <= high;}
+function complete(round, id) {
+  const a = getAnswer(round, id);
+  if (round === "first") {
+    return numberIn(a.fidelity,1,5) && numberIn(a.quality,1,5) && numberIn(a.failure,0,1)
+      && (a.failure !== 1 || Boolean(a.failureReason.trim()))
+      && data.images[id].checks.every((_, i) => numberIn(a.checks[i],0,1));
+  }
+  return a.applicable === 1 ? numberIn(a.similarity,1,5)
+    : a.applicable === 0 && Boolean(a.reason.trim());
+}
+function completed(round) {return order(round).filter(id => complete(round,id)).length;}
+function snapshot() {
+  return {schema:"nailong-blind-html-v1", datasetId:data.datasetId, rater:data.rater,
+    updatedAt:new Date().toISOString(), phase, positions, answers};
+}
+function persist() {
+  if (readOnly) { $("save-status").textContent = "只读查看模式，页面编辑未保存。"; return; }
+  if (pendingSaved) { $("save-status").textContent = "请先选择继续评分，以保护已有进度。"; return; }
+  try {
+    localStorage.setItem(key, JSON.stringify(snapshot()));
+    $("save-status").textContent = "已保存到本浏览器。完成后请导出 CSV，建议同时备份 JSON。";
+    $("save-status").className = "";
+  } catch {
+    $("save-status").textContent = "浏览器无法保存本地进度。请立即备份 JSON，并用备份文件恢复。";
+    $("save-status").className = "error";
+  }
+}
+function updateProgress() {
+  const count = completed(phase);
+  $("progress").value = count;
+  $("progress-label").textContent = (phase === "first" ? "第一轮" : "第二轮") + "已完成 " + count + " / 40";
+  $("phase2").disabled = completed("first") !== 40;
+  $("finish").disabled = phase === "first" ? count !== 40 : completed("first") !== 40 || count !== 40;
+  $("round-complete").hidden = count !== 40;
+  $("round-complete").textContent = phase === "first" ? "第一轮已完成，可以进入第二轮。"
+    : "两轮已完成，请导出评分 CSV 并返回组织者。";
+  updateJump();
+}
+function updateJump() {
+  const select = $("jump");
+  select.replaceChildren();
+  order().forEach((id, i) => {
+    const option = document.createElement("option");
+    option.value = i;
+    option.textContent = String(i + 1).padStart(2,"0") + "  " + id + (complete(phase,id) ? "  已完成" : "  未完成");
+    option.selected = i === positions[phase];
+    select.append(option);
+  });
+}
+function updateField(field, value, index) {
+  if (readOnly || pendingSaved) return;
+  const a = structuredClone(getAnswer());
+  if (field === "checks") a.checks[index] = value;
+  else a[field] = value;
+  if (field === "applicable" && value === 0) a.similarity = null;
+  answers[phase][currentId()] = a;
+  $("message").textContent = "";
+  persist();
+  if (field === "failure" || field === "applicable") render();
+  else updateProgress();
+}
+function fieldset(title, field, values, hint = "", index) {
+  const set = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = title; set.append(legend);
+  if (hint) {const p = document.createElement("p"); p.className = "hint"; p.textContent = hint; set.append(p);}
+  const choices = document.createElement("div"); choices.className = "choices";
+  const current = field === "checks" ? getAnswer().checks[index] : getAnswer()[field];
+  for (const [value, labelText] of values) {
+    const label = document.createElement("label"); label.className = "choice";
+    const input = document.createElement("input");
+    input.type = "radio"; input.name = field + (index ?? ""); input.value = value;
+    input.checked = current === value; input.disabled = readOnly || Boolean(pendingSaved);
+    input.addEventListener("change", () => updateField(field, value, index));
+    label.append(input, document.createTextNode(labelText)); choices.append(label);
+  }
+  set.append(choices); return set;
+}
+function textarea(labelText, field, required = false) {
+  const holder = document.createElement("div"); holder.style.marginBottom = "16px";
+  const label = document.createElement("label"); label.className = "notes-label";
+  label.htmlFor = "field-" + field; label.textContent = labelText + (required ? "（必填）" : "（选填）");
+  const input = document.createElement("textarea");
+  input.id = label.htmlFor; input.value = getAnswer()[field]; input.disabled = readOnly || Boolean(pendingSaved);
+  input.addEventListener("input", () => updateField(field,input.value));
+  holder.append(label,input); return holder;
+}
+function render() {
+  const id = currentId(), image = data.images[id], a = getAnswer();
+  $("participant").textContent = "评分者 " + data.rater + "　每轮 40 张，请按页面顺序独立评分";
+  $("phase1").setAttribute("aria-current", phase === "first" ? "step" : "false");
+  $("phase2").setAttribute("aria-current", phase === "second" ? "step" : "false");
+  $("image-id").textContent = id;
+  $("position").textContent = "第 " + (positions[phase] + 1) + " / 40 张";
+  $("main-image").src = image.src;
+  $("main-image").alt = id + " 待评图片，点击可放大";
+  $("prompt-area").hidden = phase !== "first";
+  $("prompt").textContent = image.prompt;
+  const form = $("form"); form.replaceChildren();
+  const scale = [1,2,3,4,5].map(n => [n,String(n)]);
+  if (phase === "first") {
+    form.append(fieldset("奶龙还原度", "fidelity", scale, "1 基本无法辨认 · 3 特征明显偏离 · 5 接近参考"));
+    form.append(fieldset("视觉质量", "quality", scale, "1 严重缺陷 · 3 明显缺陷 · 5 清楚且结构协调"));
+    form.append(fieldset("生成失败", "failure", [[0,"0　可正常评价"],[1,"1　生成失败"]],
+      "无可辨认角色、严重损坏等记失败。"));
+    if (a.failure === 1) form.append(textarea("失败原因", "failureReason", true));
+    if (image.checks.length) {
+      const title = document.createElement("h3"); title.textContent = "提示词要求"; form.append(title);
+      image.checks.forEach((requirement,i) => form.append(fieldset(requirement,"checks",
+        [[0,"0　未完成或无法确认"],[1,"1　完成"]],"",i)));
+    } else {
+      const p = document.createElement("p"); p.className = "hint";
+      p.textContent = "本图仅要求生成奶龙，没有额外动作、道具或视角要求。"; form.append(p);
+    }
+    form.append(textarea("备注", "notes"));
+  } else {
+    form.append(fieldset("主体是否可以评价", "applicable", [[1,"可评价"],[0,"无法评价"]],
+      "可评价的畸形图也需要打分。"));
+    if (a.applicable === 1) form.append(fieldset("奶蛙相似度","similarity",scale,
+      "1 基本无参考特征 · 3 部分相似 · 5 整体接近参考"));
+    if (a.applicable === 0) form.append(textarea("无法评价的原因","reason",true));
+    form.append(textarea("备注","notes"));
+  }
+  $("references").textContent = phase === "first" ? "查看奶龙参考图" : "查看奶蛙参考图";
+  $("practice").hidden = phase !== "first";
+  $("finish").textContent = phase === "first" ? "完成第一轮，进入第二轮" : "两轮完成，导出 CSV";
+  $("previous").disabled = positions[phase] === 0;
+  $("next").disabled = positions[phase] === order().length - 1;
+  $("inline-rules").replaceChildren(...rules[phase].map(line => {const p=document.createElement("p");p.textContent=line;return p;}));
+  updateProgress();
+}
+function move(index) {
+  positions[phase] = Math.max(0,Math.min(order().length - 1,index));
+  $("message").textContent = ""; persist(); render();
+}
+function switchPhase(nextPhase) {
+  if (nextPhase === "second" && completed("first") !== 40) return;
+  phase = nextPhase; $("message").textContent = ""; persist(); render();
+}
+function download(contents, filename, type) {
+  const blob = new Blob([contents], {type});
+  const href = URL.createObjectURL(blob), link = document.createElement("a");
+  link.href = href; link.download = filename; link.click();
+  setTimeout(() => URL.revokeObjectURL(href),10000);
+}
+function csvCell(value) {
+  let text = value === null || value === undefined ? "" : String(value);
+  if (/^[=+@\-\t\r]/.test(text)) text = "'" + text;
+  return /[",\r\n]/.test(text) ? '"' + text.replaceAll('"','""') + '"' : text;
+}
+function exportCsv() {
+  if (pendingSaved) {
+    $("message").textContent = "请先选择继续评分，或备份现有 JSON 进度。";
+    return;
+  }
+  const done = completed("first") === 40 && completed("second") === 40;
+  const columns = ["rater_id","image_id","round1_order","round2_order","prompt","fidelity","quality",
+    "failure_flag","failure_reason","check_1","check_1_score","check_2","check_2_score","check_3","check_3_score",
+    "naiwa_applicable","naiwa_similarity","naiwa_missing_reason","round1_notes","round2_notes","round1_complete","round2_complete"];
+  const rows = data.orders.first.map((id,index) => {
+    const image=data.images[id], a=getAnswer("first",id), b=getAnswer("second",id);
+    return [data.rater,id,index+1,data.orders.second.indexOf(id)+1,image.prompt,a.fidelity,a.quality,
+      a.failure,a.failure===1?a.failureReason:"",image.checks[0]||"",image.checks.length>0?a.checks[0]:"",
+      image.checks[1]||"",image.checks.length>1?a.checks[1]:"",image.checks[2]||"",image.checks.length>2?a.checks[2]:"",
+      b.applicable,b.applicable===1?b.similarity:"",b.applicable===0?b.reason:"",a.notes,b.notes,
+      complete("first",id)?1:0,complete("second",id)?1:0];
+  });
+  const contents = "\uFEFF" + [columns,...rows].map(row=>row.map(csvCell).join(",")).join("\r\n");
+  download(contents,"评分者"+data.rater+(done?"_完整评分":"_未完成评分")+".csv","text/csv;charset=utf-8");
+  $("message").textContent = done ? "完整评分已导出，请把 CSV 文件返回组织者。" : "已导出当前记录。第一轮完成 "+completed("first")+" 张，第二轮完成 "+completed("second")+" 张。";
+}
+function validBackup(value) {
+  if (!value || value.schema!=="nailong-blind-html-v1" || value.datasetId!==data.datasetId
+    || value.rater!==data.rater || !["first","second"].includes(value.phase) || !value.positions || !value.answers) return false;
+  for (const round of ["first","second"]) {
+    if (!Number.isInteger(value.positions[round]) || value.positions[round]<0 || value.positions[round]>=40
+      || !value.answers[round] || Array.isArray(value.answers[round])) return false;
+    for (const [id,a] of Object.entries(value.answers[round])) {
+      if (!Object.hasOwn(data.images,id) || !a || typeof a.notes!=="string") return false;
+      if (round==="first") {
+        if (![a.fidelity,a.quality].every(v=>v===null||numberIn(v,1,5))
+          || !(a.failure===null||numberIn(a.failure,0,1)) || typeof a.failureReason!=="string"
+          || !Array.isArray(a.checks) || a.checks.length!==3
+          || !a.checks.every(v=>v===null||numberIn(v,0,1))) return false;
+      } else if (!(a.applicable===null||numberIn(a.applicable,0,1))
+        || !(a.similarity===null||numberIn(a.similarity,1,5)) || typeof a.reason!=="string") return false;
+    }
+  }
+  return true;
+}
+function restore(value) {
+  answers=structuredClone(value.answers); positions=structuredClone(value.positions); phase=value.phase;
+  if (phase==="second" && completed("first")!==40) phase="first";
+  pendingSaved=null; readOnly=false; $("resume").hidden=true; persist(); render();
+}
+$("previous").addEventListener("click",()=>move(positions[phase]-1));
+$("next").addEventListener("click",()=>move(positions[phase]+1));
+$("jump").addEventListener("change",event=>move(Number(event.target.value)));
+$("missing").addEventListener("click",()=>{
+  for(let offset=1;offset<=40;offset++){const index=(positions[phase]+offset)%40;if(!complete(phase,order()[index])){move(index);return;}}
+  $("message").textContent="本轮 40 张已全部完成。";
+});
+$("phase1").addEventListener("click",()=>switchPhase("first"));
+$("phase2").addEventListener("click",()=>switchPhase("second"));
+$("finish").addEventListener("click",()=>phase==="first"?switchPhase("second"):exportCsv());
+$("export-csv").addEventListener("click",exportCsv);
+$("export-json").addEventListener("click",()=>download(JSON.stringify(pendingSaved || snapshot(),null,2),"评分者"+data.rater+"_评分进度.json","application/json"));
+$("import-json").addEventListener("click",()=>$("import-file").click());
+$("import-file").addEventListener("change",async event=>{
+  const file=event.target.files[0]; if(!file)return;
+  try {
+    const value=JSON.parse(await file.text());
+    if(!validBackup(value))throw new Error("备份与评分者编号或图片清单不匹配，也可能包含无效分数。");
+    if((completed("first")+completed("second")>0||pendingSaved) && !confirm("恢复备份会替换当前进度。继续恢复吗？"))return;
+    restore(value); $("message").textContent="已恢复备份进度。";
+  } catch(error) {$("message").textContent="恢复失败。"+error.message;}
+  finally {event.target.value="";}
+});
+$("continue").addEventListener("click",()=>restore(pendingSaved));
+$("view-without-saving").addEventListener("click",()=>{
+  const value=pendingSaved;answers=structuredClone(value.answers);positions=structuredClone(value.positions);phase=value.phase;
+  pendingSaved=null;readOnly=true;$("resume").hidden=true;render();persist();
+});
+$("references").addEventListener("click",()=>{
+  const refs=phase==="first"?data.references.nailong:data.references.naiwa;
+  $("reference-title").textContent=phase==="first"?"固定奶龙参考图":"固定奶蛙参考图";
+  $("reference-intro").textContent=phase==="first"?"对照脸部、头身比例、身体轮廓和四肢特征。":"对照眼睛位置与突出程度、头脸轮廓、头身过渡、躯干和四肢比例。";
+  $("reference-images").replaceChildren(...refs.map(ref=>{
+    const f=document.createElement("figure"),img=document.createElement("img"),cap=document.createElement("figcaption");
+    img.src=ref.src;img.alt=ref.id+" 固定参考图";cap.textContent=ref.id;f.append(img,cap);return f;
+  }));$("reference-dialog").showModal();
+});
+$("help").addEventListener("click",()=>{
+  $("help-body").replaceChildren(...rules[phase].map(line=>{const p=document.createElement("p");p.textContent=line;return p;}));
+  $("help-dialog").showModal();
+});
+$("practice").addEventListener("click",()=>{
+  $("practice-images").replaceChildren(...data.practice.map(ref=>{
+    const f=document.createElement("figure"),img=document.createElement("img"),cap=document.createElement("figcaption");
+    img.src=ref.src;img.alt=ref.id+" 校准练习";cap.textContent=ref.id+"　"+ref.prompt;f.append(img,cap);return f;
+  }));$("practice-dialog").showModal();
+});
+function openZoom(){ $("zoom-image").src=data.images[currentId()].src;$("zoom-label").textContent=currentId();$("zoom").showModal(); }
+$("main-image").addEventListener("click",openZoom);
+$("main-image").addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();openZoom();}});
+document.querySelectorAll("[data-close]").forEach(button=>button.addEventListener("click",()=>button.closest("dialog").close()));
+window.addEventListener("storage",event=>{
+  if(event.key===key && event.newValue){
+    try{const value=JSON.parse(event.newValue);if(validBackup(value)){pendingSaved=value;$("resume").hidden=false;
+      $("resume-text").textContent="另一个窗口更新了这份评分，请继续最新进度后再填写。";render();}}catch{}
+  }
+});
+render();
+if(!pendingSaved)persist();
+</script>
+</body>
+</html>

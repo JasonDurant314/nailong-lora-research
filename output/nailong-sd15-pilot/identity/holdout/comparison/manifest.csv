@@ -1,0 +1,17 @@
+column,prompt_id,seed,text,lora_scale,filtered,file
+baseline,NAME,2814360311,奶龙,1,0,baseline_NAME_2814360311.png
+baseline,NAME,157508117,奶龙,1,0,baseline_NAME_157508117.png
+baseline,NAME,1643918209,奶龙,1,0,baseline_NAME_1643918209.png
+baseline,NAME,933576124,奶龙,1,0,baseline_NAME_933576124.png
+baseline,NAME,3120420855,奶龙,1,0,baseline_NAME_3120420855.png
+baseline,NAME,670027161,奶龙,1,0,baseline_NAME_670027161.png
+baseline,NAME,2188537634,奶龙,1,0,baseline_NAME_2188537634.png
+baseline,NAME,415092871,奶龙,1,0,baseline_NAME_415092871.png
+more-name,NAME,2814360311,奶龙,1.0,1,more-name_NAME_2814360311.png
+more-name,NAME,157508117,奶龙,1.0,0,more-name_NAME_157508117.png
+more-name,NAME,1643918209,奶龙,1.0,0,more-name_NAME_1643918209.png
+more-name,NAME,933576124,奶龙,1.0,0,more-name_NAME_933576124.png
+more-name,NAME,3120420855,奶龙,1.0,0,more-name_NAME_3120420855.png
+more-name,NAME,670027161,奶龙,1.0,0,more-name_NAME_670027161.png
+more-name,NAME,2188537634,奶龙,1.0,1,more-name_NAME_2188537634.png
+more-name,NAME,415092871,奶龙,1.0,1,more-name_NAME_415092871.png

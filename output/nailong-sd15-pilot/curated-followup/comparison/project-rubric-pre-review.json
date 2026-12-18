@@ -1,0 +1,348 @@
+{
+  "review_type": "One AI visual pre-review using the project rubric. Formal results require three independent human raters.",
+  "prompt": "奶龙",
+  "cohort": "16 previously held-out seeds, both 12.5% and 25% at CFG 7.5",
+  "generation_on_this_turn": false,
+  "summary": {
+    "control": {
+      "fidelity": 3.9375,
+      "visual_quality": 3.625,
+      "name_only_prompt_recognizable": 1,
+      "naiwa_similarity": 1.125,
+      "failure": 0
+    },
+    "caption-25": {
+      "fidelity": 3.75,
+      "visual_quality": 3.4375,
+      "name_only_prompt_recognizable": 1,
+      "naiwa_similarity": 1.3125,
+      "failure": 0
+    }
+  },
+  "ratings": {
+    "control": [
+      {
+        "image_id": "P01",
+        "file": "control_NAME_2575299619.png",
+        "seed": 2575299619,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P02",
+        "file": "control_NAME_2029549153.png",
+        "seed": 2029549153,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P03",
+        "file": "control_NAME_2696480855.png",
+        "seed": 2696480855,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P04",
+        "file": "control_NAME_1661203586.png",
+        "seed": 1661203586,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P05",
+        "file": "control_NAME_3158350748.png",
+        "seed": 3158350748,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P09",
+        "file": "control_NAME_3698610578.png",
+        "seed": 3698610578,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P11",
+        "file": "control_NAME_2739157969.png",
+        "seed": 2739157969,
+        "fidelity": 3,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P12",
+        "file": "control_NAME_1849346692.png",
+        "seed": 1849346692,
+        "fidelity": 5,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P15",
+        "file": "control_NAME_1503651278.png",
+        "seed": 1503651278,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P16",
+        "file": "control_NAME_1013729621.png",
+        "seed": 1013729621,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P17",
+        "file": "control_NAME_3960149747.png",
+        "seed": 3960149747,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P19",
+        "file": "control_NAME_2951286509.png",
+        "seed": 2951286509,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P26",
+        "file": "control_NAME_2159034728.png",
+        "seed": 2159034728,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P28",
+        "file": "control_NAME_3239006422.png",
+        "seed": 3239006422,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P30",
+        "file": "control_NAME_4241591317.png",
+        "seed": 4241591317,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P31",
+        "file": "control_NAME_2220330229.png",
+        "seed": 2220330229,
+        "fidelity": 3,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      }
+    ],
+    "caption-25": [
+      {
+        "image_id": "P06",
+        "file": "caption-25_NAME_2951286509.png",
+        "seed": 2951286509,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P07",
+        "file": "caption-25_NAME_1013729621.png",
+        "seed": 1013729621,
+        "fidelity": 3,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P08",
+        "file": "caption-25_NAME_4241591317.png",
+        "seed": 4241591317,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P10",
+        "file": "caption-25_NAME_3239006422.png",
+        "seed": 3239006422,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P13",
+        "file": "caption-25_NAME_2029549153.png",
+        "seed": 2029549153,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P14",
+        "file": "caption-25_NAME_2739157969.png",
+        "seed": 2739157969,
+        "fidelity": 3,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P18",
+        "file": "caption-25_NAME_2696480855.png",
+        "seed": 2696480855,
+        "fidelity": 3,
+        "visual_quality": 2,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P20",
+        "file": "caption-25_NAME_1849346692.png",
+        "seed": 1849346692,
+        "fidelity": 5,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P21",
+        "file": "caption-25_NAME_2575299619.png",
+        "seed": 2575299619,
+        "fidelity": 4,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P22",
+        "file": "caption-25_NAME_3158350748.png",
+        "seed": 3158350748,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P23",
+        "file": "caption-25_NAME_2159034728.png",
+        "seed": 2159034728,
+        "fidelity": 3,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P24",
+        "file": "caption-25_NAME_1503651278.png",
+        "seed": 1503651278,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P25",
+        "file": "caption-25_NAME_3698610578.png",
+        "seed": 3698610578,
+        "fidelity": 3,
+        "visual_quality": 3,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P27",
+        "file": "caption-25_NAME_2220330229.png",
+        "seed": 2220330229,
+        "fidelity": 3,
+        "visual_quality": 2,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      },
+      {
+        "image_id": "P29",
+        "file": "caption-25_NAME_3960149747.png",
+        "seed": 3960149747,
+        "fidelity": 4,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 2,
+        "failure": 0
+      },
+      {
+        "image_id": "P32",
+        "file": "caption-25_NAME_1661203586.png",
+        "seed": 1661203586,
+        "fidelity": 5,
+        "visual_quality": 4,
+        "name_only_prompt_recognizable": 1,
+        "naiwa_similarity": 1,
+        "failure": 0
+      }
+    ]
+  }
+}

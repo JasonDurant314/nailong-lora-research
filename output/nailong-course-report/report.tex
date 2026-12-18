@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=20mm,bottom=21mm,left=24mm,right=24mm,footskip=11mm]{geometry}
+\usepackage{fontspec,xeCJK,graphicx,booktabs,tabularx,enumitem,titlesec,needspace}
+\usepackage[hidelinks,unicode]{hyperref}
+
+\setmainfont{Times New Roman}
+\setmonofont[Scale=MatchLowercase]{Courier New}
+\setCJKmainfont{SimSun}
+\setCJKmonofont{SimSun}
+\hypersetup{pdftitle={How Training Pictures Affect AI-Generated Nailong}}
+\urlstyle{same}
+\graphicspath{{./}{images-print/}}
+
+\pagestyle{plain}
+\titleformat{\section}{\bfseries\large}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\bfseries\normalsize}{\thesubsection}{0.65em}{}
+\titlespacing{\section}{0pt}{13pt plus 2pt}{5pt}
+\titlespacing{\subsection}{0pt}{9pt plus 1pt}{3pt}
+\setlist[enumerate]{leftmargin=1.7em,label=\arabic*.,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\DeclareMathSizes{11.5}{11}{8}{6}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+
+\newenvironment{reportblock}{%
+  \par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{0pt}%
+}{\end{minipage}\par\addvspace{7pt}}
+\newcommand{\tableheading}[2]{%
+  \refstepcounter{table}\label{#1}%
+  {\bfseries Table~\thetable}\par\vspace{-2pt}%
+  {\itshape #2}\par\smallskip}
+\newcommand{\figurecaption}[2]{%
+  \refstepcounter{figure}\label{#1}%
+  \par\smallskip{\centering\small\textbf{Figure~\thefigure.}\enspace #2\par}}
+\newcommand{\figurenote}[1]{\par\smallskip{\raggedright\small\itshape Note.\enspace\upshape #1\par}}
+\newcommand{\reference}[1]{\par\noindent\hangindent=0.34in\hangafter=1 #1\par}
+\newcommand{\unbrokenlink}[1]{\mbox{\href{#1}{\texttt{\detokenize{#1}}}}}
+\newcommand{\engquote}[1]{\mbox{\textquotedblleft}#1\mbox{\textquotedblright}}
+\newcommand{\imagepanel}[4]{%
+  \begin{minipage}[t]{#1}\centering
+  \includegraphics[width=\linewidth]{#2}\par
+  \vspace{2pt}{\footnotesize\bfseries #3\par}%
+  {\footnotesize #4\par}%
+  \end{minipage}}
+
+\begin{document}
+\fontsize{11.5}{15.7}\selectfont
+\begin{center}
+{\bfseries\fontsize{19}{23}\selectfont How Training Pictures Affect AI-Generated Nailong\par}
+\vspace{7pt}
+{\fontsize{12}{16}\selectfont 方朋博、胡佳宝、蔡少添、李杨辉、黄乐\par}
+{\small 2026.12.17\par}
+\end{center}
+
+\section*{Abstract}
+
+An online account claims that Naiwa, a popular meme character, appeared by accident when someone asked AI to draw Nailong. We tested whether showing an image generator more examples of Nailong would help it draw the character and whether the results would resemble Naiwa. Four people first rated 40 images and then repeated selected ratings with clearer examples. On 33 images set aside for comparison, exact agreement on visual quality rose from 17.2\% to 46.5\%. Three sessions of the same AI judge scored 180 images in the main experiment. None of the 177 assessable images reached the cutoff for Naiwa resemblance. Larger training sets received higher likeness and quality scores on the name-only prompt, while success in following scene prompts varied by task. The historical origin of Naiwa remains uncertain.
+
+\section{Introduction}
+
+Text-to-image systems generate pictures from written instructions. Rombach et al. (2022) showed how these systems can generate detailed images efficiently. Ruiz et al. (2023) showed that a model can learn the appearance of a particular subject from a few pictures and then depict it in new settings. This raises a question about the examples themselves. How much does the result change when the model sees more distinct pictures?
+
+We chose Nailong (奶龙), a yellow cartoon dragon with a round head and short limbs, because of a story about Naiwa (奶蛙), a frog-like meme character with protruding eyes and a pear-shaped body (Figure~\ref{fig:references}). An article in \emph{Xin Zhoukan} reported that someone trying to make an AI image of Nailong got the first Naiwa image by accident (Chibubao, 2026). The original prompt and model settings are unknown. We used the story to ask whether Naiwa-like features would appear when an image generator was asked for Nailong.
+
+Two questions guided the study.
+\begin{enumerate}
+  \item How do likeness to Nailong, visual quality, and success in following the prompt change when the model is trained on 10, 30, or 60 different pictures? We expected likeness to improve when the prompt used only the character's name.
+  \item How closely do the generated images resemble Naiwa when the training pictures show only Nailong and the prompts never ask for Naiwa or frog-like features?
+\end{enumerate}
+
+\section{Method}
+
+\subsection{Study Design}
+
+The study had two stages. First, four people reviewed 40 images from a separately trained model to help us refine the scoring instructions. Of those images, 32 used only the character's name and eight used scene prompts. The main experiment produced a new set of 600 images. Three separate sessions of the same AI judge assessed a matched sample of 180 using the scoring criteria and reference images. Using AI kept the larger rating task manageable.
+
+\subsection{Participants and Materials}
+
+All four people who rated the trial images also completed the reassessment. We recorded their responses by number. The trial used a version of the model trained on 30 pictures. For the main experiment, we collected 60 pictures showing different poses and views of Nailong from nine sticker packs. Scoring used 12 Nailong and nine Naiwa reference images kept out of training. Figure~\ref{fig:references} shows one example from each set.
+
+\begin{reportblock}
+  \centering\imagepanel{0.24\linewidth}{images/reference-nailong.png}{Nailong}{Round head and short limbs}%
+  \hspace{0.05\linewidth}%
+  \imagepanel{0.24\linewidth}{images/reference-naiwa.png}{Naiwa}{Protruding eyes and pear-shaped body}\par
+  \figurecaption{fig:references}{Reference Images for Nailong and Naiwa}
+  \figurenote{Nailong reference from the \href{https://whatsticker.online/p/740519ju2Rkwu}{Nailoong sticker pack}. Naiwa reference from \href{https://naiwahub.com/zh/memes}{Naiwa Hub}.}
+\end{reportblock}
+
+\subsection{Training and Image Generation}
+
+Initially, we labeled each training picture only with \engquote{奶龙.}\ We later added descriptions of features such as the round yellow body and short limbs to help the model connect the name to the character's appearance. In one pilot run, we gradually shortened detailed descriptions to the name alone. This follows the idea of \emph{curriculum learning}, which moves from easier to harder examples (Bengio et al., 2009). In another pilot comparison, more frequent descriptions reduced images with extra characters. To teach the visual details while keeping the name useful on its own, we used detailed labels 25\% of the time and the name alone 75\% of the time in every group.
+
+We adapted the same Stable Diffusion 1.5 model using 10, 30, or 60 pictures. The 10-picture set was included in the 30-picture set, and both came from the same pool of 60. We repeated the comparison three times with different smaller sets. Each run followed the same training and image-generation procedure, so larger sets meant fewer views of each picture on average. We also tested the original model. Appendix~A lists the technical settings.
+
+The detailed training labels combined the Chinese name \engquote{奶龙} with English descriptions. The simplest test prompt was just \engquote{奶龙.}\ Other prompts kept the name and added an English instruction, such as \engquote{奶龙 holding a red ball, full body.}\ The nine trained versions and the original model each produced 60 images using matched prompts and random starting points. We selected the same mix of 18 images per version for the formal assessment.
+
+\subsection{Human Ratings and Reassessment}
+
+Initially, the four raters reviewed coded images in different orders. They scored likeness to Nailong and visual quality separately on scales from 1 to 5. Likeness covered the face, body shape, and limbs. Quality covered clarity and visible defects. For scene prompts, raters marked each requested feature as present or absent or unclear. They also flagged serious failures, such as a missing character or a badly distorted image. In a separate round, they compared the outputs with Naiwa references and rated overall resemblance from 1 to 5. An image counted as Naiwa-like if its average resemblance score reached 4.
+
+The first instructions gave general guidance, but the raters had too few concrete examples of what different scores looked like. Subsequently, we added nine examples of visual quality with explanations. Seven came from the trial and showed the first scores. Two outside images illustrated the ends of the scale. All four raters scored visual quality again on the 40 images. They also revisited items with substantial disagreement on likeness, failures, prompt requirements, or Naiwa resemblance. To compare quality judgments fairly, we set aside the seven images whose earlier scores had been shown and compared agreement on the other 33.
+
+\subsection{AI Ratings for the Main Comparison}
+
+We used OpenAI's \mbox{gpt-6.2-sol} through Codex as an image judge, an approach known as \emph{LLM-as-a-judge} (Zheng et al., 2023). Each session scored the same 180 coded images without seeing the training group. Like the human raters, the AI judge viewed the Naiwa references only after scoring the other outcomes. We averaged the three scores for each image before comparing groups. Appendix~A gives the sampling rule.
+
+\Needspace{6\baselineskip}
+\section{Results}
+
+\subsection{Human Ratings Before and After Reassessment}
+
+On the 32 trial images made using only the name \engquote{奶龙,}\ the initial averages were 3.96 for likeness and 3.39 for visual quality. None of the 40 trial images reached the Naiwa cutoff. Eight images were flagged as failures, all by the same rater.
+
+After the raters reviewed the new examples, exact agreement on visual quality rose from 17.2\% to 46.5\%, and agreement within one point rose from 58.6\% to 89.9\% (Figure~\ref{fig:agreement}). Agreement on the disputed prompt requirements also improved, while agreement on Naiwa resemblance remained low.
+
+\begin{reportblock}
+  \centering\includegraphics[width=0.76\linewidth]{quality-agreement.pdf}\par
+  \figurecaption{fig:agreement}{Visual Quality Agreement Before and After Reassessment}
+  \figurenote{Open circles show initial ratings. Filled circles show reassessment. Both use 198 pairs of scores from the same 33 images and four raters. Agreement beyond chance rose from $-0.12$ to $0.52$ (Krippendorff's $\alpha$, Hayes \& Krippendorff, 2007).}
+\end{reportblock}
+
+\subsection{Likeness to Nailong and Success With Prompts}
+
+Mean Nailong likeness on the name-only prompt rose from 3.44 to 3.69 and 4.16 out of 5 across the 10-, 30-, and 60-picture groups, with the same pattern in all three trials (Figure~\ref{fig:likeness}). Mean visual quality also rose from 3.31 to 3.54 and 3.90 across the trained groups (Figure~\ref{fig:additional-metrics}(a) and Table~\ref{tab:additional-metrics}). The unchanged model averaged 4.20 for quality and 1.00 for likeness.
+
+\begin{reportblock}
+  \centering\includegraphics[width=0.72\linewidth]{nailong-likeness.pdf}\par
+  \figurecaption{fig:likeness}{Average Nailong Likeness by Number of Training Pictures}
+  \figurenote{The black solid line shows the average of the three training trials. The thin lines show the individual trials. The dashed line marks the unchanged model. The scores run from 1 to 5. All model versions used the same ten starting points.}
+\end{reportblock}
+
+In Figure~\ref{fig:examples}, the unchanged model drew a figure in historical dress (quality 4.67, likeness 1.00), while the trained models produced recognizable Nailong images with different details. All four raters agreed that both snow images followed the prompt, even though their quality scores differed.
+
+\begin{reportblock}
+  \centering
+  \imagepanel{0.225\linewidth}{images/base.png}{Unchanged model}{Likeness 1.00\\Quality 4.67}%
+  \hfill\imagepanel{0.225\linewidth}{images/train-10.png}{10 training pictures}{Likeness 4.00\\Quality 4.00}%
+  \hfill\imagepanel{0.225\linewidth}{images/train-30.png}{30 training pictures}{Likeness 3.33\\Quality 3.00}%
+  \hfill\imagepanel{0.225\linewidth}{images/train-60.png}{60 training pictures}{Likeness 4.00\\Quality 4.00}\par
+  \vspace{6pt}
+  \imagepanel{0.205\linewidth}{images/snow-011.png}{Snow scene H011}{Quality 3.75}%
+  \hspace{0.025\linewidth}%
+  \imagepanel{0.205\linewidth}{images/snow-030.png}{Snow scene H030}{Quality 2.25}\par
+  \figurecaption{fig:examples}{Matched Name-Only Outputs and Two Trial Snow Scenes}
+  \figurenote{The top row uses the first planned seed (110927910) and the prompt \engquote{奶龙.}\ The snow scores come from the first human assessment. The seeds were 1584924570 (H011) and 1798935131 (H030). One rater flagged H030 as a failure.}
+\end{reportblock}
+
+Table~\ref{tab:prompts} shows that prompt success varied by task. Among the trained groups, the 30-picture group did best at the red-ball task, and the 10-picture group got every blue-hat check right. Reading was the hardest task for all the trained groups.
+
+\begin{reportblock}
+  \tableheading{tab:prompts}{Successful Prompt Checks by Number of Training Pictures}
+  \small\renewcommand{\arraystretch}{1.21}
+  \noindent\input{prompt-table.tex}\par
+  \figurenote{Each entry gives the number of successful checks out of all checks. Each image had three requirements and was judged in three AI sessions. Likeness to Nailong was scored separately.}
+\end{reportblock}
+
+Across all four scenes, prompt-following rates were similar in the 10-, 30-, and 60-picture groups (79.6\%, 82.4\%, and 80.6\%) and below the unchanged model's 87.5\% (Figure~\ref{fig:additional-metrics}(c) and Table~\ref{tab:additional-metrics}).
+
+\begin{reportblock}
+  \centering\includegraphics[width=0.88\linewidth]{additional-metrics.pdf}\par
+  \figurecaption{fig:additional-metrics}{Additional Evaluation Measures by Training Set Size}
+  \figurenote{Thick lines and labeled points show group averages or percentages. Thin lines show individual training trials. Dashed lines show the unchanged model. The two mean scores use name-only images. Prompt following combines the four scenes in Table~\ref{tab:prompts}. An image counted as flagged if at least one AI session marked it as a failure.}
+\end{reportblock}
+
+\begin{reportblock}
+  \tableheading{tab:additional-metrics}{Group Scores and Counts Used in the Figures}
+  \small\renewcommand{\arraystretch}{1.21}
+  \noindent\input{metric-summary.tex}\par
+  \figurenote{Likeness, visual quality, and Naiwa resemblance use name-only images. The Naiwa means use only assessable images. Prompt checks and failure flags use their respective samples, shown as counts and denominators.}
+\end{reportblock}
+
+\Needspace{6\baselineskip}
+\subsection{Naiwa Resemblance and Failures}
+
+Three of the 180 images were judged unassessable for Naiwa resemblance in every session. None of the remaining 177 reached 4 (mean 1.82 out of 5). All three AI sessions flagged all 18 images from the unchanged model and three of the 162 images from trained versions. One additional trained image was flagged in a single session.
+
+For name-only outputs, mean Naiwa resemblance stayed low across the trained groups, ranging from 1.79 to 1.88 (Figure~\ref{fig:additional-metrics}(b) and Table~\ref{tab:additional-metrics}). Across all prompts, the share of images flagged by at least one session fell from 100.0\% for the unchanged model to between 0\% and 5.6\% for the trained groups (Figure~\ref{fig:additional-metrics}(d) and Table~\ref{tab:additional-metrics}).
+
+Across the three AI sessions, agreement beyond chance was $\alpha=.81$ for Nailong likeness, $.70$ for visual quality, $.50$ for Naiwa resemblance, $.78$ for prompt checks, and $.98$ for failure flags.
+
+\section{Discussion}
+
+The results support our prediction for images generated from the character's name alone. As Ruiz et al. (2023) found, a model can learn a subject from a few examples. In our study, more examples may have helped by showing Nailong from different angles. With the number of training steps held constant, a picture was seen about 120 times on average in the 10-picture group and about 20 times in the 60-picture group. Repeating a small set so often may have made the model rely too heavily on familiar poses and visual details, a form of overfitting that could help explain both the drop in image quality after training and the difficulty drawing a seated character reading an open book. The original model passed all 18 reading checks while missing Nailong. The three trained groups passed 32, 29, and 34 of 54 checks, so the reading results offer only indirect support for the overfitting explanation.
+
+We found little resemblance to Naiwa in either evaluation. Under our settings, asking the model to draw Nailong did not produce a close match to the Naiwa references. The online account concerns a generation process whose details are unknown. It remains possible that another model or set of instructions would produce a different result.
+
+The trial also showed why the way we give instructions to raters matters. They agreed more often on visual quality after seeing examples, even on images whose initial ratings were withheld. Familiarity with the images may also have contributed. The three AI rating sessions used the same model and may share its preferences. A future evaluation could ask people to rate the same main-experiment images and compare their judgments directly with the AI scores. Overall, likeness to Nailong improved with more training pictures, and Naiwa resemblance stayed below the cutoff in every assessable image.
+
+\Needspace{20\baselineskip}
+\section*{References}
+
+{\small\raggedright
+\reference{Bengio, Y., Louradour, J., Collobert, R., \& Weston, J. (2009). Curriculum learning. In \emph{Proceedings of the 26th Annual International Conference on Machine Learning} (pp. 41--48). Association for Computing Machinery. \unbrokenlink{https://doi.org/10.1145/1553374.1553380}}
+
+\reference{Chibubao [吃卜宝]. (2026, October 23). Bi Nailong hai “ye”, biaoqingbao zhengshi jinru da Naiwa shidai [Wilder than Nailong: The age of Naiwa memes]. \emph{Xin Zhoukan}. \unbrokenlink{https://m.sohu.com/a/1091840471_100024718}}
+
+\reference{Hayes, A. F., \& Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. \emph{Communication Methods and Measures, 1}(1), 77--89. \unbrokenlink{https://doi.org/10.1080/19312450709336664}}
+
+\reference{Rombach, R., Blattmann, A., Lorenz, D., Esser, P., \& Ommer, B. (2022). High-resolution image synthesis with latent diffusion models. In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition} (pp. 10684--10695). \unbrokenlink{https://doi.org/10.1109/CVPR52688.2022.01042}}
+
+\reference{Ruiz, N., Li, Y., Jampani, V., Pritch, Y., Rubinstein, M., \& Aberman, K. (2023). DreamBooth: Fine tuning text-to-image diffusion models for subject-driven generation. In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition} (pp. 22500--22510). \unbrokenlink{https://doi.org/10.1109/CVPR52729.2023.02155}}
+
+\reference{Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z., Li, Z., Li, D., Xing, E. P., Zhang, H., Gonzalez, J. E., \& Stoica, I. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. \emph{Advances in Neural Information Processing Systems, 36}. \unbrokenlink{https://doi.org/10.52202/075280-2020}}
+}
+
+\Needspace{8\baselineskip}
+\section*{Appendix A\enspace Experimental Details}
+
+\textbf{Starting model.} Each run started from the unmodified Stable Diffusion 1.5 checkpoint, the saved model used as the starting point.\par
+\noindent\textit{Model ID}\quad \texttt{\mbox{stable-diffusion-v1-5/}\allowbreak\mbox{stable-diffusion-v1-5}}\par
+\noindent\textit{Revision}\quad \mbox{\texttt{451f4fe16113bff5a5d2269ed5ad43b0592e9a14}}\par
+
+\textbf{Training.} Images were 512~$\times$~512 pixels. Each run used 1,200 updates and one picture per update. We used LoRA to adapt the model with a small set of weight changes. The image and text components used rank-8 updates with learning rates of $0.0001$ and $0.00003$, respectively. Training seeds for the three repetitions were 101, 202, and 303.
+
+\textbf{Training labels.} Detailed labels paired the Chinese character name with an English character description and picture-specific notes such as pose and viewing angle. In a separate exploratory pilot with detailed descriptions on every training presentation, the AI reviewer found no recognizable Nailong in 32 name-only test outputs. This pilot helped motivate keeping name-only examples in the final mix.
+
+\textbf{Generation and formal sampling.} We used DDIM with 30 steps, a prompt-guidance setting of 7.5, and no negative prompt. The trained versions used a LoRA strength of 1.0. For rating, we kept the first ten planned starting points for the name-only prompt and the first two for each of four scenes. Each model version contributed 18 images. The resulting sample comprised 100 name-only images and 80 scene images.
+
+\textbf{Rating agreement.} We used ordinal Krippendorff's $\alpha$ for the 1--5 scales and nominal $\alpha$ for the binary checks. Among the 90 name-only images from trained models, the three AI sessions had a likeness $\alpha$ of $.55$. The full-sample likeness value of $.81$ also includes the original model, which consistently received low likeness scores.
+
+\end{document}

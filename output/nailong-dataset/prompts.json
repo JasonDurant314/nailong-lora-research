@@ -1,0 +1,32 @@
+[
+  {
+    "id": "B01", "test": "basic",
+    "text": "a nlchar cartoon character, standing, full body, front view, plain background",
+    "checks": ["standing", "full body", "front view", "plain background"]
+  },
+  {
+    "id": "B02", "test": "basic",
+    "text": "a nlchar cartoon character, sitting, full body, front view, plain background",
+    "checks": ["sitting", "full body", "front view", "plain background"]
+  },
+  {
+    "id": "N01", "test": "novel",
+    "text": "a nlchar cartoon character holding a red ball, full body",
+    "checks": ["holding a ball", "ball is red", "full body"]
+  },
+  {
+    "id": "N02", "test": "novel",
+    "text": "a nlchar cartoon character wearing a blue hat, full body",
+    "checks": ["wearing a hat", "hat is blue", "full body"]
+  },
+  {
+    "id": "N03", "test": "novel",
+    "text": "a nlchar cartoon character sitting and reading an open book",
+    "checks": ["sitting", "holding an open book", "looking at the book"]
+  },
+  {
+    "id": "N04", "test": "novel",
+    "text": "a nlchar cartoon character standing in a snowy field, full body",
+    "checks": ["standing", "snow-covered ground", "full body"]
+  }
+]

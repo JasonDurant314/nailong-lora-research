@@ -1,0 +1,60 @@
+{
+  "status": "proposed",
+  "image_directory": "../../curated-pilot/data",
+  "metadata": "metadata.jsonl",
+  "train_seed": 988,
+  "total_optimizer_steps": 1200,
+  "schedule": [
+    {
+      "caption_column": "detailed",
+      "first_step": 1,
+      "last_step": 300
+    },
+    {
+      "caption_column": "short",
+      "first_step": 301,
+      "last_step": 600
+    },
+    {
+      "caption_column": "name_only",
+      "first_step": 601,
+      "last_step": 1200
+    }
+  ],
+  "checkpoints": [
+    300,
+    600,
+    1200
+  ],
+  "comparison": {
+    "caption_sampling": "Shuffle the same caption counts for each image across one continuous run.",
+    "detailed_per_image": 10,
+    "short_per_image": 10,
+    "name_only_per_image": 20
+  },
+  "shared": {
+    "unet_rank": 8,
+    "unet_learning_rate": 0.0001,
+    "text_encoder_rank": 8,
+    "text_encoder_learning_rate": 3e-05,
+    "effective_batch_size": 1,
+    "lr_scheduler": "constant",
+    "resolution": 512,
+    "inference_steps": 30,
+    "sampler": "DDIM",
+    "cfg": 7.5,
+    "lora_scale": 1.0,
+    "negative_prompt": ""
+  },
+  "evaluation": {
+    "identity_prompt": "奶龙",
+    "paired_generation_seeds": true,
+    "primary": "Blinded Nailong fidelity on the name-only prompt.",
+    "additional": [
+      "Prompt adherence for fixed action and prop prompts",
+      "Visual quality",
+      "Naiwa similarity",
+      "Failure flags"
+    ]
+  }
+}

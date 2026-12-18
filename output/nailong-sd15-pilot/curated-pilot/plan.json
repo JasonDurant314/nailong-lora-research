@@ -1,0 +1,48 @@
+{
+  "prompt": "奶龙",
+  "negative_prompt": "",
+  "images_per_arm": 30,
+  "steps": 1200,
+  "name_only_probability": 0.875,
+  "hyperparameters": {
+    "unet_lr": 0.0001,
+    "text_lr": 1e-05,
+    "unet_rank": 8,
+    "text_rank": 8
+  },
+  "change": "training image selection",
+  "development_seeds": [
+    1798935131,
+    1584924570,
+    474898962,
+    2983795210,
+    106335033,
+    2737697033,
+    1479539742,
+    1024011071
+  ],
+  "fresh_seeds": [
+    3137917148,
+    33649632,
+    355792698,
+    3306822032,
+    2406303501,
+    1598003724,
+    90420331,
+    2695495968
+  ],
+  "results": {
+    "summary": "comparison/summary.json",
+    "images": 32,
+    "valid_images": 32,
+    "restored_filtered_images": 3,
+    "mean_similarity": {
+      "control": 0.54461,
+      "curated": 0.58105
+    },
+    "curated_paired_wins": 12,
+    "paired_images": 16,
+    "candidate_weights_sha256": "0d6d1f4560534bcdc75300200aa8d08fd2d2186583dd74b2e951d4f8985174ca",
+    "inference_safety_checker": "off for recovered images"
+  }
+}

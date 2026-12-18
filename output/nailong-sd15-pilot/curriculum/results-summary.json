@@ -1,0 +1,65 @@
+{
+  "training_seed": 988,
+  "groups": [
+    "staged",
+    "shuffled"
+  ],
+  "staged_updates": {
+    "detailed": 300,
+    "short": 300,
+    "name_only": 600
+  },
+  "control_caption_exposures_per_image": {
+    "detailed": 10,
+    "short": 10,
+    "name_only": 20
+  },
+  "checkpoints": [
+    300,
+    600,
+    1200
+  ],
+  "generation": {
+    "images": 168,
+    "identity_per_adapter": 16,
+    "novel_context_per_adapter": 8,
+    "inference_steps": 30,
+    "cfg": 7.5,
+    "sampler": "DDIM"
+  },
+  "verification": {
+    "all_originals_valid": true,
+    "six_checkpoint_adapters_contain_unet_and_text_encoder": true,
+    "all_training_images_used_forty_times_in_each_group": true,
+    "archive_sha256": "1c742e5979123b21f5ad4a0969778e0c74ef9de30618a9915b11132ff6136c68"
+  },
+  "visual_pre_review": {
+    "reviewer": "AI visual inspection of all 168 outputs, human scores pending",
+    "observations": [
+      "Name-only generations from staged-300 do not yet show recognizable Nailong in the displayed 16 seeds.",
+      "Staged-600 includes yellow recognizable characters and off-color or incorrect character proportions.",
+      "Staged-1200 largely recovers recognizable yellow Nailong appearances, with remaining proportion and accessory artifacts.",
+      "Final staged, shuffled, and historical 25-percent adapters have no clear consistent visual winner in these paired samples.",
+      "Action/prop tests show remaining accessory leakage, hand/object attachment issues, and occasional additional characters."
+    ]
+  },
+  "limitations": [
+    "One training seed per new group.",
+    "Historical 25-percent adapter was trained in the earlier server environment.",
+    "Only two generation seeds per novel-context prompt.",
+    "No blinded human scores collected."
+  ],
+  "server": {
+    "ssh_host": "connect.nmb2.seetacloud.com",
+    "ssh_port": 43360,
+    "shutdown_command_exit": 0,
+    "post_shutdown_ssh_exit": 255,
+    "post_shutdown_response": "Connection refused"
+  },
+  "comparisons": [
+    "final-comparison.jpg",
+    "all-stages-1.jpg",
+    "all-stages-2.jpg",
+    "all-stages-3.jpg"
+  ]
+}
